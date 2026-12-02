@@ -1,0 +1,21 @@
+#!/bin/sh
+# Runs on this host. For SSH persistence, install and run on the remote host.
+set -eu
+profile=${TMUX_SESSION_CONFIG:-"${XDG_CONFIG_HOME:-$HOME/.config}/tmux/ssh.conf"}
+socket=${TMUX_SESSION_SOCKET:-alwi-ssh}
+case "${1:-}" in
+  -h|--help)
+    printf '%s\n' 'Usage: tmux-session [session-name] | --list' 'Runs on the current host; default session: kerja.' 'Detach: Ctrl+b, release, then d. Run the same command to reconnect.'
+    exit 0;;
+esac
+command -v tmux >/dev/null 2>&1 || { printf '%s\n' 'tmux is not installed on this host.' >&2; exit 1; }
+[ -r "$profile" ] || { printf 'Configuration not found: %s\n' "$profile" >&2; exit 1; }
+if [ "${1:-}" = '--list' ]; then
+  [ "$#" -eq 1 ] || { printf '%s\n' 'Use --list without additional arguments.' >&2; exit 2; }
+  exec tmux -L "$socket" -f "$profile" list-sessions
+fi
+[ "$#" -le 1 ] || { printf '%s\n' 'Use one session name, for example: tmux-session kerja' >&2; exit 2; }
+[ -z "${TMUX:-}" ] || { printf '%s\n' 'Already inside tmux. Detach first; nested sessions are not started by this launcher.' >&2; exit 1; }
+name=${1:-kerja}
+case "$name" in ''|*[!A-Za-z0-9_-]*) printf '%s\n' 'Session name must use letters, digits, underscore or hyphen.' >&2; exit 2;; esac
+exec tmux -L "$socket" -f "$profile" new-session -A -s "$name" -e INSHELLISENSE_DISABLE=1

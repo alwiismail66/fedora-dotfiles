@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import {pathToFileURL} from 'node:url';
+const root=process.argv[2];
+const {readForegroundProgram,parseProcStat}=await import(pathToFileURL(root+'/build/isterm/foreground.js'));
+const row=(pid,name,group=10,fg=10,state='S',start=1)=>`${pid} (${name}) ${[state,1,group,1,123,fg,...Array(13).fill(0),start].join(' ')}`;
+assert.equal(parseProcStat(row(10,'a (b) c')).name,'a (b) c');
+assert.equal(parseProcStat('bad'),undefined);
+const files=new Map();
+const put=(pid,name,g,children='',state='S',start=pid)=>{files.set(`/proc/${pid}/stat`,row(pid,name,g,10,state,start));files.set(`/proc/${pid}/task/${pid}/children`,children)};
+put(10,'zsh',10,'11 12');put(11,'sleep',11);put(12,'sh',10,'13');put(13,'python3',10);
+const read=async p=>{if(!files.has(p))throw Error('missing');return files.get(p)};
+assert.equal(await readForegroundProgram(10,read),'python3');
+put(13,'python3',10,'','T');assert.equal(await readForegroundProgram(10,read),'sh');
+files.delete('/proc/12/task/12/children');assert.equal(await readForegroundProgram(10,read),undefined);
+console.log('UNIT_PASS: parentheses, malformed stat, background exclusion, nested child, stopped process, unreadable fallback');

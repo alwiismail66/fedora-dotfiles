@@ -1,0 +1,9 @@
+[Nemo Action]
+Name=Open with VS Code
+Comment=Open the selected file(s) or folder(s) in VS Code
+Exec=code %F
+Icon-Name=vscode
+Selection=Any
+Extensions=any;
+Quote=double
+Dependencies=code;

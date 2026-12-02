@@ -1,0 +1,57 @@
+# -*- mode: zsh; sh-indentation: 2; indent-tabs-mode: nil; sh-basic-offset: 2; -*-
+# vim: ft=zsh sw=2 ts=2 et
+#
+# Copyright (c) 2018 Sebastian Gniazdowski
+#
+# $1 - path to the ini file to parse
+# $2 - name of output hash (INI by default)
+# $3 - prefix for keys in the hash (can be empty)
+#
+# Writes to given hash under keys built in following way: ${3}<section>_field.
+# Values are values from the ini file.
+
+builtin emulate -L zsh
+builtin setopt extended_glob warn_create_global typeset_silent no_short_loops rc_quotes no_auto_pushd
+
+local __ini_file="$1" __out_hash="${2:-INI}" __key_prefix="$3"
+local IFS='' __line __cur_section= __access_string __record_key
+local -a match mbegin mend
+local -A __seen
+integer __line_number=0 __status=0
+
+typeset -ga _fsh_ini_errors=()
+
+[[ -r "$__ini_file" ]] || {
+  _fsh_ini_errors+=( "unreadable-file|INI file is unreadable: $__ini_file" )
+  return 1
+}
+
+while read -r -t 1 __line; do
+  (( ++__line_number ))
+  if [[ "$__line" = [[:blank:]]# || "$__line" = [[:blank:]]#\;* ]]; then
+    continue
+  elif [[ "$__line" = (#b)[[:blank:]]#\[([-[:alnum:]_]##)\][[:blank:]]# ]]; then
+    __cur_section="${match[1]}"
+  elif [[ "$__line" = (#b)[[:blank:]]#([-[:alnum:]_]##)[[:blank:]]#[=][[:blank:]]#(*) ]]; then
+    [[ -n $__cur_section ]] || {
+      _fsh_ini_errors+=( "missing-section|line $__line_number: key appears before any section" )
+      __status=1
+      continue
+    }
+    match[2]="${match[2]%"${match[2]##*[! $'\t']}"}" # remove trailing whitespace
+    __record_key="$__cur_section/${match[1]}"
+    if (( ${+__seen[$__record_key]} )); then
+      _fsh_ini_errors+=( "duplicate-key|line $__line_number: duplicate [$__cur_section] ${match[1]}" )
+      __status=1
+      continue
+    fi
+    __seen[$__record_key]=1
+    __access_string="${__out_hash}[${__key_prefix}<$__cur_section>_${match[1]}]"
+    : "${(P)__access_string::=${match[2]}}"
+  else
+    _fsh_ini_errors+=( "invalid-line|line $__line_number: invalid INI syntax" )
+    __status=1
+  fi
+done < "$__ini_file"
+
+return __status

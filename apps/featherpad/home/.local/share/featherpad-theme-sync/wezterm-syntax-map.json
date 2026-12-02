@@ -1,0 +1,67 @@
+{
+  "source": "/home/alwi/.config/wezterm/wezterm.lua",
+  "palette": "custom1",
+  "note": "Low-contrast colors adjusted minimally toward white (dark mode) or black (light mode) for contrast >=4.5:1.",
+  "variants": {
+    "dark": {
+      "background": "#181818",
+      "source_colors": {
+        "function": "#3f6cff",
+        "BuiltinFunction": "#6a0bff",
+        "comment": "#6BB48D",
+        "quote": "#0BB973",
+        "type": "#FB3D66",
+        "keyWord": "#FFD54F",
+        "number": "#f0c674",
+        "regex": "#e60054",
+        "xmlElement": "#303F9F",
+        "cssValue": "#0277BD",
+        "other": "#ffe0a5"
+      },
+      "applied_colors": {
+        "function": "#7394ff",
+        "BuiltinFunction": "#b280ff",
+        "comment": "#6bb48d",
+        "quote": "#0bb973",
+        "type": "#fc6686",
+        "keyWord": "#ffd54f",
+        "number": "#f0c674",
+        "regex": "#f16e9e",
+        "xmlElement": "#8f97cb",
+        "cssValue": "#53a3d2",
+        "other": "#ffe0a5"
+      },
+      "minimum_contrast": 4.51
+    },
+    "light": {
+      "background": "#f2f2f2",
+      "source_colors": {
+        "function": "#303F9F",
+        "BuiltinFunction": "#6a0bff",
+        "comment": "#31658C",
+        "quote": "#0BB973",
+        "type": "#7B1FA2",
+        "keyWord": "#4b26bc",
+        "number": "#af8700",
+        "regex": "#e60054",
+        "xmlElement": "#3f6cff",
+        "cssValue": "#0277BD",
+        "other": "#FB3D66"
+      },
+      "applied_colors": {
+        "function": "#303f9f",
+        "BuiltinFunction": "#6a0bff",
+        "comment": "#31658c",
+        "quote": "#077e4e",
+        "type": "#7b1fa2",
+        "keyWord": "#4b26bc",
+        "number": "#886900",
+        "regex": "#da0050",
+        "xmlElement": "#3a63eb",
+        "cssValue": "#0273b7",
+        "other": "#cb3153"
+      },
+      "minimum_contrast": 4.5
+    }
+  }
+}

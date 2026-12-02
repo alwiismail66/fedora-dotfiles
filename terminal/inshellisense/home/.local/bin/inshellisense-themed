@@ -1,0 +1,5 @@
+#!/bin/sh
+base="$HOME/.local/share/inshellisense-themed"
+export IS_THEME_CONFIG="$base/theme.toml"
+export IS_THEME_DATA="$base/current/.theme-data"
+exec "$base/runtime/bin/node" "$base/current/build/index.js" --shell zsh "$@"

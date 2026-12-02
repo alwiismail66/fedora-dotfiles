@@ -1,0 +1,3 @@
+[/]
+exec='/home/alwi/.local/bin/nemo-wezterm'
+exec-arg='start --'

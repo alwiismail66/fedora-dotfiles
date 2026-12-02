@@ -1,0 +1,26 @@
+[
+  {
+    "key": "core.editor",
+    "value": "code --wait"
+  },
+  {
+    "key": "core.pager",
+    "value": "less -F -X"
+  },
+  {
+    "key": "color.ui",
+    "value": "auto"
+  },
+  {
+    "key": "init.defaultbranch",
+    "value": "main"
+  },
+  {
+    "key": "diff.tool",
+    "value": "vscode"
+  },
+  {
+    "key": "difftool.vscode.cmd",
+    "value": "code --wait --diff"
+  }
+]

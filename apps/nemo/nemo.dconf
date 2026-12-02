@@ -1,0 +1,45 @@
+[compact-view]
+all-columns-have-same-width=false
+
+[icon-view]
+captions=['none', 'size', 'date_modified']
+labels-beside-icons=false
+
+[list-view]
+default-column-order=['name', 'size', 'type', 'date_modified', 'date_created_with_time', 'date_accessed', 'date_created', 'detailed_type', 'group', 'where', 'mime_type', 'date_modified_with_time', 'octal_permissions', 'owner', 'permissions', 'selinux_context']
+default-visible-columns=['name', 'size', 'type', 'date_modified', 'date_created_with_time', 'date_accessed', 'date_created']
+
+[plugins]
+disabled-actions=@as []
+disabled-extensions=@as []
+
+[preferences]
+date-font-choice='system-mono'
+default-sort-order='type'
+show-advanced-permissions=true
+show-full-path-titles=true
+show-hidden-files=true
+show-home-icon-toolbar=false
+show-location-entry=false
+show-new-folder-icon-toolbar=true
+show-open-in-terminal-toolbar=true
+show-show-thumbnails-toolbar=false
+
+[preferences/menu-config]
+background-menu-open-in-terminal=true
+
+[search]
+search-reverse-sort=false
+search-sort-column='name'
+
+[window-state]
+bookmarks-expanded=true
+geometry='720x451+30+26'
+maximized=true
+my-computer-expanded=true
+side-pane-view='places'
+sidebar-bookmark-breakpoint=8
+sidebar-width=150
+start-with-sidebar=true
+start-with-status-bar=true
+start-with-toolbar=true

@@ -1,0 +1,96 @@
+[
+  {
+    "command": [
+      "/home/alwi/.local/share/inshellisense-themed/runtime/bin/npm",
+      "run",
+      "build"
+    ],
+    "exit": 0,
+    "output": "\n> @microsoft/inshellisense@0.1.0 build\n> tsc\n\n(node:4) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n(Use `node --trace-warnings ...` to show where the warning was created)\n"
+  },
+  {
+    "command": [
+      "/home/alwi/.local/share/inshellisense-themed/runtime/bin/node",
+      "/tmp/fedora-runtime-check/candidate/build/index.js",
+      "init",
+      "zsh"
+    ],
+    "exit": 0,
+    "output": "\n\n[[ -f '/tmp/fedora-runtime-check/candidate/.theme-data/init/zsh/init.zsh' ]] && source '/tmp/fedora-runtime-check/candidate/.theme-data/init/zsh/init.zsh'\n(node:23) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n(Use `node --trace-warnings ...` to show where the warning was created)\n"
+  },
+  {
+    "command": [
+      "/home/alwi/.local/share/inshellisense-themed/runtime/bin/node",
+      "/tmp/fedora-setup-stage/terminal/inshellisense/control/verify-theme.mjs",
+      "/tmp/fedora-runtime-check/candidate"
+    ],
+    "exit": 0,
+    "output": "THEME_PASS: border, panel, foreground, selection preserved, rounded corners\nICONS_PASS: runtime with user configuration emits Nerd Font command glyphs\nFILE_ICONS_PASS: cd/cat folder and file glyphs\nROOT_ICONS_PASS: command-prefix suggestions use Nerd Font icons\n(node:34) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n(Use `node --trace-warnings ...` to show where the warning was created)\n"
+  },
+  {
+    "command": [
+      "/home/alwi/.local/share/inshellisense-themed/runtime/bin/node",
+      "/tmp/fedora-setup-stage/terminal/inshellisense/control/verify-redraw-colors.mjs",
+      "/tmp/fedora-runtime-check/candidate"
+    ],
+    "exit": 0,
+    "output": "TRUECOLOR_PASS: 8 RGB colors preserved; indexed/default colors unchanged\n(node:48) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n(Use `node --trace-warnings ...` to show where the warning was created)\n"
+  },
+  {
+    "command": [
+      "/home/alwi/.local/share/inshellisense-themed/runtime/bin/node",
+      "/tmp/fedora-setup-stage/terminal/inshellisense/control/verify-foreground.mjs",
+      "/tmp/fedora-runtime-check/candidate"
+    ],
+    "exit": 0,
+    "output": "UNIT_PASS: parentheses, malformed stat, background exclusion, nested child, stopped process, unreadable fallback\n(node:55) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n(Use `node --trace-warnings ...` to show where the warning was created)\n"
+  },
+  {
+    "command": [
+      "/home/alwi/.local/share/inshellisense-themed/runtime/bin/node",
+      "/tmp/fedora-setup-stage/terminal/inshellisense/control/verify-path-commands.mjs",
+      "/tmp/fedora-runtime-check/candidate"
+    ],
+    "exit": 0,
+    "output": "PATH_INDEX_PASS: executable-only, directories/nonexec/broken links excluded; symlinks, dedupe, additions/removals, chmod refresh, empty/relative/changed PATH\nPATH_QUOTING_PASS: scan executes nothing; unusual command inserted as one word without shell substitution\nPATH_RUNTIME_PASS: rich spec wins without duplicate; runtime discovers add/remove without restart; live PATH changes applied\nPATH_BENCH: 3028 executable names; cold 24.93 ms; warm mean 0.0639 ms; CPU total 87.66 ms\n(node:62) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n(Use `node --trace-warnings ...` to show where the warning was created)\n"
+  },
+  {
+    "command": [
+      "/home/alwi/.local/share/inshellisense-themed/runtime/bin/node",
+      "/tmp/fedora-setup-stage/terminal/inshellisense/control/verify-modern-icons.mjs",
+      "/tmp/fedora-runtime-check/candidate"
+    ],
+    "exit": 0,
+    "output": "CATALOG_PASS: glyph validity, command variation, verbs, filenames, compound extensions, folders, safe fallback\n(node:74) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n(Use `node --trace-warnings ...` to show where the warning was created)\n"
+  },
+  {
+    "command": [
+      "/home/alwi/.local/share/inshellisense-themed/runtime/bin/node",
+      "/tmp/fedora-setup-stage/terminal/inshellisense/control/verify-neon.mjs",
+      "/tmp/fedora-runtime-check/candidate"
+    ],
+    "exit": 0,
+    "output": "NEON_PASS: half blocks, color, width/height bounds, disabled fallback, original patches preserved\n(node:81) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n(Use `node --trace-warnings ...` to show where the warning was created)\n"
+  },
+  {
+    "command": [
+      "/home/alwi/.local/share/inshellisense-themed/runtime/bin/npm",
+      "test",
+      "--",
+      "--runInBand",
+      "src/tests/utils/config.test.ts",
+      "src/tests/utils/ui.test.ts",
+      "src/tests/utils/constants.test.ts",
+      "src/tests/utils/suggestionManager.test.ts",
+      "src/tests/utils/suggestionRenderer.test.ts",
+      "src/tests/utils/suggestionManagerAlternateBuffer.test.ts"
+    ],
+    "exit": 0,
+    "output": "\n> @microsoft/inshellisense@0.1.0 test\n> node --experimental-vm-modules node_modules/jest/bin/jest.js --runInBand src/tests/utils/config.test.ts src/tests/utils/ui.test.ts src/tests/utils/constants.test.ts src/tests/utils/suggestionManager.test.ts src/tests/utils/suggestionRenderer.test.ts src/tests/utils/suggestionManagerAlternateBuffer.test.ts\n\n(node:103) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n(Use `node --trace-warnings ...` to show where the warning was created)\n(node:103) ExperimentalWarning: VM Modules is an experimental feature and might change at any time\n\u001b[0m\u001b[7m\u001b[1m\u001b[32m PASS \u001b[39m\u001b[22m\u001b[27m\u001b[0m \u001b[2msrc/tests/utils/\u001b[22m\u001b[1msuggestionManager.test.ts\u001b[22m\n\u001b[0m\u001b[7m\u001b[1m\u001b[32m PASS \u001b[39m\u001b[22m\u001b[27m\u001b[0m \u001b[2msrc/tests/utils/\u001b[22m\u001b[1msuggestionRenderer.test.ts\u001b[22m\n\u001b[0m\u001b[7m\u001b[1m\u001b[32m PASS \u001b[39m\u001b[22m\u001b[27m\u001b[0m \u001b[2msrc/tests/utils/\u001b[22m\u001b[1mui.test.ts\u001b[22m\n\u001b[0m\u001b[7m\u001b[1m\u001b[32m PASS \u001b[39m\u001b[22m\u001b[27m\u001b[0m \u001b[2msrc/tests/utils/\u001b[22m\u001b[1mconstants.test.ts\u001b[22m\n\u001b[0m\u001b[7m\u001b[1m\u001b[32m PASS \u001b[39m\u001b[22m\u001b[27m\u001b[0m \u001b[2msrc/tests/utils/\u001b[22m\u001b[1mconfig.test.ts\u001b[22m\n\u001b[0m\u001b[7m\u001b[1m\u001b[32m PASS \u001b[39m\u001b[22m\u001b[27m\u001b[0m \u001b[2msrc/tests/utils/\u001b[22m\u001b[1msuggestionManagerAlternateBuffer.test.ts\u001b[22m\n\n\u001b[1mTest Suites: \u001b[22m\u001b[1m\u001b[32m6 passed\u001b[39m\u001b[22m, 6 total\n\u001b[1mTests:       \u001b[22m\u001b[1m\u001b[32m95 passed\u001b[39m\u001b[22m, 95 total\n\u001b[1mSnapshots:   \u001b[22m0 total\n\u001b[1mTime:\u001b[22m        2.646 s\n\u001b[2mRan all test suites\u001b[22m\u001b[2m matching \u001b[22m/src\\/tests\\/utils\\/config.test.ts|src\\/tests\\/utils\\/ui.test.ts|src\\/tests\\/utils\\/constants.test.ts|src\\/tests\\/utils\\/suggestionManager.test.ts|src\\/tests\\/utils\\/suggestionRenderer.test.ts|src\\/tests\\/utils\\/suggestionManagerAlternateBuffer.test.ts/i\u001b[2m.\u001b[22m\n"
+  },
+  {
+    "check": "Micro PTY",
+    "result": "PASS",
+    "detail": "Copied plugins loaded; Ctrl-E wc reported counts; F5 benign Python path with spaces executed. Physical GNOME key delivery not tested."
+  }
+]

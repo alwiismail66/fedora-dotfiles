@@ -1,0 +1,30 @@
+#!/bin/bash
+set -euo pipefail
+command -v zenity >/dev/null || { printf 'zenity is required\n' >&2; exit 1; }
+selection=${NEMO_SCRIPT_SELECTED_FILE_PATHS-}
+selection=${selection%$'\n'}
+if [[ -z "$selection" || "$selection" == *$'\n'* ]]; then
+    zenity --error --no-markup --text="Please select exactly one symbolic link. Names containing newlines are not supported."
+    exit 1
+fi
+FILENAME=$selection
+if [[ ! -L "$FILENAME" ]]; then
+    zenity --error --no-markup --text="The selected item is not a symbolic link."
+    exit 1
+fi
+CURRENT_TARGET=$(readlink -- "$FILENAME")
+
+if ! NewLink=$(zenity --entry --title="Edit Symlink" --text="Enter the new target:" --entry-text="$CURRENT_TARGET"); then exit 0; fi
+[[ -n "$NewLink" ]] || exit 0
+zenity --question --no-markup --title="Confirm Symlink Update" --text="Link: $FILENAME
+Old target: $CURRENT_TARGET
+New target: $NewLink
+
+Update this link?" || exit 0
+# -T prevents following a link to a directory; -n prevents dereferencing.
+if ln -sfnT -- "$NewLink" "$FILENAME"; then
+    zenity --info --no-markup --text="Symbolic link updated successfully."
+else
+    zenity --error --no-markup --text="Could not update the symbolic link."
+    exit 1
+fi

@@ -1,0 +1,9 @@
+*out
+*logs
+*actions
+*notifications
+*tools
+plugins
+tmp
+user_trunk.yaml
+user.yaml

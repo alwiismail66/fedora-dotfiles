@@ -1,0 +1,15 @@
+# Generated theme state
+current_theme.zsh
+secondary_theme.zsh
+theme_overlay.zsh
+
+# Zsh generated files
+*.zwc
+*.zwc.old
+*zcompdump*
+
+# Plugin-manager and local test state
+._zi
+/.zunit-tool/
+/tests/_output/
+/zunit.git/

@@ -1,0 +1,23 @@
+* text=auto eol=lf
+
+*.md text diff=markdown
+*.yml text
+*.yaml text
+*.ini text
+
+*.zsh text diff=zsh
+functions/* text diff=zsh
+chroma/* text diff=zsh
+completions/* text diff=zsh
+lib/* text diff=zsh
+tests/integration/* text diff=zsh
+
+*.gif binary
+*.png binary
+
+.gitattributes export-ignore
+.github/ export-ignore
+.gitignore export-ignore
+.trunk/ export-ignore
+.zunit.yml export-ignore
+tests/ export-ignore

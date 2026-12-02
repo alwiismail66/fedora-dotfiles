@@ -1,0 +1,66 @@
+{
+  "terminal_versions": {
+    "wezterm --version": {
+      "exit": 0,
+      "stdout": "wezterm 20261127_091011_1026152a\n",
+      "stderr": ""
+    },
+    "zsh --version": {
+      "exit": 0,
+      "stdout": "zsh 5.9.2 (x86_64-pc-linux-gnu)\n",
+      "stderr": ""
+    },
+    "tmux -V": {
+      "exit": 0,
+      "stdout": "tmux 3.8\n",
+      "stderr": ""
+    },
+    "oh-my-posh version": {
+      "exit": 0,
+      "stdout": "28.10.0\n",
+      "stderr": ""
+    },
+    "fzf --version": {
+      "exit": 0,
+      "stdout": "0.74.4 (Homebrew)\n",
+      "stderr": ""
+    },
+    "/home/alwi/.local/share/inshellisense-themed/runtime/bin/node --version": {
+      "exit": 0,
+      "stdout": "v22.23.5\n",
+      "stderr": ""
+    },
+    "rpm -q glibc python3 libX11 zsh wezterm tmux oh-my-posh": {
+      "exit": 0,
+      "stdout": "glibc-2.43-9.fc44.x86_64\npython3-3.14.10-1.fc44.x86_64\nlibX11-1.8.13-3.fc44.x86_64\nzsh-5.9-21.fc44.x86_64\nwezterm-20261127_091011_1026152a-0.x86_64\ntmux-3.8-2.fc44.x86_64\noh-my-posh-28.10.0-3.fc44.x86_64\n",
+      "stderr": ""
+    }
+  },
+  "desktop_packages": "nemo-6.6.3-3.fc44.x86_64\nnemo-python-6.6.0-3.fc44.x86_64\npeazip-11.4.0.LINUX.Qt6-1.x86_64\nmicro-2.0.15-1.fc44.x86_64\npgcli-4.7.1-1.fc44.noarch\nzenity-4.2.2-1.fc44.x86_64\npython3-gobject-3.56.3-1.fc44.x86_64\n",
+  "featherpad": "\nFeatherPad - Lightweight Qt plain text editor\n\n            ID: com.github.FeatherPad\n           Ref: app/com.github.FeatherPad/x86_64/stable\n          Arch: x86_64\n        Branch: stable\n       License: GPL-3.0\n        Origin: fedora\n    Collection: \n  Installation: system\nInstalled Size: 3.8\u00a0MB\n       Runtime: org.fedoraproject.KDE6Platform/x86_64/f45\n           Sdk: org.fedoraproject.KDE6Sdk/x86_64/f45\n\n        Commit: 44f93aff97b5f25ce490f5e597413835022c86dc421ad66abcffa7a5098e75da\n       Subject: Export com.github.FeatherPad\n          Date: 2026-11-03 00:06:46 +0000\n        Alt-id: 0b5f57c35e7c0e4b5e05b93d91bccb2fc56071376c5a46cceb0185ac515b6c16\n",
+  "required": [
+    "git",
+    "python3",
+    "python3-gobject",
+    "libX11",
+    "zsh",
+    "wezterm",
+    "oh-my-posh",
+    "fzf",
+    "tmux",
+    "nemo",
+    "nemo-python",
+    "zenity",
+    "peazip",
+    "micro",
+    "pgcli",
+    "Flatpak com.github.FeatherPad"
+  ],
+  "fonts": [
+    "FiraCode Nerd Font",
+    "Cascadia Mono",
+    "MesloLGS NF",
+    "JetBrains Mono",
+    "Noto Color Emoji"
+  ]
+}

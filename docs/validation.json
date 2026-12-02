@@ -1,0 +1,27 @@
+[
+  {
+    "check": "pgcli parser and recognized keys",
+    "result": "PASS",
+    "detail": "All keys recognized; no DSN/query/tunnel credentials; no database connection."
+  },
+  {
+    "check": "FeatherPad theme transformations",
+    "result": "PASS",
+    "detail": "Light/dark transformations preserve unrelated settings; service active. Actual GUI theme switch not retested."
+  },
+  {
+    "check": "Nemo actions/scripts fixtures",
+    "result": "PASS",
+    "detail": "7 actions parsed/dependencies found; symlink edit/cancel/remove and terminal cwd quoting tested. Actual Nemo clicks not retested."
+  },
+  {
+    "check": "Nemo schema validation and GNOME capture",
+    "result": "PASS",
+    "detail": "8 Nemo schemas validated; 29 ACTIVE GNOME extensions captured; no extension settings applied."
+  },
+  {
+    "check": "isolated file restore",
+    "result": "PASS",
+    "detail": "All 9 file components previewed/restored with exact hashes; overwrite snapshot retained."
+  }
+]

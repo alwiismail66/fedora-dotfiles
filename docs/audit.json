@@ -1,0 +1,55 @@
+{
+  "desktop": {
+    "gnome-version": {
+      "exit": 0,
+      "stdout": "GNOME Shell 50.6\n",
+      "stderr": ""
+    },
+    "featherpad-service": {
+      "exit": 0,
+      "stdout": "active\n",
+      "stderr": ""
+    },
+    "featherpad-enabled": {
+      "exit": 0,
+      "stdout": "enabled\n",
+      "stderr": ""
+    },
+    "folder-default": {
+      "exit": 0,
+      "stdout": "nemo.desktop\n",
+      "stderr": ""
+    },
+    "packages": {
+      "exit": 0,
+      "stdout": "nemo-6.6.3-3.fc44.x86_64\nnemo-python-6.6.0-3.fc44.x86_64\npeazip-11.4.0.LINUX.Qt6-1.x86_64\nmicro-2.0.15-1.fc44.x86_64\npgcli-4.7.1-1.fc44.noarch\nzenity-4.2.2-1.fc44.x86_64\npython3-gobject-3.56.3-1.fc44.x86_64\n",
+      "stderr": ""
+    }
+  },
+  "checks": [
+    {
+      "command": [
+        "git",
+        "apply",
+        "/tmp/fedora-setup-stage/terminal/inshellisense/control/theme.patch"
+      ],
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "python3",
+        "/tmp/fedora-setup-stage/docs/shortcuts/render-report.py"
+      ],
+      "exit": 0,
+      "output": "Rendered 854 entries\n"
+    }
+  ],
+  "active_extensions": 29,
+  "not_active": [
+    "always-indicator@martin.zurowietz.de",
+    "notification-icons@muhammad_ans.github",
+    "notification-icons@jiggak.io",
+    "Vitals@CoreCoding.com"
+  ]
+}

@@ -1,0 +1,3705 @@
+{
+  "format": 1,
+  "created": "2026-12-02T14:04:18.704688+07:00",
+  "source_home": "/home/alwi",
+  "files": [
+    {
+      "source": "/home/alwi/.config/wezterm/caps-state.py",
+      "file": "terminal/wezterm/home/.config/wezterm/caps-state.py",
+      "target": ".config/wezterm/caps-state.py",
+      "component": "wezterm",
+      "sha256": "6496ae8a35317692fa13dd17c36e262be8bf9efd1880f92adc5b6e89209b71fb",
+      "mode": 420,
+      "original_sha256": "6496ae8a35317692fa13dd17c36e262be8bf9efd1880f92adc5b6e89209b71fb"
+    },
+    {
+      "source": "/home/alwi/.config/wezterm/shell-program.zsh",
+      "file": "terminal/wezterm/home/.config/wezterm/shell-program.zsh",
+      "target": ".config/wezterm/shell-program.zsh",
+      "component": "wezterm",
+      "sha256": "67234a520d4e2393e2eb5ef82f4c0fdbcf16cb57e7108ef21d017a99e688a228",
+      "mode": 420,
+      "original_sha256": "67234a520d4e2393e2eb5ef82f4c0fdbcf16cb57e7108ef21d017a99e688a228"
+    },
+    {
+      "source": "/home/alwi/.config/wezterm/wezterm.lua",
+      "file": "terminal/wezterm/home/.config/wezterm/wezterm.lua",
+      "target": ".config/wezterm/wezterm.lua",
+      "component": "wezterm",
+      "sha256": "0614a69550d6e2e0ca104d2e4eab1215dfed03ceb07377129b669696a6c5300d",
+      "mode": 420,
+      "original_sha256": "0614a69550d6e2e0ca104d2e4eab1215dfed03ceb07377129b669696a6c5300d"
+    },
+    {
+      "source": "/home/alwi/.config/ohmyposh/.mytheme.omp.json",
+      "file": "terminal/oh-my-posh/home/.config/ohmyposh/.mytheme.omp.json",
+      "target": ".config/ohmyposh/.mytheme.omp.json",
+      "component": "oh-my-posh",
+      "sha256": "5706075db457fd937a920283c570cdc493df87d11d02b3a985c15e5fb4afb35d",
+      "mode": 420,
+      "original_sha256": "5706075db457fd937a920283c570cdc493df87d11d02b3a985c15e5fb4afb35d"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/.github/ISSUE_TEMPLATE/bug_report.md",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/.github/ISSUE_TEMPLATE/bug_report.md",
+      "target": ".zsh/fzf-tab/.github/ISSUE_TEMPLATE/bug_report.md",
+      "component": "zsh",
+      "sha256": "2e58a9c3eab0de80b52fc5649a130bbad18f529305a406b85078eb48afbf0f1f",
+      "mode": 420,
+      "original_sha256": "2e58a9c3eab0de80b52fc5649a130bbad18f529305a406b85078eb48afbf0f1f"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/.github/ISSUE_TEMPLATE/feature_request.md",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/.github/ISSUE_TEMPLATE/feature_request.md",
+      "target": ".zsh/fzf-tab/.github/ISSUE_TEMPLATE/feature_request.md",
+      "component": "zsh",
+      "sha256": "58ea5aa3b4b203a236fa5e49d8acdbd6be419c08998ba2da1003718c7933a678",
+      "mode": 420,
+      "original_sha256": "58ea5aa3b4b203a236fa5e49d8acdbd6be419c08998ba2da1003718c7933a678"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/.github/ISSUE_TEMPLATE/question.md",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/.github/ISSUE_TEMPLATE/question.md",
+      "target": ".zsh/fzf-tab/.github/ISSUE_TEMPLATE/question.md",
+      "component": "zsh",
+      "sha256": "177eed756eab8dfb17898fd74265bbed9cf7bec4230b28c0ae2f57b54e301825",
+      "mode": 420,
+      "original_sha256": "177eed756eab8dfb17898fd74265bbed9cf7bec4230b28c0ae2f57b54e301825"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/.github/workflows/linux.yaml",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/.github/workflows/linux.yaml",
+      "target": ".zsh/fzf-tab/.github/workflows/linux.yaml",
+      "component": "zsh",
+      "sha256": "c6b5510ec1db38b2325eaadc516b100f1375f8b9c8a9688889db3a47ee5efc62",
+      "mode": 420,
+      "original_sha256": "c6b5510ec1db38b2325eaadc516b100f1375f8b9c8a9688889db3a47ee5efc62"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/.github/workflows/macos.yaml",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/.github/workflows/macos.yaml",
+      "target": ".zsh/fzf-tab/.github/workflows/macos.yaml",
+      "component": "zsh",
+      "sha256": "8f4b0e266fcc7d00fd9c268c2854bae5704ad73378bd4c6087776411cf811c8c",
+      "mode": 420,
+      "original_sha256": "8f4b0e266fcc7d00fd9c268c2854bae5704ad73378bd4c6087776411cf811c8c"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/.github/workflows/zsh.yaml",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/.github/workflows/zsh.yaml",
+      "target": ".zsh/fzf-tab/.github/workflows/zsh.yaml",
+      "component": "zsh",
+      "sha256": "3b69764098a6bdc9d1f017ab0ffa25ea31d06a9884150c3566c0f74a894bd17d",
+      "mode": 420,
+      "original_sha256": "3b69764098a6bdc9d1f017ab0ffa25ea31d06a9884150c3566c0f74a894bd17d"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/.gitignore",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/.gitignore",
+      "target": ".zsh/fzf-tab/.gitignore",
+      "component": "zsh",
+      "sha256": "139017a3e85d4a79a7b053bf85c3a1fe224f1e4f2b015024b69802211bb8e9dc",
+      "mode": 420,
+      "original_sha256": "139017a3e85d4a79a7b053bf85c3a1fe224f1e4f2b015024b69802211bb8e9dc"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/LICENSE",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/LICENSE",
+      "target": ".zsh/fzf-tab/LICENSE",
+      "component": "zsh",
+      "sha256": "63809139eb840f5055aac21f84b44fde5a8b0a0ddd3b7bb72dfaed2fe982b2ce",
+      "mode": 420,
+      "original_sha256": "63809139eb840f5055aac21f84b44fde5a8b0a0ddd3b7bb72dfaed2fe982b2ce"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/README.md",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/README.md",
+      "target": ".zsh/fzf-tab/README.md",
+      "component": "zsh",
+      "sha256": "555a767489f4a0ae365437c89808e28a37193affaa9164210c6607a53eb18e68",
+      "mode": 420,
+      "original_sha256": "555a767489f4a0ae365437c89808e28a37193affaa9164210c6607a53eb18e68"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/fzf-tab.plugin.zsh",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/fzf-tab.plugin.zsh",
+      "target": ".zsh/fzf-tab/fzf-tab.plugin.zsh",
+      "component": "zsh",
+      "sha256": "77c57be7980e35dc9454ef655e6e88f1c98e1cbf0da9e5bab80a0c90084f1833",
+      "mode": 420,
+      "original_sha256": "77c57be7980e35dc9454ef655e6e88f1c98e1cbf0da9e5bab80a0c90084f1833"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/fzf-tab.zsh",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/fzf-tab.zsh",
+      "target": ".zsh/fzf-tab/fzf-tab.zsh",
+      "component": "zsh",
+      "sha256": "8862082296820d1dc697fce607934f3ac4a938cd5d503844c6c5002cbde275ce",
+      "mode": 420,
+      "original_sha256": "8862082296820d1dc697fce607934f3ac4a938cd5d503844c6c5002cbde275ce"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/lib/-ftb-build-module",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/lib/-ftb-build-module",
+      "target": ".zsh/fzf-tab/lib/-ftb-build-module",
+      "component": "zsh",
+      "sha256": "88e395d2fb7cd1291cfb74cb60721691ddeed8c26c7b19e13f26d24bfcacd02e",
+      "mode": 420,
+      "original_sha256": "88e395d2fb7cd1291cfb74cb60721691ddeed8c26c7b19e13f26d24bfcacd02e"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/lib/-ftb-colorize",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/lib/-ftb-colorize",
+      "target": ".zsh/fzf-tab/lib/-ftb-colorize",
+      "component": "zsh",
+      "sha256": "b7a84b6a1ee7f79407f9da63b0709d7e6ada241bfadd25d579308addf63dbf55",
+      "mode": 420,
+      "original_sha256": "b7a84b6a1ee7f79407f9da63b0709d7e6ada241bfadd25d579308addf63dbf55"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/lib/-ftb-fzf",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/lib/-ftb-fzf",
+      "target": ".zsh/fzf-tab/lib/-ftb-fzf",
+      "component": "zsh",
+      "sha256": "f43bfe8671861a4ae48c7cba079476910ffff9bb14000c6558093f2b918be505",
+      "mode": 493,
+      "original_sha256": "f43bfe8671861a4ae48c7cba079476910ffff9bb14000c6558093f2b918be505"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/lib/-ftb-generate-complist",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/lib/-ftb-generate-complist",
+      "target": ".zsh/fzf-tab/lib/-ftb-generate-complist",
+      "component": "zsh",
+      "sha256": "556c8d1c0d14f3bbe7c39952170ce9262a944f06424b6994918ee3951229c9b8",
+      "mode": 420,
+      "original_sha256": "556c8d1c0d14f3bbe7c39952170ce9262a944f06424b6994918ee3951229c9b8"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/lib/-ftb-generate-header",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/lib/-ftb-generate-header",
+      "target": ".zsh/fzf-tab/lib/-ftb-generate-header",
+      "component": "zsh",
+      "sha256": "666c64e7dbf56ec296873b101dda788c2b5f777b54f8736f0f176d11d2c8ce19",
+      "mode": 420,
+      "original_sha256": "666c64e7dbf56ec296873b101dda788c2b5f777b54f8736f0f176d11d2c8ce19"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/lib/-ftb-generate-query",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/lib/-ftb-generate-query",
+      "target": ".zsh/fzf-tab/lib/-ftb-generate-query",
+      "component": "zsh",
+      "sha256": "3b1ab4ae66a9a62e318833286d9aa381492628c5ce8a48d5dbf720094c136bde",
+      "mode": 420,
+      "original_sha256": "3b1ab4ae66a9a62e318833286d9aa381492628c5ce8a48d5dbf720094c136bde"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/lib/-ftb-preview.tpl",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/lib/-ftb-preview.tpl",
+      "target": ".zsh/fzf-tab/lib/-ftb-preview.tpl",
+      "component": "zsh",
+      "sha256": "7f6553ec1dbed8ffe88857c9767cde21aa18d7b77a24abe04b6d31652c41e0b6",
+      "mode": 493,
+      "original_sha256": "7f6553ec1dbed8ffe88857c9767cde21aa18d7b77a24abe04b6d31652c41e0b6"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/lib/-ftb-version",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/lib/-ftb-version",
+      "target": ".zsh/fzf-tab/lib/-ftb-version",
+      "component": "zsh",
+      "sha256": "4969ba9bb006219ac33e559f8d2aca484d9940e3f2988f492db1c1e1de5b9a2e",
+      "mode": 420,
+      "original_sha256": "4969ba9bb006219ac33e559f8d2aca484d9940e3f2988f492db1c1e1de5b9a2e"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/lib/ftb-switch-group",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/lib/ftb-switch-group",
+      "target": ".zsh/fzf-tab/lib/ftb-switch-group",
+      "component": "zsh",
+      "sha256": "dbc032df1479228d0db75bfb0d7cab57219124d7bb98ad2e18d5d6343628037b",
+      "mode": 420,
+      "original_sha256": "dbc032df1479228d0db75bfb0d7cab57219124d7bb98ad2e18d5d6343628037b"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/lib/ftb-tmux-popup",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/lib/ftb-tmux-popup",
+      "target": ".zsh/fzf-tab/lib/ftb-tmux-popup",
+      "component": "zsh",
+      "sha256": "05a0f9e04e0c2666f0384ebf7b3966645f4fd6e5e8c9dd32c53175db81424192",
+      "mode": 493,
+      "original_sha256": "05a0f9e04e0c2666f0384ebf7b3966645f4fd6e5e8c9dd32c53175db81424192"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/lib/zsh-ls-colors/LICENSE",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/lib/zsh-ls-colors/LICENSE",
+      "target": ".zsh/fzf-tab/lib/zsh-ls-colors/LICENSE",
+      "component": "zsh",
+      "sha256": "17f3568d22ae553d17059db64b0706b0f56a7dd3c5fc13b496ebe99c4a513aa1",
+      "mode": 420,
+      "original_sha256": "17f3568d22ae553d17059db64b0706b0f56a7dd3c5fc13b496ebe99c4a513aa1"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/lib/zsh-ls-colors/README.md",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/lib/zsh-ls-colors/README.md",
+      "target": ".zsh/fzf-tab/lib/zsh-ls-colors/README.md",
+      "component": "zsh",
+      "sha256": "796003ffce75ee37a8178309743b12d96c69f53f8e255bd9b0ce31dd04a976bb",
+      "mode": 420,
+      "original_sha256": "796003ffce75ee37a8178309743b12d96c69f53f8e255bd9b0ce31dd04a976bb"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/lib/zsh-ls-colors/demo",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/lib/zsh-ls-colors/demo",
+      "target": ".zsh/fzf-tab/lib/zsh-ls-colors/demo",
+      "component": "zsh",
+      "sha256": "09cdc55ae33c763ad97d19a35c0d373cb2d96d8ad3ff345a808b53e9aaee2cff",
+      "mode": 493,
+      "original_sha256": "09cdc55ae33c763ad97d19a35c0d373cb2d96d8ad3ff345a808b53e9aaee2cff"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/lib/zsh-ls-colors/ls-colors.zsh",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/lib/zsh-ls-colors/ls-colors.zsh",
+      "target": ".zsh/fzf-tab/lib/zsh-ls-colors/ls-colors.zsh",
+      "component": "zsh",
+      "sha256": "e7f3cadbee261a22f85d9578da40b0ccb1f0f86af1c8e00be970eabcbe60de42",
+      "mode": 420,
+      "original_sha256": "e7f3cadbee261a22f85d9578da40b0ccb1f0f86af1c8e00be970eabcbe60de42"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/modules/.cvsignore",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/modules/.cvsignore",
+      "target": ".zsh/fzf-tab/modules/.cvsignore",
+      "component": "zsh",
+      "sha256": "19a9f929a1bbb570370fc2beb807f046adefcb41156863fe46366c0602c4c465",
+      "mode": 420,
+      "original_sha256": "19a9f929a1bbb570370fc2beb807f046adefcb41156863fe46366c0602c4c465"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/modules/.distfiles",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/modules/.distfiles",
+      "target": ".zsh/fzf-tab/modules/.distfiles",
+      "component": "zsh",
+      "sha256": "3d689222ff34e6866cb66419cfadc7aa9a6fb747e427529b4163febf82c3290b",
+      "mode": 420,
+      "original_sha256": "3d689222ff34e6866cb66419cfadc7aa9a6fb747e427529b4163febf82c3290b"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/modules/.editorconfig",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/modules/.editorconfig",
+      "target": ".zsh/fzf-tab/modules/.editorconfig",
+      "component": "zsh",
+      "sha256": "db8e3fe9fce4b8a4134be4d724ad7970a9947e756e74827db632df8859dd8f8a",
+      "mode": 420,
+      "original_sha256": "db8e3fe9fce4b8a4134be4d724ad7970a9947e756e74827db632df8859dd8f8a"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/modules/.gitignore",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/modules/.gitignore",
+      "target": ".zsh/fzf-tab/modules/.gitignore",
+      "component": "zsh",
+      "sha256": "2abeab6eabce975b0d147a4adb577bfc054b54742ac87b99f5ea673760a5781f",
+      "mode": 420,
+      "original_sha256": "2abeab6eabce975b0d147a4adb577bfc054b54742ac87b99f5ea673760a5781f"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/modules/.preconfig",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/modules/.preconfig",
+      "target": ".zsh/fzf-tab/modules/.preconfig",
+      "component": "zsh",
+      "sha256": "d50ac8774ddceafc18a16e846af479563eb8c305444c015c6eaef672836d3c9b",
+      "mode": 493,
+      "original_sha256": "d50ac8774ddceafc18a16e846af479563eb8c305444c015c6eaef672836d3c9b"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/modules/Src/aloxaf/.gitignore",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/modules/Src/aloxaf/.gitignore",
+      "target": ".zsh/fzf-tab/modules/Src/aloxaf/.gitignore",
+      "component": "zsh",
+      "sha256": "bbcc9bfd7b55f8189bfef0a5eb23256c5195184b036254faaf9dbb35f0cada56",
+      "mode": 420,
+      "original_sha256": "bbcc9bfd7b55f8189bfef0a5eb23256c5195184b036254faaf9dbb35f0cada56"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/modules/Src/fzftab.c",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/modules/Src/fzftab.c",
+      "target": ".zsh/fzf-tab/modules/Src/fzftab.c",
+      "component": "zsh",
+      "sha256": "96647086d0a5f26ef464a73fc71114d6cd6b4f4f461e11c218ef8dfe7d09cfca",
+      "mode": 420,
+      "original_sha256": "96647086d0a5f26ef464a73fc71114d6cd6b4f4f461e11c218ef8dfe7d09cfca"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/modules/Src/fzftab.mdd",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/modules/Src/fzftab.mdd",
+      "target": ".zsh/fzf-tab/modules/Src/fzftab.mdd",
+      "component": "zsh",
+      "sha256": "7017431158f2ed672f40cce058280bec6460ee1cd88bca1282051ce6d693e6bb",
+      "mode": 420,
+      "original_sha256": "7017431158f2ed672f40cce058280bec6460ee1cd88bca1282051ce6d693e6bb"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/test/.gitignore",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/test/.gitignore",
+      "target": ".zsh/fzf-tab/test/.gitignore",
+      "component": "zsh",
+      "sha256": "744f23f8b909f54fe61504f693f18b389aa5f5c7bd5b8a9f492c2b5ad7d52fdd",
+      "mode": 420,
+      "original_sha256": "744f23f8b909f54fe61504f693f18b389aa5f5c7bd5b8a9f492c2b5ad7d52fdd"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/test/comptest",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/test/comptest",
+      "target": ".zsh/fzf-tab/test/comptest",
+      "component": "zsh",
+      "sha256": "a973fefed3aa383faf41860fa672699dc658e4441f11228757d6c4819883a75f",
+      "mode": 420,
+      "original_sha256": "a973fefed3aa383faf41860fa672699dc658e4441f11228757d6c4819883a75f"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/test/fzftab.ztst",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/test/fzftab.ztst",
+      "target": ".zsh/fzf-tab/test/fzftab.ztst",
+      "component": "zsh",
+      "sha256": "d9c2e7e5763c3cc2d006633d429c9be6f4f116e4563c3fd329da615e1bd27ab4",
+      "mode": 420,
+      "original_sha256": "d9c2e7e5763c3cc2d006633d429c9be6f4f116e4563c3fd329da615e1bd27ab4"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/test/runtests.zsh",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/test/runtests.zsh",
+      "target": ".zsh/fzf-tab/test/runtests.zsh",
+      "component": "zsh",
+      "sha256": "bbc07d88533a557d5df6613048378e64d13ad29c878a2d27747475d055bf903e",
+      "mode": 420,
+      "original_sha256": "bbc07d88533a557d5df6613048378e64d13ad29c878a2d27747475d055bf903e"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/test/select",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/test/select",
+      "target": ".zsh/fzf-tab/test/select",
+      "component": "zsh",
+      "sha256": "60fa22d934d123bfb9ff32463dcbdf419697c4d440204d0dc21763a88a4c1736",
+      "mode": 493,
+      "original_sha256": "60fa22d934d123bfb9ff32463dcbdf419697c4d440204d0dc21763a88a4c1736"
+    },
+    {
+      "source": "/home/alwi/.zsh/fzf-tab/test/ztst.zsh",
+      "file": "terminal/zsh/home/.zsh/fzf-tab/test/ztst.zsh",
+      "target": ".zsh/fzf-tab/test/ztst.zsh",
+      "component": "zsh",
+      "sha256": "7a3fd3bb148fc00939f7704f8fccfa8b1f527be0427e2e8795b5550d49e53232",
+      "mode": 493,
+      "original_sha256": "7a3fd3bb148fc00939f7704f8fccfa8b1f527be0427e2e8795b5550d49e53232"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/.editorconfig",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/.editorconfig",
+      "target": ".zsh/zsh-autosuggestions/.editorconfig",
+      "component": "zsh",
+      "sha256": "214e09a2a47274427b6707d1ea47815deeaa9fd182ec7be8c59b2cc6ffb313cd",
+      "mode": 420,
+      "original_sha256": "214e09a2a47274427b6707d1ea47815deeaa9fd182ec7be8c59b2cc6ffb313cd"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/.github/ISSUE_TEMPLATE/bug-report.md",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/.github/ISSUE_TEMPLATE/bug-report.md",
+      "target": ".zsh/zsh-autosuggestions/.github/ISSUE_TEMPLATE/bug-report.md",
+      "component": "zsh",
+      "sha256": "36cf6ec881f61c2e3b27f16f1895c4049779e90d3bfc1c28e22af6a4a8f94b61",
+      "mode": 420,
+      "original_sha256": "36cf6ec881f61c2e3b27f16f1895c4049779e90d3bfc1c28e22af6a4a8f94b61"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/.github/ISSUE_TEMPLATE/feature_request.md",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/.github/ISSUE_TEMPLATE/feature_request.md",
+      "target": ".zsh/zsh-autosuggestions/.github/ISSUE_TEMPLATE/feature_request.md",
+      "component": "zsh",
+      "sha256": "6bca6776d153760eecd424366a056fcb2f3252570509530ba97eed8a38ee2789",
+      "mode": 420,
+      "original_sha256": "6bca6776d153760eecd424366a056fcb2f3252570509530ba97eed8a38ee2789"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/.github/workflows/integration.yml",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/.github/workflows/integration.yml",
+      "target": ".zsh/zsh-autosuggestions/.github/workflows/integration.yml",
+      "component": "zsh",
+      "sha256": "68c8e25d810b66aa393b420c81caedb53e946488e95f48bf58d5505b8ddad6ed",
+      "mode": 420,
+      "original_sha256": "68c8e25d810b66aa393b420c81caedb53e946488e95f48bf58d5505b8ddad6ed"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/.gitignore",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/.gitignore",
+      "target": ".zsh/zsh-autosuggestions/.gitignore",
+      "component": "zsh",
+      "sha256": "2857c848999bf4aa6b56b593ce1c53384a744af1584ffc6446c9a1bc6e56b633",
+      "mode": 420,
+      "original_sha256": "2857c848999bf4aa6b56b593ce1c53384a744af1584ffc6446c9a1bc6e56b633"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/.rspec",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/.rspec",
+      "target": ".zsh/zsh-autosuggestions/.rspec",
+      "component": "zsh",
+      "sha256": "72534cfc292a60011d53c4e1a319191e51fa2b43f5ef14726ea63b1035f1f763",
+      "mode": 420,
+      "original_sha256": "72534cfc292a60011d53c4e1a319191e51fa2b43f5ef14726ea63b1035f1f763"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/.rubocop.yml",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/.rubocop.yml",
+      "target": ".zsh/zsh-autosuggestions/.rubocop.yml",
+      "component": "zsh",
+      "sha256": "d5b2bbe65472b2475a459d1c1b36618bc7493e82423f2dbf5438e6b93c182946",
+      "mode": 420,
+      "original_sha256": "d5b2bbe65472b2475a459d1c1b36618bc7493e82423f2dbf5438e6b93c182946"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/.ruby-version",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/.ruby-version",
+      "target": ".zsh/zsh-autosuggestions/.ruby-version",
+      "component": "zsh",
+      "sha256": "8a81c718d7e78b74b27f8ec3313bbcec2a7acd1df926e6e72c71561996726595",
+      "mode": 420,
+      "original_sha256": "8a81c718d7e78b74b27f8ec3313bbcec2a7acd1df926e6e72c71561996726595"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/CHANGELOG.md",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/CHANGELOG.md",
+      "target": ".zsh/zsh-autosuggestions/CHANGELOG.md",
+      "component": "zsh",
+      "sha256": "e72380761324a53d3b999ce091b3b31f8891f47493f69dc576a906cbd07b959e",
+      "mode": 420,
+      "original_sha256": "e72380761324a53d3b999ce091b3b31f8891f47493f69dc576a906cbd07b959e"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/DESCRIPTION",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/DESCRIPTION",
+      "target": ".zsh/zsh-autosuggestions/DESCRIPTION",
+      "component": "zsh",
+      "sha256": "ba8c563e44f2073f32b5bf6108c7125b68214ee13281f7921b5faf2dcd330cdd",
+      "mode": 420,
+      "original_sha256": "ba8c563e44f2073f32b5bf6108c7125b68214ee13281f7921b5faf2dcd330cdd"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/Dockerfile",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/Dockerfile",
+      "target": ".zsh/zsh-autosuggestions/Dockerfile",
+      "component": "zsh",
+      "sha256": "11107d151b676402750d4921aba2c2015c264b2f9d85dd213a76e70443629e1c",
+      "mode": 420,
+      "original_sha256": "11107d151b676402750d4921aba2c2015c264b2f9d85dd213a76e70443629e1c"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/Gemfile",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/Gemfile",
+      "target": ".zsh/zsh-autosuggestions/Gemfile",
+      "component": "zsh",
+      "sha256": "faebc59c0a125554de68b45f60d12385ada359f85e52ca6418d61b7766edeee1",
+      "mode": 420,
+      "original_sha256": "faebc59c0a125554de68b45f60d12385ada359f85e52ca6418d61b7766edeee1"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/Gemfile.lock",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/Gemfile.lock",
+      "target": ".zsh/zsh-autosuggestions/Gemfile.lock",
+      "component": "zsh",
+      "sha256": "32d3a9576d3845bd23c2934c0f445e8702f6cc7c3bd29397f9c185e981759b7a",
+      "mode": 420,
+      "original_sha256": "32d3a9576d3845bd23c2934c0f445e8702f6cc7c3bd29397f9c185e981759b7a"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/INSTALL.md",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/INSTALL.md",
+      "target": ".zsh/zsh-autosuggestions/INSTALL.md",
+      "component": "zsh",
+      "sha256": "a7a60b42bb680982014878df763edcc2ff2d47cd91f6d2240f598aefee155dc8",
+      "mode": 420,
+      "original_sha256": "a7a60b42bb680982014878df763edcc2ff2d47cd91f6d2240f598aefee155dc8"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/LICENSE",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/LICENSE",
+      "target": ".zsh/zsh-autosuggestions/LICENSE",
+      "component": "zsh",
+      "sha256": "4598a6be0b8d7f2b708da5259d2a30d4e15e59b3c66781bab9e27744a9f859d8",
+      "mode": 420,
+      "original_sha256": "4598a6be0b8d7f2b708da5259d2a30d4e15e59b3c66781bab9e27744a9f859d8"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/Makefile",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/Makefile",
+      "target": ".zsh/zsh-autosuggestions/Makefile",
+      "component": "zsh",
+      "sha256": "8910b320da592565d727a401c3f6c8f36b5f95627823bab01d72eb8aca7d1e6e",
+      "mode": 420,
+      "original_sha256": "8910b320da592565d727a401c3f6c8f36b5f95627823bab01d72eb8aca7d1e6e"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/README.md",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/README.md",
+      "target": ".zsh/zsh-autosuggestions/README.md",
+      "component": "zsh",
+      "sha256": "07e006d374bebd600af168635db6b5250d4a329347038de6e05af0b35154c635",
+      "mode": 420,
+      "original_sha256": "07e006d374bebd600af168635db6b5250d4a329347038de6e05af0b35154c635"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/URL",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/URL",
+      "target": ".zsh/zsh-autosuggestions/URL",
+      "component": "zsh",
+      "sha256": "f41ad34a2fa1a854216a9fd96c321deaf00786a2ec1570d0f93c7050c5d6d7a3",
+      "mode": 420,
+      "original_sha256": "f41ad34a2fa1a854216a9fd96c321deaf00786a2ec1570d0f93c7050c5d6d7a3"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/VERSION",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/VERSION",
+      "target": ".zsh/zsh-autosuggestions/VERSION",
+      "component": "zsh",
+      "sha256": "dd5bfb858c63ba44ee33de4e8be272f6bb88529dd80262394bf6088d0b50b305",
+      "mode": 420,
+      "original_sha256": "dd5bfb858c63ba44ee33de4e8be272f6bb88529dd80262394bf6088d0b50b305"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/ZSH_VERSIONS",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/ZSH_VERSIONS",
+      "target": ".zsh/zsh-autosuggestions/ZSH_VERSIONS",
+      "component": "zsh",
+      "sha256": "bbdfe3d9a8a06b5ad78ced57a3e9a855dfa862ba5f35c3ec2170003dc3704eb7",
+      "mode": 420,
+      "original_sha256": "bbdfe3d9a8a06b5ad78ced57a3e9a855dfa862ba5f35c3ec2170003dc3704eb7"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/install_test_zsh.sh",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/install_test_zsh.sh",
+      "target": ".zsh/zsh-autosuggestions/install_test_zsh.sh",
+      "component": "zsh",
+      "sha256": "090906a8ccd8c343a70b3403460a10fe8c3b690ad50bee2e7310f62495eee5f8",
+      "mode": 493,
+      "original_sha256": "090906a8ccd8c343a70b3403460a10fe8c3b690ad50bee2e7310f62495eee5f8"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/async_spec.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/async_spec.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/async_spec.rb",
+      "component": "zsh",
+      "sha256": "eb84d18d11581a7ed72e908e8440dbc892fedf78d4c3a88dab86eeac2d3353d2",
+      "mode": 420,
+      "original_sha256": "eb84d18d11581a7ed72e908e8440dbc892fedf78d4c3a88dab86eeac2d3353d2"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/integrations/auto_cd_spec.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/integrations/auto_cd_spec.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/integrations/auto_cd_spec.rb",
+      "component": "zsh",
+      "sha256": "5e4c8676dd2b82fbe823d15c84aaf399a0510b23f3c12a2fda9b386ba5eb4d0b",
+      "mode": 420,
+      "original_sha256": "5e4c8676dd2b82fbe823d15c84aaf399a0510b23f3c12a2fda9b386ba5eb4d0b"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/integrations/bracketed_paste_magic_spec.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/integrations/bracketed_paste_magic_spec.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/integrations/bracketed_paste_magic_spec.rb",
+      "component": "zsh",
+      "sha256": "b7446add13e9d8fd2ca88ab7cbeceb5ad0684ff33557de42f005a9d2f18f6a45",
+      "mode": 420,
+      "original_sha256": "b7446add13e9d8fd2ca88ab7cbeceb5ad0684ff33557de42f005a9d2f18f6a45"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/integrations/client_zpty_spec.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/integrations/client_zpty_spec.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/integrations/client_zpty_spec.rb",
+      "component": "zsh",
+      "sha256": "469e92e80fa5fd5ce470530f92d5e72039548580631702e8295dfc6383a68876",
+      "mode": 420,
+      "original_sha256": "469e92e80fa5fd5ce470530f92d5e72039548580631702e8295dfc6383a68876"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/integrations/glob_subst_spec.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/integrations/glob_subst_spec.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/integrations/glob_subst_spec.rb",
+      "component": "zsh",
+      "sha256": "b6d870da51816cd4e1f2db62785cb3db8788288907a1c9fe78f9f13cd1f34627",
+      "mode": 420,
+      "original_sha256": "b6d870da51816cd4e1f2db62785cb3db8788288907a1c9fe78f9f13cd1f34627"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/integrations/rebound_bracket_spec.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/integrations/rebound_bracket_spec.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/integrations/rebound_bracket_spec.rb",
+      "component": "zsh",
+      "sha256": "ab91f7adc70ed9f2ad49586e87bf9c0bff8a927c6f59d4f034c18b09dd07e36a",
+      "mode": 420,
+      "original_sha256": "ab91f7adc70ed9f2ad49586e87bf9c0bff8a927c6f59d4f034c18b09dd07e36a"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/integrations/vi_mode_spec.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/integrations/vi_mode_spec.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/integrations/vi_mode_spec.rb",
+      "component": "zsh",
+      "sha256": "2d15c290811bf054b3f71fa1dabdc1ad5868ff4b11b6af69afae23edd5cff303",
+      "mode": 420,
+      "original_sha256": "2d15c290811bf054b3f71fa1dabdc1ad5868ff4b11b6af69afae23edd5cff303"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/integrations/wrapped_widget_spec.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/integrations/wrapped_widget_spec.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/integrations/wrapped_widget_spec.rb",
+      "component": "zsh",
+      "sha256": "032cb6746a3e145fc76f088eef0b1040e13ac5380c2b271b025ecab05fe3cf6d",
+      "mode": 420,
+      "original_sha256": "032cb6746a3e145fc76f088eef0b1040e13ac5380c2b271b025ecab05fe3cf6d"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/integrations/zle_input_stack_spec.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/integrations/zle_input_stack_spec.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/integrations/zle_input_stack_spec.rb",
+      "component": "zsh",
+      "sha256": "2cc3c6f0260ae6ce0672fad24e27d4fb60fc752667b7c4da28cd72fac05ff304",
+      "mode": 420,
+      "original_sha256": "2cc3c6f0260ae6ce0672fad24e27d4fb60fc752667b7c4da28cd72fac05ff304"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/kill_ring_spec.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/kill_ring_spec.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/kill_ring_spec.rb",
+      "component": "zsh",
+      "sha256": "6c9fbc7feb6f7ff0b4dbbbc80a428ca44f8108d05ebc84a90dd63c13c58746fa",
+      "mode": 420,
+      "original_sha256": "6c9fbc7feb6f7ff0b4dbbbc80a428ca44f8108d05ebc84a90dd63c13c58746fa"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/line_init_spec.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/line_init_spec.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/line_init_spec.rb",
+      "component": "zsh",
+      "sha256": "7b5a1cf1e125e11142b6e555ae014d04c36f6659173490490798d4aa6306fd1b",
+      "mode": 420,
+      "original_sha256": "7b5a1cf1e125e11142b6e555ae014d04c36f6659173490490798d4aa6306fd1b"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/multi_line_spec.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/multi_line_spec.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/multi_line_spec.rb",
+      "component": "zsh",
+      "sha256": "3bf13393ee1e912ec959f32f630696af07b22dde6392d69f1da776d8906c1aa6",
+      "mode": 420,
+      "original_sha256": "3bf13393ee1e912ec959f32f630696af07b22dde6392d69f1da776d8906c1aa6"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/options/buffer_max_size_spec.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/options/buffer_max_size_spec.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/options/buffer_max_size_spec.rb",
+      "component": "zsh",
+      "sha256": "a65d96f1f93c10b747713b72c70de29d3c0230815db2aea69afd3d2305c4d069",
+      "mode": 420,
+      "original_sha256": "a65d96f1f93c10b747713b72c70de29d3c0230815db2aea69afd3d2305c4d069"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/options/highlight_style_spec.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/options/highlight_style_spec.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/options/highlight_style_spec.rb",
+      "component": "zsh",
+      "sha256": "1a9d27cd84c846c5f8f9aec727e022525240f2d2d5079fe884d535e9b701333f",
+      "mode": 420,
+      "original_sha256": "1a9d27cd84c846c5f8f9aec727e022525240f2d2d5079fe884d535e9b701333f"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/options/original_widget_prefix_spec.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/options/original_widget_prefix_spec.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/options/original_widget_prefix_spec.rb",
+      "component": "zsh",
+      "sha256": "bd41f02b0927690ed07d1f749ce37584a3e446cfc8da1d27b9c2f26dda391cab",
+      "mode": 420,
+      "original_sha256": "bd41f02b0927690ed07d1f749ce37584a3e446cfc8da1d27b9c2f26dda391cab"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/options/strategy_spec.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/options/strategy_spec.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/options/strategy_spec.rb",
+      "component": "zsh",
+      "sha256": "7cca86ecbfd3c7761198bf570b4be51e565ff54ac97e262b4586c9bdf445d91f",
+      "mode": 420,
+      "original_sha256": "7cca86ecbfd3c7761198bf570b4be51e565ff54ac97e262b4586c9bdf445d91f"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/options/widget_lists_spec.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/options/widget_lists_spec.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/options/widget_lists_spec.rb",
+      "component": "zsh",
+      "sha256": "d254fbb11f26aae1c048b5fef3836c0af570f17aa03549eb37976e080450b45a",
+      "mode": 420,
+      "original_sha256": "d254fbb11f26aae1c048b5fef3836c0af570f17aa03549eb37976e080450b45a"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/spec_helper.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/spec_helper.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/spec_helper.rb",
+      "component": "zsh",
+      "sha256": "328537a70b87ca49b872ea57b62aeb47d580846e56c8c3d6677eac2479a3f70b",
+      "mode": 420,
+      "original_sha256": "328537a70b87ca49b872ea57b62aeb47d580846e56c8c3d6677eac2479a3f70b"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/strategies/completion_spec.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/strategies/completion_spec.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/strategies/completion_spec.rb",
+      "component": "zsh",
+      "sha256": "bb3bf2091b62f1c3c0e1f7c3ff86a5bcfbb9541d935b3db9466e93868e4b019b",
+      "mode": 420,
+      "original_sha256": "bb3bf2091b62f1c3c0e1f7c3ff86a5bcfbb9541d935b3db9466e93868e4b019b"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/strategies/history_spec.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/strategies/history_spec.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/strategies/history_spec.rb",
+      "component": "zsh",
+      "sha256": "8e07f393ac34e96e94e4e3961967c74d4161cc6e634f5410bd61e3416012fc44",
+      "mode": 420,
+      "original_sha256": "8e07f393ac34e96e94e4e3961967c74d4161cc6e634f5410bd61e3416012fc44"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/strategies/match_prev_cmd_spec.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/strategies/match_prev_cmd_spec.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/strategies/match_prev_cmd_spec.rb",
+      "component": "zsh",
+      "sha256": "3e68e7d3217f933c2b9bcadd4a437c5c1264569dae6d7910bea65b0e01b6c51f",
+      "mode": 420,
+      "original_sha256": "3e68e7d3217f933c2b9bcadd4a437c5c1264569dae6d7910bea65b0e01b6c51f"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/strategies/special_characters_helper.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/strategies/special_characters_helper.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/strategies/special_characters_helper.rb",
+      "component": "zsh",
+      "sha256": "a11312007ceaa3264025915cb7d1c48acdc93b6e113107517ce0e1362daac4c6",
+      "mode": 420,
+      "original_sha256": "a11312007ceaa3264025915cb7d1c48acdc93b6e113107517ce0e1362daac4c6"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/terminal_session.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/terminal_session.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/terminal_session.rb",
+      "component": "zsh",
+      "sha256": "4a1584f2b5e5cd7ddf5ee02427459a5ca131847bca36d1c26c6c8281e7d6c86a",
+      "mode": 420,
+      "original_sha256": "4a1584f2b5e5cd7ddf5ee02427459a5ca131847bca36d1c26c6c8281e7d6c86a"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/widgets/disable_spec.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/widgets/disable_spec.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/widgets/disable_spec.rb",
+      "component": "zsh",
+      "sha256": "1147c3845a73b229326cde3e877bd266e130d6c8a1d627e7fd8ac8c53fa7930a",
+      "mode": 420,
+      "original_sha256": "1147c3845a73b229326cde3e877bd266e130d6c8a1d627e7fd8ac8c53fa7930a"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/widgets/enable_spec.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/widgets/enable_spec.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/widgets/enable_spec.rb",
+      "component": "zsh",
+      "sha256": "cc68c1bb8269336662ed11f97a49245fc2fbf9a62960aca58a1c7fd849321b14",
+      "mode": 420,
+      "original_sha256": "cc68c1bb8269336662ed11f97a49245fc2fbf9a62960aca58a1c7fd849321b14"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/widgets/fetch_spec.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/widgets/fetch_spec.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/widgets/fetch_spec.rb",
+      "component": "zsh",
+      "sha256": "9f76a2ab31390c59b497d1b9c8f5297d78594b36142bac18ddf34ab56bd60cd6",
+      "mode": 420,
+      "original_sha256": "9f76a2ab31390c59b497d1b9c8f5297d78594b36142bac18ddf34ab56bd60cd6"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/spec/widgets/toggle_spec.rb",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/spec/widgets/toggle_spec.rb",
+      "target": ".zsh/zsh-autosuggestions/spec/widgets/toggle_spec.rb",
+      "component": "zsh",
+      "sha256": "7744d01bc966ac3af412cd7e52d808e85025b16bbebccbfd400ec57ad6197827",
+      "mode": 420,
+      "original_sha256": "7744d01bc966ac3af412cd7e52d808e85025b16bbebccbfd400ec57ad6197827"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/src/async.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/src/async.zsh",
+      "target": ".zsh/zsh-autosuggestions/src/async.zsh",
+      "component": "zsh",
+      "sha256": "27f7ec800bd13b954f65deaf656cdeaaec058681a15b0cb62eaef5700c1fbc7d",
+      "mode": 420,
+      "original_sha256": "27f7ec800bd13b954f65deaf656cdeaaec058681a15b0cb62eaef5700c1fbc7d"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/src/bind.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/src/bind.zsh",
+      "target": ".zsh/zsh-autosuggestions/src/bind.zsh",
+      "component": "zsh",
+      "sha256": "937cb8d17687cde6b2ab78398982177b86e05db17c51a0f8f98808ef8c6d33a6",
+      "mode": 420,
+      "original_sha256": "937cb8d17687cde6b2ab78398982177b86e05db17c51a0f8f98808ef8c6d33a6"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/src/config.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/src/config.zsh",
+      "target": ".zsh/zsh-autosuggestions/src/config.zsh",
+      "component": "zsh",
+      "sha256": "23491f42e719e5a2c922286685e4216588922cab1d2823d1647ed9dd4a65e15e",
+      "mode": 420,
+      "original_sha256": "23491f42e719e5a2c922286685e4216588922cab1d2823d1647ed9dd4a65e15e"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/src/fetch.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/src/fetch.zsh",
+      "target": ".zsh/zsh-autosuggestions/src/fetch.zsh",
+      "component": "zsh",
+      "sha256": "10c453b06749447058075822c49476ea4988cf69a8408cea3ac74ef30e2f08e3",
+      "mode": 420,
+      "original_sha256": "10c453b06749447058075822c49476ea4988cf69a8408cea3ac74ef30e2f08e3"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/src/highlight.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/src/highlight.zsh",
+      "target": ".zsh/zsh-autosuggestions/src/highlight.zsh",
+      "component": "zsh",
+      "sha256": "099bb4db5b50f23f371668df8ce0bfe7f83d95f7cda951e273213fb24dd54f66",
+      "mode": 420,
+      "original_sha256": "099bb4db5b50f23f371668df8ce0bfe7f83d95f7cda951e273213fb24dd54f66"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/src/start.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/src/start.zsh",
+      "target": ".zsh/zsh-autosuggestions/src/start.zsh",
+      "component": "zsh",
+      "sha256": "effb648594bb7430a5900849bc645aeb29b61686c9aae4a9d40593c08f8213f8",
+      "mode": 420,
+      "original_sha256": "effb648594bb7430a5900849bc645aeb29b61686c9aae4a9d40593c08f8213f8"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/src/strategies/completion.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/src/strategies/completion.zsh",
+      "target": ".zsh/zsh-autosuggestions/src/strategies/completion.zsh",
+      "component": "zsh",
+      "sha256": "b96ea8591fe1fed5f618f6af199b2a270d7bb06129ff84368dcb9c847882dac4",
+      "mode": 420,
+      "original_sha256": "b96ea8591fe1fed5f618f6af199b2a270d7bb06129ff84368dcb9c847882dac4"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/src/strategies/history.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/src/strategies/history.zsh",
+      "target": ".zsh/zsh-autosuggestions/src/strategies/history.zsh",
+      "component": "zsh",
+      "sha256": "73ee996abaa6ca26f280f6fa914664d121139d8d2600577d45f0003b6466d468",
+      "mode": 420,
+      "original_sha256": "73ee996abaa6ca26f280f6fa914664d121139d8d2600577d45f0003b6466d468"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/src/strategies/match_prev_cmd.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/src/strategies/match_prev_cmd.zsh",
+      "target": ".zsh/zsh-autosuggestions/src/strategies/match_prev_cmd.zsh",
+      "component": "zsh",
+      "sha256": "27fc5f75c125c8d5d3a2d034b0e6a215d3483dcd9c3e850ed1eb409406ff2a97",
+      "mode": 420,
+      "original_sha256": "27fc5f75c125c8d5d3a2d034b0e6a215d3483dcd9c3e850ed1eb409406ff2a97"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/src/util.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/src/util.zsh",
+      "target": ".zsh/zsh-autosuggestions/src/util.zsh",
+      "component": "zsh",
+      "sha256": "d0b824df3b74b9382de0633609c24202625964814dad4d8540f1bd561b37726a",
+      "mode": 420,
+      "original_sha256": "d0b824df3b74b9382de0633609c24202625964814dad4d8540f1bd561b37726a"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/src/widgets.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/src/widgets.zsh",
+      "target": ".zsh/zsh-autosuggestions/src/widgets.zsh",
+      "component": "zsh",
+      "sha256": "5e87d4e6c282e8057f745e730743851b6071ab2cb30f3f21ce65385a13f3bca8",
+      "mode": 420,
+      "original_sha256": "5e87d4e6c282e8057f745e730743851b6071ab2cb30f3f21ce65385a13f3bca8"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/zsh-autosuggestions.plugin.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/zsh-autosuggestions.plugin.zsh",
+      "target": ".zsh/zsh-autosuggestions/zsh-autosuggestions.plugin.zsh",
+      "component": "zsh",
+      "sha256": "70ade54608660b10a0039eefbd3f8f98b92875c0ce53959174a7c7442eecc9d4",
+      "mode": 420,
+      "original_sha256": "70ade54608660b10a0039eefbd3f8f98b92875c0ce53959174a7c7442eecc9d4"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-autosuggestions/zsh-autosuggestions.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-autosuggestions/zsh-autosuggestions.zsh",
+      "target": ".zsh/zsh-autosuggestions/zsh-autosuggestions.zsh",
+      "component": "zsh",
+      "sha256": "eec7ba8f7a71414ace0ea0fab0908d005b24cf65d83b169c0ff97815d3cfc51a",
+      "mode": 420,
+      "original_sha256": "eec7ba8f7a71414ace0ea0fab0908d005b24cf65d83b169c0ff97815d3cfc51a"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/.editorconfig",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/.editorconfig",
+      "target": ".zsh/zsh-syntax-highlighting/.editorconfig",
+      "component": "zsh",
+      "sha256": "27c37a6730485b87db1fe4cb35c866f77f04f1cc7136f0e54840424aaaa06427",
+      "mode": 420,
+      "original_sha256": "27c37a6730485b87db1fe4cb35c866f77f04f1cc7136f0e54840424aaaa06427"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/.gitattributes",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/.gitattributes",
+      "target": ".zsh/zsh-syntax-highlighting/.gitattributes",
+      "component": "zsh",
+      "sha256": "e247c5db75364ee6740ee326fa4a29899dffb9565a94fa4f7273ad9c16c70494",
+      "mode": 420,
+      "original_sha256": "e247c5db75364ee6740ee326fa4a29899dffb9565a94fa4f7273ad9c16c70494"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/.github/ISSUE_TEMPLATE/01_bug_report.yml",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/.github/ISSUE_TEMPLATE/01_bug_report.yml",
+      "target": ".zsh/zsh-syntax-highlighting/.github/ISSUE_TEMPLATE/01_bug_report.yml",
+      "component": "zsh",
+      "sha256": "16d4faee11bf5abc303ace46f1eb5b9dad01db12d67fbd674a98cd3f7ae721f4",
+      "mode": 420,
+      "original_sha256": "16d4faee11bf5abc303ace46f1eb5b9dad01db12d67fbd674a98cd3f7ae721f4"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/.github/ISSUE_TEMPLATE/02_feature_request.yml",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/.github/ISSUE_TEMPLATE/02_feature_request.yml",
+      "target": ".zsh/zsh-syntax-highlighting/.github/ISSUE_TEMPLATE/02_feature_request.yml",
+      "component": "zsh",
+      "sha256": "b2338cb3a8ce5f8bb605ef4708b465a920690cd553312d9bef2d34d8c0e72bb5",
+      "mode": 420,
+      "original_sha256": "b2338cb3a8ce5f8bb605ef4708b465a920690cd553312d9bef2d34d8c0e72bb5"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/.github/ISSUE_TEMPLATE/04_documentation.yml",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/.github/ISSUE_TEMPLATE/04_documentation.yml",
+      "target": ".zsh/zsh-syntax-highlighting/.github/ISSUE_TEMPLATE/04_documentation.yml",
+      "component": "zsh",
+      "sha256": "50306fac5a3d5175670d9d83690ce09b038e5aa24e1bee67380de9f76bdb2f55",
+      "mode": 420,
+      "original_sha256": "50306fac5a3d5175670d9d83690ce09b038e5aa24e1bee67380de9f76bdb2f55"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/.github/ISSUE_TEMPLATE/config.yml",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/.github/ISSUE_TEMPLATE/config.yml",
+      "target": ".zsh/zsh-syntax-highlighting/.github/ISSUE_TEMPLATE/config.yml",
+      "component": "zsh",
+      "sha256": "c3ff8137c3d8fff1cef3752b276bf634f8b53df5f385e81c78f2e3c6dd86f4be",
+      "mode": 420,
+      "original_sha256": "c3ff8137c3d8fff1cef3752b276bf634f8b53df5f385e81c78f2e3c6dd86f4be"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/.github/PULL_REQUEST_TEMPLATE.md",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/.github/PULL_REQUEST_TEMPLATE.md",
+      "target": ".zsh/zsh-syntax-highlighting/.github/PULL_REQUEST_TEMPLATE.md",
+      "component": "zsh",
+      "sha256": "b2e9fc56cbf9158838f35bf84f00991dbbde7df9620dc7ba59fe0f20f8bf803e",
+      "mode": 420,
+      "original_sha256": "b2e9fc56cbf9158838f35bf84f00991dbbde7df9620dc7ba59fe0f20f8bf803e"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/.github/renovate.json",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/.github/renovate.json",
+      "target": ".zsh/zsh-syntax-highlighting/.github/renovate.json",
+      "component": "zsh",
+      "sha256": "b28dc3c375dd80bc4396169794d5ca5cedfe72cb5ddd8109a1ff636f45e91ddd",
+      "mode": 420,
+      "original_sha256": "b28dc3c375dd80bc4396169794d5ca5cedfe72cb5ddd8109a1ff636f45e91ddd"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/.github/skills/code-review/SKILL.md",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/.github/skills/code-review/SKILL.md",
+      "target": ".zsh/zsh-syntax-highlighting/.github/skills/code-review/SKILL.md",
+      "component": "zsh",
+      "sha256": "da2e85affc39245fb1517a24fcb34c3d80fcd988a18ee6aaa68692a69d808186",
+      "mode": 420,
+      "original_sha256": "da2e85affc39245fb1517a24fcb34c3d80fcd988a18ee6aaa68692a69d808186"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/.github/workflows/trunk-check.yml",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/.github/workflows/trunk-check.yml",
+      "target": ".zsh/zsh-syntax-highlighting/.github/workflows/trunk-check.yml",
+      "component": "zsh",
+      "sha256": "3d090416cde2244311b29a40bd82aaccb3958a462c488c1cc3fcfbd782e285f7",
+      "mode": 420,
+      "original_sha256": "3d090416cde2244311b29a40bd82aaccb3958a462c488c1cc3fcfbd782e285f7"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/.github/workflows/zsh-n.yml",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/.github/workflows/zsh-n.yml",
+      "target": ".zsh/zsh-syntax-highlighting/.github/workflows/zsh-n.yml",
+      "component": "zsh",
+      "sha256": "d4acbaeb92d9eb1922f3208a415473b51e790ca6f79e9cf40bfc089e236bd14a",
+      "mode": 420,
+      "original_sha256": "d4acbaeb92d9eb1922f3208a415473b51e790ca6f79e9cf40bfc089e236bd14a"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/.github/workflows/zunit.yml",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/.github/workflows/zunit.yml",
+      "target": ".zsh/zsh-syntax-highlighting/.github/workflows/zunit.yml",
+      "component": "zsh",
+      "sha256": "eb3d978a6f5326ef832cadbcbd249c1e8f81d4660a793e114863b125b592e9cb",
+      "mode": 420,
+      "original_sha256": "eb3d978a6f5326ef832cadbcbd249c1e8f81d4660a793e114863b125b592e9cb"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/.gitignore",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/.gitignore",
+      "target": ".zsh/zsh-syntax-highlighting/.gitignore",
+      "component": "zsh",
+      "sha256": "b1033598f8c5f269d31200d5d060635b6ba9f732da66ca2a682eebe228c8b21a",
+      "mode": 420,
+      "original_sha256": "b1033598f8c5f269d31200d5d060635b6ba9f732da66ca2a682eebe228c8b21a"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/.trunk/.gitignore",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/.trunk/.gitignore",
+      "target": ".zsh/zsh-syntax-highlighting/.trunk/.gitignore",
+      "component": "zsh",
+      "sha256": "2f1b19fa9049765cf4dc0dab2e797c89dcfb546337d0270533e30d1409e72622",
+      "mode": 420,
+      "original_sha256": "2f1b19fa9049765cf4dc0dab2e797c89dcfb546337d0270533e30d1409e72622"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/.trunk/configs/.markdownlint.yaml",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/.trunk/configs/.markdownlint.yaml",
+      "target": ".zsh/zsh-syntax-highlighting/.trunk/configs/.markdownlint.yaml",
+      "component": "zsh",
+      "sha256": "00775e58f49ddf88d790352fe8782a58599fdd202b99a8988f3bdc5f3dd9eaea",
+      "mode": 420,
+      "original_sha256": "00775e58f49ddf88d790352fe8782a58599fdd202b99a8988f3bdc5f3dd9eaea"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/.trunk/trunk.yaml",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/.trunk/trunk.yaml",
+      "target": ".zsh/zsh-syntax-highlighting/.trunk/trunk.yaml",
+      "component": "zsh",
+      "sha256": "1cd9c296fb1d68daa06e652db18476fbb133a48e6f1df48073ad7bcd082397ee",
+      "mode": 420,
+      "original_sha256": "1cd9c296fb1d68daa06e652db18476fbb133a48e6f1df48073ad7bcd082397ee"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/.zunit.yml",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/.zunit.yml",
+      "target": ".zsh/zsh-syntax-highlighting/.zunit.yml",
+      "component": "zsh",
+      "sha256": "82a14cbb62b9f0cb13c25259b6ed3fd693ad8ae4bf3347cc1971f2db8bbaa47d",
+      "mode": 420,
+      "original_sha256": "82a14cbb62b9f0cb13c25259b6ed3fd693ad8ae4bf3347cc1971f2db8bbaa47d"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/AGENTS.md",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/AGENTS.md",
+      "target": ".zsh/zsh-syntax-highlighting/AGENTS.md",
+      "component": "zsh",
+      "sha256": "5b358bec9ebb578037ab736541e43c891d73549338119cec54ddc6c4dd88e85a",
+      "mode": 420,
+      "original_sha256": "5b358bec9ebb578037ab736541e43c891d73549338119cec54ddc6c4dd88e85a"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/F-Sy-H.plugin.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/F-Sy-H.plugin.zsh",
+      "target": ".zsh/zsh-syntax-highlighting/F-Sy-H.plugin.zsh",
+      "component": "zsh",
+      "sha256": "5f3a8bd737cd5b4e880bc6a4bf67d86f8c4358b9c29507f647fd013fd103f25a",
+      "mode": 420,
+      "original_sha256": "5f3a8bd737cd5b4e880bc6a4bf67d86f8c4358b9c29507f647fd013fd103f25a"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/LICENSE",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/LICENSE",
+      "target": ".zsh/zsh-syntax-highlighting/LICENSE",
+      "component": "zsh",
+      "sha256": "d93613ab64193aec4a48bc946c9f7408fcba44c6ea44af825ae7ae312264c0fe",
+      "mode": 420,
+      "original_sha256": "d93613ab64193aec4a48bc946c9f7408fcba44c6ea44af825ae7ae312264c0fe"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/README.md",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/README.md",
+      "target": ".zsh/zsh-syntax-highlighting/README.md",
+      "component": "zsh",
+      "sha256": "411c0ac3ec3b504e8582373e206172ade6fd38c58f99597808e1990331d8d6a5",
+      "mode": 420,
+      "original_sha256": "411c0ac3ec3b504e8582373e206172ade6fd38c58f99597808e1990331d8d6a5"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_alias",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_alias",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_alias",
+      "component": "zsh",
+      "sha256": "a4a07dc6196c74268edfcf9cc886989b6881e4ee3f07536521acfe4edabb9eaf",
+      "mode": 420,
+      "original_sha256": "a4a07dc6196c74268edfcf9cc886989b6881e4ee3f07536521acfe4edabb9eaf"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_autoload",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_autoload",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_autoload",
+      "component": "zsh",
+      "sha256": "cd5749ae16792c1f9bf46430a104c6635bdce59528fc44a6a9b845a5075d52ee",
+      "mode": 420,
+      "original_sha256": "cd5749ae16792c1f9bf46430a104c6635bdce59528fc44a6a9b845a5075d52ee"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_autorandr",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_autorandr",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_autorandr",
+      "component": "zsh",
+      "sha256": "0f7eb5169afd227f5ff725726fdcc6f061459d47fcd7dcb208781fe25974349c",
+      "mode": 420,
+      "original_sha256": "0f7eb5169afd227f5ff725726fdcc6f061459d47fcd7dcb208781fe25974349c"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_awk",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_awk",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_awk",
+      "component": "zsh",
+      "sha256": "e92a04ca01a63ef49fd077b3b1d34e339a2d944dc8b9e5bb5a186dcd44de9e18",
+      "mode": 420,
+      "original_sha256": "e92a04ca01a63ef49fd077b3b1d34e339a2d944dc8b9e5bb5a186dcd44de9e18"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_docker",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_docker",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_docker",
+      "component": "zsh",
+      "sha256": "eaec2b4fd89f65d13bc667f7a59ca6994a4653fc4348d34325fe378b9eae22d0",
+      "mode": 420,
+      "original_sha256": "eaec2b4fd89f65d13bc667f7a59ca6994a4653fc4348d34325fe378b9eae22d0"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_example",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_example",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_example",
+      "component": "zsh",
+      "sha256": "b23fbfb8653f7b4ee428df12164c927dcb4d331cf8e4e661c658c7a5b080bee4",
+      "mode": 420,
+      "original_sha256": "b23fbfb8653f7b4ee428df12164c927dcb4d331cf8e4e661c658c7a5b080bee4"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_fpath_assignment",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_fpath_assignment",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_fpath_assignment",
+      "component": "zsh",
+      "sha256": "789d8442803dbfc61a3edbcdd3874f0265a556db5a4964c90a19a68e2ce1e403",
+      "mode": 420,
+      "original_sha256": "789d8442803dbfc61a3edbcdd3874f0265a556db5a4964c90a19a68e2ce1e403"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_git",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_git",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_git",
+      "component": "zsh",
+      "sha256": "9b10f6739f1cc138a34c06a4bbf4a41faaa8e92fc2a43ea0c4c89fa4a1bedb4c",
+      "mode": 420,
+      "original_sha256": "9b10f6739f1cc138a34c06a4bbf4a41faaa8e92fc2a43ea0c4c89fa4a1bedb4c"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_grep",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_grep",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_grep",
+      "component": "zsh",
+      "sha256": "60c499f051174844eb37b7b87372f81826f192a8c8394de129f06b95d22d3bdf",
+      "mode": 420,
+      "original_sha256": "60c499f051174844eb37b7b87372f81826f192a8c8394de129f06b95d22d3bdf"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_hub",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_hub",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_hub",
+      "component": "zsh",
+      "sha256": "bb9b47b2b42e83f82d971bdbc340d0e9c231d3c2c71f02706e283ae7a58929a5",
+      "mode": 420,
+      "original_sha256": "bb9b47b2b42e83f82d971bdbc340d0e9c231d3c2c71f02706e283ae7a58929a5"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_ionice",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_ionice",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_ionice",
+      "component": "zsh",
+      "sha256": "5f440da653c76956db632ad527fd9c9db5b08ef27385196da8d522598a5a9af7",
+      "mode": 420,
+      "original_sha256": "5f440da653c76956db632ad527fd9c9db5b08ef27385196da8d522598a5a9af7"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_lab",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_lab",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_lab",
+      "component": "zsh",
+      "sha256": "ff641f6e2e4f379531d4dc3dec6e5067711a05b9bc91475c0a7fecef41093f32",
+      "mode": 420,
+      "original_sha256": "ff641f6e2e4f379531d4dc3dec6e5067711a05b9bc91475c0a7fecef41093f32"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_main",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_main",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_main",
+      "component": "zsh",
+      "sha256": "59fa8fa8cccdb8a5e85a0e846c990bd1f136f9e63279c340cd2f126c172e9b47",
+      "mode": 420,
+      "original_sha256": "59fa8fa8cccdb8a5e85a0e846c990bd1f136f9e63279c340cd2f126c172e9b47"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_make",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_make",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_make",
+      "component": "zsh",
+      "sha256": "f1bd92fed20a159a57396ed3f181588a76da944ef2bf485e4e6d6a34289e4a38",
+      "mode": 420,
+      "original_sha256": "f1bd92fed20a159a57396ed3f181588a76da944ef2bf485e4e6d6a34289e4a38"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_nice",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_nice",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_nice",
+      "component": "zsh",
+      "sha256": "9b1ea5db65139ac57bd7ff1cd9747033645ecf86e943e6ae78e9647fe714ce8f",
+      "mode": 420,
+      "original_sha256": "9b1ea5db65139ac57bd7ff1cd9747033645ecf86e943e6ae78e9647fe714ce8f"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_nmcli",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_nmcli",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_nmcli",
+      "component": "zsh",
+      "sha256": "b15f62a096669db983883e95970acac6ecdaa6bd0732601512e5e997cfe89cbc",
+      "mode": 420,
+      "original_sha256": "b15f62a096669db983883e95970acac6ecdaa6bd0732601512e5e997cfe89cbc"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_node",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_node",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_node",
+      "component": "zsh",
+      "sha256": "65b98d067040b121a0656b86e4b6a9394a8b0f740df2c0fb2ef528f0953b14a8",
+      "mode": 420,
+      "original_sha256": "65b98d067040b121a0656b86e4b6a9394a8b0f740df2c0fb2ef528f0953b14a8"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_ogit",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_ogit",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_ogit",
+      "component": "zsh",
+      "sha256": "e3fc9f5f64852f18b0a4bfe891ff17359eb90db6c1ad6c44c11734cf16c29093",
+      "mode": 420,
+      "original_sha256": "e3fc9f5f64852f18b0a4bfe891ff17359eb90db6c1ad6c44c11734cf16c29093"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_perl",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_perl",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_perl",
+      "component": "zsh",
+      "sha256": "861b4071be27c0de9b0a321cfbb0e107ab41945c989fc657080146f41696a7f8",
+      "mode": 420,
+      "original_sha256": "861b4071be27c0de9b0a321cfbb0e107ab41945c989fc657080146f41696a7f8"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_precommand",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_precommand",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_precommand",
+      "component": "zsh",
+      "sha256": "3d9344b01b12f51865da1875a93191e9ad4c7b2c837a35c780dd5841251b3b6a",
+      "mode": 420,
+      "original_sha256": "3d9344b01b12f51865da1875a93191e9ad4c7b2c837a35c780dd5841251b3b6a"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_printf",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_printf",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_printf",
+      "component": "zsh",
+      "sha256": "49bb17454af116f16a9fb57dd58c3f5ca87257d321cca53f2e863ecfdd32093b",
+      "mode": 420,
+      "original_sha256": "49bb17454af116f16a9fb57dd58c3f5ca87257d321cca53f2e863ecfdd32093b"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_ruby",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_ruby",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_ruby",
+      "component": "zsh",
+      "sha256": "2a293e39b9ea0597864998cd0219195dfa2b90a1f779de54d00c79c4c7e7da81",
+      "mode": 420,
+      "original_sha256": "2a293e39b9ea0597864998cd0219195dfa2b90a1f779de54d00c79c4c7e7da81"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_scp",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_scp",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_scp",
+      "component": "zsh",
+      "sha256": "9fc12c61c3d2fde9b49ba0fb55737759b7f0f251ad0816649fbd877ebca114b1",
+      "mode": 420,
+      "original_sha256": "9fc12c61c3d2fde9b49ba0fb55737759b7f0f251ad0816649fbd877ebca114b1"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_shell",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_shell",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_shell",
+      "component": "zsh",
+      "sha256": "bc42c29fbe45f3593263bf64ea82c5cd7c2061df6a326deefa7f139052bcef67",
+      "mode": 420,
+      "original_sha256": "bc42c29fbe45f3593263bf64ea82c5cd7c2061df6a326deefa7f139052bcef67"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_source",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_source",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_source",
+      "component": "zsh",
+      "sha256": "2cb95edb0aa5544f6100d650aa3720b6fb751a1f1e85b03e4ff5ba0154487464",
+      "mode": 420,
+      "original_sha256": "2cb95edb0aa5544f6100d650aa3720b6fb751a1f1e85b03e4ff5ba0154487464"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_ssh",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_ssh",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_ssh",
+      "component": "zsh",
+      "sha256": "edffd24bebd654d4a5772160644a644e714d7117bbe9f6778e47c5c5704ba381",
+      "mode": 420,
+      "original_sha256": "edffd24bebd654d4a5772160644a644e714d7117bbe9f6778e47c5c5704ba381"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_subcommand",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_subcommand",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_subcommand",
+      "component": "zsh",
+      "sha256": "2e34ceff60b734b2aedf0442a183f02dff731b2b18835bc40cb9e2d1a45ba8a2",
+      "mode": 420,
+      "original_sha256": "2e34ceff60b734b2aedf0442a183f02dff731b2b18835bc40cb9e2d1a45ba8a2"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_subversion",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_subversion",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_subversion",
+      "component": "zsh",
+      "sha256": "7c2805c5c66c481bc5580922009a001e160474fe6a25e61d71a204fd736c52a3",
+      "mode": 420,
+      "original_sha256": "7c2805c5c66c481bc5580922009a001e160474fe6a25e61d71a204fd736c52a3"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_theme",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_theme",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_theme",
+      "component": "zsh",
+      "sha256": "fed9598f225842b7ec822df9e6f1479aa0896111c399a2a58a993e2adf8f2c4b",
+      "mode": 420,
+      "original_sha256": "fed9598f225842b7ec822df9e6f1479aa0896111c399a2a58a993e2adf8f2c4b"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_vim",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_vim",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_vim",
+      "component": "zsh",
+      "sha256": "13ae4bea782807b52ed57c3f076ae97a6e76baacdce8917bc279abd17c26b464",
+      "mode": 420,
+      "original_sha256": "13ae4bea782807b52ed57c3f076ae97a6e76baacdce8917bc279abd17c26b464"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_whatis",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_whatis",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_whatis",
+      "component": "zsh",
+      "sha256": "0ef1f455be7e2bb219247dab60833145df06ccb3f991e074fab800c8585fd829",
+      "mode": 420,
+      "original_sha256": "0ef1f455be7e2bb219247dab60833145df06ccb3f991e074fab800c8585fd829"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_which",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_which",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_which",
+      "component": "zsh",
+      "sha256": "f9f0391b14e9d59b8b06e8faa379c66bc45b4ad3bdeef336c9ab21155a589156",
+      "mode": 420,
+      "original_sha256": "f9f0391b14e9d59b8b06e8faa379c66bc45b4ad3bdeef336c9ab21155a589156"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_zi",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_zi",
+      "target": ".zsh/zsh-syntax-highlighting/chroma/_fsh_chroma_zi",
+      "component": "zsh",
+      "sha256": "d3100e9c1c00447e102f702b1945b48b51df0ba828549f39dd04a3f6cef6c40c",
+      "mode": 420,
+      "original_sha256": "d3100e9c1c00447e102f702b1945b48b51df0ba828549f39dd04a3f6cef6c40c"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/completions/_fsh_chroma",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/completions/_fsh_chroma",
+      "target": ".zsh/zsh-syntax-highlighting/completions/_fsh_chroma",
+      "component": "zsh",
+      "sha256": "c40ee324a721dd2fbd685184d38521bb7003fb158336d268b729d13ab72bfa15",
+      "mode": 420,
+      "original_sha256": "c40ee324a721dd2fbd685184d38521bb7003fb158336d268b729d13ab72bfa15"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/completions/_fsh_theme",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/completions/_fsh_theme",
+      "target": ".zsh/zsh-syntax-highlighting/completions/_fsh_theme",
+      "component": "zsh",
+      "sha256": "409cb968a6f053e04c6fe829bb46ae9fac9f52e068e946e3e12f4d4e5fb0a2dd",
+      "mode": 420,
+      "original_sha256": "409cb968a6f053e04c6fe829bb46ae9fac9f52e068e946e3e12f4d4e5fb0a2dd"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/docs/images/brackets.gif",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/docs/images/brackets.gif",
+      "target": ".zsh/zsh-syntax-highlighting/docs/images/brackets.gif",
+      "component": "zsh",
+      "sha256": "210ada610bd009377bbda6e89fed4dcb2084a293f466da14ec940c967d659968",
+      "mode": 420,
+      "original_sha256": "210ada610bd009377bbda6e89fed4dcb2084a293f466da14ec940c967d659968"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/docs/images/math.gif",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/docs/images/math.gif",
+      "target": ".zsh/zsh-syntax-highlighting/docs/images/math.gif",
+      "component": "zsh",
+      "sha256": "72e83af7c463f8f865a2d4e325c6a740daf19747cc680fbaaf2203c0ed8a02bf",
+      "mode": 420,
+      "original_sha256": "72e83af7c463f8f865a2d4e325c6a740daf19747cc680fbaaf2203c0ed8a02bf"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/functions/_fsh_async_command",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/functions/_fsh_async_command",
+      "target": ".zsh/zsh-syntax-highlighting/functions/_fsh_async_command",
+      "component": "zsh",
+      "sha256": "49d960a0b90b3feda60a2a395cbcc60f1cf3afff0cb0e67c4362d5fd754accd3",
+      "mode": 420,
+      "original_sha256": "49d960a0b90b3feda60a2a395cbcc60f1cf3afff0cb0e67c4362d5fd754accd3"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/functions/_fsh_async_command_callback",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/functions/_fsh_async_command_callback",
+      "target": ".zsh/zsh-syntax-highlighting/functions/_fsh_async_command_callback",
+      "component": "zsh",
+      "sha256": "bd89b1763651462c06f759d10d01483e05cedf49e177a45fabb27e516c5791ac",
+      "mode": 420,
+      "original_sha256": "bd89b1763651462c06f759d10d01483e05cedf49e177a45fabb27e516c5791ac"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/functions/_fsh_make_targets",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/functions/_fsh_make_targets",
+      "target": ".zsh/zsh-syntax-highlighting/functions/_fsh_make_targets",
+      "component": "zsh",
+      "sha256": "7b195fc123cb4f9ca8ff6d44f34c05d5af231a6802a148e42f0280e055272239",
+      "mode": 420,
+      "original_sha256": "7b195fc123cb4f9ca8ff6d44f34c05d5af231a6802a148e42f0280e055272239"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/functions/_fsh_read_all",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/functions/_fsh_read_all",
+      "target": ".zsh/zsh-syntax-highlighting/functions/_fsh_read_all",
+      "component": "zsh",
+      "sha256": "c9c5770a32252ae169437c689172396bad0f2118b8fc283a4b3f6894c841e451",
+      "mode": 420,
+      "original_sha256": "c9c5770a32252ae169437c689172396bad0f2118b8fc283a4b3f6894c841e451"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/functions/_fsh_read_ini",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/functions/_fsh_read_ini",
+      "target": ".zsh/zsh-syntax-highlighting/functions/_fsh_read_ini",
+      "component": "zsh",
+      "sha256": "0246ecd278abc8acc7e0a72252416aca1e1b698b190278d2187ea02751c287d5",
+      "mode": 420,
+      "original_sha256": "0246ecd278abc8acc7e0a72252416aca1e1b698b190278d2187ea02751c287d5"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/functions/_fsh_run_command",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/functions/_fsh_run_command",
+      "target": ".zsh/zsh-syntax-highlighting/functions/_fsh_run_command",
+      "component": "zsh",
+      "sha256": "0807234039fce41ebaba1de424bedb305ce7a6c611e9c28d806e49ec1973617f",
+      "mode": 420,
+      "original_sha256": "0807234039fce41ebaba1de424bedb305ce7a6c611e9c28d806e49ec1973617f"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/functions/_fsh_run_git_command",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/functions/_fsh_run_git_command",
+      "target": ".zsh/zsh-syntax-highlighting/functions/_fsh_run_git_command",
+      "component": "zsh",
+      "sha256": "661123938cba0676cf14df3ffee12f945628feb3e18b713374b8e4abc6d00950",
+      "mode": 420,
+      "original_sha256": "661123938cba0676cf14df3ffee12f945628feb3e18b713374b8e4abc6d00950"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/functions/_fsh_theme_color_cvd_lab",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/functions/_fsh_theme_color_cvd_lab",
+      "target": ".zsh/zsh-syntax-highlighting/functions/_fsh_theme_color_cvd_lab",
+      "component": "zsh",
+      "sha256": "151960a44a62d910408f712d61ba8374b8b40d7cd6b912897f986cb951290e42",
+      "mode": 420,
+      "original_sha256": "151960a44a62d910408f712d61ba8374b8b40d7cd6b912897f986cb951290e42"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/functions/_fsh_theme_color_rgb",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/functions/_fsh_theme_color_rgb",
+      "target": ".zsh/zsh-syntax-highlighting/functions/_fsh_theme_color_rgb",
+      "component": "zsh",
+      "sha256": "e138b4be632a2967caed8cc2494e7cc73141eb91e5f87391ebce3be4edad7cbb",
+      "mode": 420,
+      "original_sha256": "e138b4be632a2967caed8cc2494e7cc73141eb91e5f87391ebce3be4edad7cbb"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/functions/_fsh_theme_resolve_rendering",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/functions/_fsh_theme_resolve_rendering",
+      "target": ".zsh/zsh-syntax-highlighting/functions/_fsh_theme_resolve_rendering",
+      "component": "zsh",
+      "sha256": "b0f30de87f74caae3abc3302aa5c02591dc3cab64322c061711db94240fd5c0d",
+      "mode": 420,
+      "original_sha256": "b0f30de87f74caae3abc3302aa5c02591dc3cab64322c061711db94240fd5c0d"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/functions/_fsh_validate_theme",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/functions/_fsh_validate_theme",
+      "target": ".zsh/zsh-syntax-highlighting/functions/_fsh_validate_theme",
+      "component": "zsh",
+      "sha256": "cbef3981f34c6c66230f4520c09e6f745e7c3c62d72c37c11a0bc3e804679f05",
+      "mode": 420,
+      "original_sha256": "cbef3981f34c6c66230f4520c09e6f745e7c3c62d72c37c11a0bc3e804679f05"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/functions/_fsh_validate_theme_contrast",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/functions/_fsh_validate_theme_contrast",
+      "target": ".zsh/zsh-syntax-highlighting/functions/_fsh_validate_theme_contrast",
+      "component": "zsh",
+      "sha256": "80e15a93e9a2ebab6ad05973a68b123de680abd9bcad4587d5d4c8996f78f80d",
+      "mode": 420,
+      "original_sha256": "80e15a93e9a2ebab6ad05973a68b123de680abd9bcad4587d5d4c8996f78f80d"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/functions/_fsh_validate_theme_cvd_separation",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/functions/_fsh_validate_theme_cvd_separation",
+      "target": ".zsh/zsh-syntax-highlighting/functions/_fsh_validate_theme_cvd_separation",
+      "component": "zsh",
+      "sha256": "361ac75fee3292a9a99c8ca16c4b2d5d8ba0237484fb01caffab7c5748e4b651",
+      "mode": 420,
+      "original_sha256": "361ac75fee3292a9a99c8ca16c4b2d5d8ba0237484fb01caffab7c5748e4b651"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/functions/_fsh_validate_theme_distinguishability",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/functions/_fsh_validate_theme_distinguishability",
+      "target": ".zsh/zsh-syntax-highlighting/functions/_fsh_validate_theme_distinguishability",
+      "component": "zsh",
+      "sha256": "eeef85cf37c5c866eb9408ae3ea1154941e50056fa39ac68a596366cb59c7a65",
+      "mode": 420,
+      "original_sha256": "eeef85cf37c5c866eb9408ae3ea1154941e50056fa39ac68a596366cb59c7a65"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/functions/fsh_chroma",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/functions/fsh_chroma",
+      "target": ".zsh/zsh-syntax-highlighting/functions/fsh_chroma",
+      "component": "zsh",
+      "sha256": "fec1242c3320ed23e77d46d095f3d3b5e1d1278bb5e7b8d0e434776d1441ff76",
+      "mode": 420,
+      "original_sha256": "fec1242c3320ed23e77d46d095f3d3b5e1d1278bb5e7b8d0e434776d1441ff76"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/functions/fsh_theme",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/functions/fsh_theme",
+      "target": ".zsh/zsh-syntax-highlighting/functions/fsh_theme",
+      "component": "zsh",
+      "sha256": "e18bb5d2dc2f76128896fd2894f6d3f90d8053dfc251af04e36bf69125e2e386",
+      "mode": 420,
+      "original_sha256": "e18bb5d2dc2f76128896fd2894f6d3f90d8053dfc251af04e36bf69125e2e386"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/lib/highlight.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/lib/highlight.zsh",
+      "target": ".zsh/zsh-syntax-highlighting/lib/highlight.zsh",
+      "component": "zsh",
+      "sha256": "bd0d018cb43c2d89a29d944935806cb958fd11a213bfc4ddb05b400bff0e4add",
+      "mode": 420,
+      "original_sha256": "bd0d018cb43c2d89a29d944935806cb958fd11a213bfc4ddb05b400bff0e4add"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/lib/lifecycle.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/lib/lifecycle.zsh",
+      "target": ".zsh/zsh-syntax-highlighting/lib/lifecycle.zsh",
+      "component": "zsh",
+      "sha256": "d1d770ed66d495363c4a20906e9abc09cc1cc8ee26b8eeb2fcd993b28037367a",
+      "mode": 420,
+      "original_sha256": "d1d770ed66d495363c4a20906e9abc09cc1cc8ee26b8eeb2fcd993b28037367a"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/lib/string-highlight.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/lib/string-highlight.zsh",
+      "target": ".zsh/zsh-syntax-highlighting/lib/string-highlight.zsh",
+      "component": "zsh",
+      "sha256": "aaaab5e82d13083b5f61f7e96912082b6f7dde1e8d92d92858c698a3a05063db",
+      "mode": 420,
+      "original_sha256": "aaaab5e82d13083b5f61f7e96912082b6f7dde1e8d92d92858c698a3a05063db"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/lib/theme-schema.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/lib/theme-schema.zsh",
+      "target": ".zsh/zsh-syntax-highlighting/lib/theme-schema.zsh",
+      "component": "zsh",
+      "sha256": "829dd3c0ad1d499054a2cd2bd7604fef2dc2cbfa6ede39be41cb9a6e527f4b24",
+      "mode": 420,
+      "original_sha256": "829dd3c0ad1d499054a2cd2bd7604fef2dc2cbfa6ede39be41cb9a6e527f4b24"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/share/free_theme.ini",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/share/free_theme.ini",
+      "target": ".zsh/zsh-syntax-highlighting/share/free_theme.ini",
+      "component": "zsh",
+      "sha256": "75fab2b05463fe9e34577d5d44f8ee0b386bb61ca56074639905b2ef3a0be605",
+      "mode": 420,
+      "original_sha256": "75fab2b05463fe9e34577d5d44f8ee0b386bb61ca56074639905b2ef3a0be605"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/tests/integration/chroma-fixture.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/tests/integration/chroma-fixture.zsh",
+      "target": ".zsh/zsh-syntax-highlighting/tests/integration/chroma-fixture.zsh",
+      "component": "zsh",
+      "sha256": "228d1ca2410e2b38aa8b88da594e7403029ea51d04c8df0d9815a11fb6f2edbc",
+      "mode": 420,
+      "original_sha256": "228d1ca2410e2b38aa8b88da594e7403029ea51d04c8df0d9815a11fb6f2edbc"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/tests/integration/test-async-chroma.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/tests/integration/test-async-chroma.zsh",
+      "target": ".zsh/zsh-syntax-highlighting/tests/integration/test-async-chroma.zsh",
+      "component": "zsh",
+      "sha256": "2cc4a5b4dcc6e86108a8e46c560045cd7c60086cef9668a115851b48c33c7c37",
+      "mode": 420,
+      "original_sha256": "2cc4a5b4dcc6e86108a8e46c560045cd7c60086cef9668a115851b48c33c7c37"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/tests/integration/test-chroma-process-boundary.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/tests/integration/test-chroma-process-boundary.zsh",
+      "target": ".zsh/zsh-syntax-highlighting/tests/integration/test-chroma-process-boundary.zsh",
+      "component": "zsh",
+      "sha256": "6422ee086e5b1bbc6734797188003e9b11958264a5aedce16604c55c382356df",
+      "mode": 420,
+      "original_sha256": "6422ee086e5b1bbc6734797188003e9b11958264a5aedce16604c55c382356df"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/tests/integration/test-chroma-regions.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/tests/integration/test-chroma-regions.zsh",
+      "target": ".zsh/zsh-syntax-highlighting/tests/integration/test-chroma-regions.zsh",
+      "component": "zsh",
+      "sha256": "9d37c72e2a82c298243a5cf0ea154333c2dc56a62a87687e316b77b4764380ad",
+      "mode": 420,
+      "original_sha256": "9d37c72e2a82c298243a5cf0ea154333c2dc56a62a87687e316b77b4764380ad"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/tests/integration/test-chroma-registry.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/tests/integration/test-chroma-registry.zsh",
+      "target": ".zsh/zsh-syntax-highlighting/tests/integration/test-chroma-registry.zsh",
+      "component": "zsh",
+      "sha256": "5e472d9c8896ca12aabe4d33acdde67183b30c7246e7aed8c5bd7f3813f74afd",
+      "mode": 420,
+      "original_sha256": "5e472d9c8896ca12aabe4d33acdde67183b30c7246e7aed8c5bd7f3813f74afd"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/tests/integration/test-chroma-validator.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/tests/integration/test-chroma-validator.zsh",
+      "target": ".zsh/zsh-syntax-highlighting/tests/integration/test-chroma-validator.zsh",
+      "component": "zsh",
+      "sha256": "404d195f0f2355c56d798495ae534809e65b44467ff92d30180ea57c1ac62cc9",
+      "mode": 420,
+      "original_sha256": "404d195f0f2355c56d798495ae534809e65b44467ff92d30180ea57c1ac62cc9"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/tests/integration/test-function-completion.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/tests/integration/test-function-completion.zsh",
+      "target": ".zsh/zsh-syntax-highlighting/tests/integration/test-function-completion.zsh",
+      "component": "zsh",
+      "sha256": "7fc59c9176e2969ec327d481bfe594465a3cd1366f947c4ed888aec75855a7b6",
+      "mode": 420,
+      "original_sha256": "7fc59c9176e2969ec327d481bfe594465a3cd1366f947c4ed888aec75855a7b6"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/tests/integration/test-git-chroma-regions.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/tests/integration/test-git-chroma-regions.zsh",
+      "target": ".zsh/zsh-syntax-highlighting/tests/integration/test-git-chroma-regions.zsh",
+      "component": "zsh",
+      "sha256": "29cb3840527d5416fd9f6d47911b539abd047d1bc18bd1f0a2b5a4545fb2dc1d",
+      "mode": 420,
+      "original_sha256": "29cb3840527d5416fd9f6d47911b539abd047d1bc18bd1f0a2b5a4545fb2dc1d"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/tests/integration/test-git-runtime-knowledge.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/tests/integration/test-git-runtime-knowledge.zsh",
+      "target": ".zsh/zsh-syntax-highlighting/tests/integration/test-git-runtime-knowledge.zsh",
+      "component": "zsh",
+      "sha256": "0956fa792da9601f43611671d6613234b6cb5b0538de7e93f760b6e21fff6f16",
+      "mode": 420,
+      "original_sha256": "0956fa792da9601f43611671d6613234b6cb5b0538de7e93f760b6e21fff6f16"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/tests/integration/test-highlight-performance.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/tests/integration/test-highlight-performance.zsh",
+      "target": ".zsh/zsh-syntax-highlighting/tests/integration/test-highlight-performance.zsh",
+      "component": "zsh",
+      "sha256": "14b8e4038f0400af53cdfecb8bfd5678075bbd2fcd342ce01daa515542878dff",
+      "mode": 420,
+      "original_sha256": "14b8e4038f0400af53cdfecb8bfd5678075bbd2fcd342ce01daa515542878dff"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/tests/integration/test-hostile-autoloads.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/tests/integration/test-hostile-autoloads.zsh",
+      "target": ".zsh/zsh-syntax-highlighting/tests/integration/test-hostile-autoloads.zsh",
+      "component": "zsh",
+      "sha256": "d2a89a43db2f61ee8da694a9702a9e46547b0aec0b7156ccc922d1277b59571d",
+      "mode": 420,
+      "original_sha256": "d2a89a43db2f61ee8da694a9702a9e46547b0aec0b7156ccc922d1277b59571d"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/tests/integration/test-passive-safety.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/tests/integration/test-passive-safety.zsh",
+      "target": ".zsh/zsh-syntax-highlighting/tests/integration/test-passive-safety.zsh",
+      "component": "zsh",
+      "sha256": "c46823d53bbba962a4afb65f781e0a6125caf3a26db55cd4ea48ca95764cf6cb",
+      "mode": 420,
+      "original_sha256": "c46823d53bbba962a4afb65f781e0a6125caf3a26db55cd4ea48ca95764cf6cb"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/tests/integration/test-plugin-entrypoint.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/tests/integration/test-plugin-entrypoint.zsh",
+      "target": ".zsh/zsh-syntax-highlighting/tests/integration/test-plugin-entrypoint.zsh",
+      "component": "zsh",
+      "sha256": "176feb7d9d66e8f4a7b8fe0f34c26b38f0e814ac652c1a61acc258a7d617a93a",
+      "mode": 420,
+      "original_sha256": "176feb7d9d66e8f4a7b8fe0f34c26b38f0e814ac652c1a61acc258a7d617a93a"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/tests/integration/test-plugin-lifecycle.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/tests/integration/test-plugin-lifecycle.zsh",
+      "target": ".zsh/zsh-syntax-highlighting/tests/integration/test-plugin-lifecycle.zsh",
+      "component": "zsh",
+      "sha256": "6c2f9e6d2f3ecdebd6ab91a78cfc11110253bc6645739a5927aef574b3a5d5b1",
+      "mode": 420,
+      "original_sha256": "6c2f9e6d2f3ecdebd6ab91a78cfc11110253bc6645739a5927aef574b3a5d5b1"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/tests/integration/test-theme-persistence.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/tests/integration/test-theme-persistence.zsh",
+      "target": ".zsh/zsh-syntax-highlighting/tests/integration/test-theme-persistence.zsh",
+      "component": "zsh",
+      "sha256": "7cdd8f24e64b956dae1a858c02defa6b6c1004ae151863409617d972b7f8c99d",
+      "mode": 420,
+      "original_sha256": "7cdd8f24e64b956dae1a858c02defa6b6c1004ae151863409617d972b7f8c99d"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/tests/integration/test-theme-validator.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/tests/integration/test-theme-validator.zsh",
+      "target": ".zsh/zsh-syntax-highlighting/tests/integration/test-theme-validator.zsh",
+      "component": "zsh",
+      "sha256": "b37cb90b2781f616de7bfb1a28d0d9d91d1a7456cbbb8526c6acc175600fd472",
+      "mode": 420,
+      "original_sha256": "b37cb90b2781f616de7bfb1a28d0d9d91d1a7456cbbb8526c6acc175600fd472"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/tests/unit/main.zunit",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/tests/unit/main.zunit",
+      "target": ".zsh/zsh-syntax-highlighting/tests/unit/main.zunit",
+      "component": "zsh",
+      "sha256": "2457e06cb08b742f72b205ab4509279cab2e0d18cd684fb7b0fd9a1a812b910f",
+      "mode": 420,
+      "original_sha256": "2457e06cb08b742f72b205ab4509279cab2e0d18cd684fb7b0fd9a1a812b910f"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/themes/base16.ini",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/themes/base16.ini",
+      "target": ".zsh/zsh-syntax-highlighting/themes/base16.ini",
+      "component": "zsh",
+      "sha256": "d2e6f1273ca424924bb25aff006d37e32d3c8da19ce26f7eba645d2da0e95d5b",
+      "mode": 420,
+      "original_sha256": "d2e6f1273ca424924bb25aff006d37e32d3c8da19ce26f7eba645d2da0e95d5b"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/themes/clean.ini",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/themes/clean.ini",
+      "target": ".zsh/zsh-syntax-highlighting/themes/clean.ini",
+      "component": "zsh",
+      "sha256": "0c05b5dbdeaabfc832dd529d75b4f65c49dfd9bd7ac4c91d5001c5e248e14e76",
+      "mode": 420,
+      "original_sha256": "0c05b5dbdeaabfc832dd529d75b4f65c49dfd9bd7ac4c91d5001c5e248e14e76"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/themes/default.ini",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/themes/default.ini",
+      "target": ".zsh/zsh-syntax-highlighting/themes/default.ini",
+      "component": "zsh",
+      "sha256": "8eec0bfbf72a9d2ecb462ae2d68a44d09db229b182dd128cac855d161f175bef",
+      "mode": 420,
+      "original_sha256": "8eec0bfbf72a9d2ecb462ae2d68a44d09db229b182dd128cac855d161f175bef"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/themes/forest.ini",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/themes/forest.ini",
+      "target": ".zsh/zsh-syntax-highlighting/themes/forest.ini",
+      "component": "zsh",
+      "sha256": "a06ee59beb1136f728fafaa30583480b42633c35ffe4422afa5aacadfd16097f",
+      "mode": 420,
+      "original_sha256": "a06ee59beb1136f728fafaa30583480b42633c35ffe4422afa5aacadfd16097f"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/themes/free.ini",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/themes/free.ini",
+      "target": ".zsh/zsh-syntax-highlighting/themes/free.ini",
+      "component": "zsh",
+      "sha256": "d751674efc6d1033825153b95d52e8b9b463cec454ceb9423ed7561fca5579b9",
+      "mode": 420,
+      "original_sha256": "d751674efc6d1033825153b95d52e8b9b463cec454ceb9423ed7561fca5579b9"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/themes/light.ini",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/themes/light.ini",
+      "target": ".zsh/zsh-syntax-highlighting/themes/light.ini",
+      "component": "zsh",
+      "sha256": "bd8a5c867e4452544022854040ab7e7ec2b7e0aaebdad58a3ed0720abed822af",
+      "mode": 420,
+      "original_sha256": "bd8a5c867e4452544022854040ab7e7ec2b7e0aaebdad58a3ed0720abed822af"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/themes/q-jmnemonic.ini",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/themes/q-jmnemonic.ini",
+      "target": ".zsh/zsh-syntax-highlighting/themes/q-jmnemonic.ini",
+      "component": "zsh",
+      "sha256": "0232d86567b5b5e5e9e4b81638bd40687913a69f32eebe9e82bda869bbfbefb3",
+      "mode": 420,
+      "original_sha256": "0232d86567b5b5e5e9e4b81638bd40687913a69f32eebe9e82bda869bbfbefb3"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/themes/safari.ini",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/themes/safari.ini",
+      "target": ".zsh/zsh-syntax-highlighting/themes/safari.ini",
+      "component": "zsh",
+      "sha256": "a928d397c5ad4e5697cee11f5e61900ffe293dc261dffcf9e460dd8538b15954",
+      "mode": 420,
+      "original_sha256": "a928d397c5ad4e5697cee11f5e61900ffe293dc261dffcf9e460dd8538b15954"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/themes/spa.ini",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/themes/spa.ini",
+      "target": ".zsh/zsh-syntax-highlighting/themes/spa.ini",
+      "component": "zsh",
+      "sha256": "3d3235f047df9f96758d5ed23e44f128d10a4b4a41893d17a0de263fc2d88597",
+      "mode": 420,
+      "original_sha256": "3d3235f047df9f96758d5ed23e44f128d10a4b4a41893d17a0de263fc2d88597"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/themes/sv-orple.ini",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/themes/sv-orple.ini",
+      "target": ".zsh/zsh-syntax-highlighting/themes/sv-orple.ini",
+      "component": "zsh",
+      "sha256": "0fb5d344bae2aa7394c4a508671e1bfd444eac65f5ec3e514595d5be2d7d95d5",
+      "mode": 420,
+      "original_sha256": "0fb5d344bae2aa7394c4a508671e1bfd444eac65f5ec3e514595d5be2d7d95d5"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/themes/sv-plant.ini",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/themes/sv-plant.ini",
+      "target": ".zsh/zsh-syntax-highlighting/themes/sv-plant.ini",
+      "component": "zsh",
+      "sha256": "66076e406d2e30b6f5079d75d73a7b469b4e95dd0df04d4eeafc1665d1211895",
+      "mode": 420,
+      "original_sha256": "66076e406d2e30b6f5079d75d73a7b469b4e95dd0df04d4eeafc1665d1211895"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/themes/z-shell.ini",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/themes/z-shell.ini",
+      "target": ".zsh/zsh-syntax-highlighting/themes/z-shell.ini",
+      "component": "zsh",
+      "sha256": "4997a661efa80e578cf0f9c89dc3ee59fdd331a8dbdc7fb58d78151beb267710",
+      "mode": 420,
+      "original_sha256": "4997a661efa80e578cf0f9c89dc3ee59fdd331a8dbdc7fb58d78151beb267710"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/themes/zdharma.ini",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/themes/zdharma.ini",
+      "target": ".zsh/zsh-syntax-highlighting/themes/zdharma.ini",
+      "component": "zsh",
+      "sha256": "3d5b63a89696a36ec2733686417285fd7d0be7821e131d2dac53fe9349e36db9",
+      "mode": 420,
+      "original_sha256": "3d5b63a89696a36ec2733686417285fd7d0be7821e131d2dac53fe9349e36db9"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/tools/validate-chromas.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/tools/validate-chromas.zsh",
+      "target": ".zsh/zsh-syntax-highlighting/tools/validate-chromas.zsh",
+      "component": "zsh",
+      "sha256": "3182ee75bcef431bca30621d076512edcf7c54d7f79d07c3bd4a64260380673d",
+      "mode": 420,
+      "original_sha256": "3182ee75bcef431bca30621d076512edcf7c54d7f79d07c3bd4a64260380673d"
+    },
+    {
+      "source": "/home/alwi/.zsh/zsh-syntax-highlighting/tools/validate-themes.zsh",
+      "file": "terminal/zsh/home/.zsh/zsh-syntax-highlighting/tools/validate-themes.zsh",
+      "target": ".zsh/zsh-syntax-highlighting/tools/validate-themes.zsh",
+      "component": "zsh",
+      "sha256": "988a54a433c633fbfd948cdd24dbda26e4e0b56e4bf5b7d478c85abc26aad2f1",
+      "mode": 420,
+      "original_sha256": "988a54a433c633fbfd948cdd24dbda26e4e0b56e4bf5b7d478c85abc26aad2f1"
+    },
+    {
+      "source": "/home/alwi/.zshrc",
+      "file": "terminal/zsh/home/.zshrc",
+      "target": ".zshrc",
+      "component": "zsh",
+      "sha256": "dd2cca516d42b17c269717cb9ed148cd814026e16f62c64dfd2024f17c85038c",
+      "mode": 420,
+      "original_sha256": "dd2cca516d42b17c269717cb9ed148cd814026e16f62c64dfd2024f17c85038c"
+    },
+    {
+      "source": "/home/alwi/.zshenv",
+      "file": "terminal/zsh/home/.zshenv",
+      "target": ".zshenv",
+      "component": "zsh",
+      "sha256": "7f61915f9b93fb81ba43598934df9e7d2b6658dcbeecd170cdab0acec4cfd761",
+      "mode": 420,
+      "original_sha256": "7f61915f9b93fb81ba43598934df9e7d2b6658dcbeecd170cdab0acec4cfd761"
+    },
+    {
+      "source": "/home/alwi/.config/tmux/ssh.conf",
+      "file": "terminal/tmux/home/.config/tmux/ssh.conf",
+      "target": ".config/tmux/ssh.conf",
+      "component": "tmux",
+      "sha256": "d0f56aed0021b79a6191c62012167839277466ce8491926be3cecc610a746a2d",
+      "mode": 420,
+      "original_sha256": "d0f56aed0021b79a6191c62012167839277466ce8491926be3cecc610a746a2d"
+    },
+    {
+      "source": "/home/alwi/.local/bin/tmux-session",
+      "file": "terminal/tmux/home/.local/bin/tmux-session",
+      "target": ".local/bin/tmux-session",
+      "component": "tmux",
+      "sha256": "aa98d25bf888d833f9b3772e79c6766236ad3a37ec76bea52f66964c6532d42b",
+      "mode": 493,
+      "original_sha256": "aa98d25bf888d833f9b3772e79c6766236ad3a37ec76bea52f66964c6532d42b"
+    },
+    {
+      "source": "/home/alwi/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/.gitignore",
+      "file": "terminal/wezterm/home/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/.gitignore",
+      "target": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/.gitignore",
+      "component": "wezterm",
+      "sha256": "3e34ef89ab40e23e6f9cc025733f5a0c3b3204feb3b17f329ae8075529534265",
+      "mode": 384,
+      "original_sha256": "3e34ef89ab40e23e6f9cc025733f5a0c3b3204feb3b17f329ae8075529534265"
+    },
+    {
+      "source": "/home/alwi/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/.luarc.json",
+      "file": "terminal/wezterm/home/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/.luarc.json",
+      "target": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/.luarc.json",
+      "component": "wezterm",
+      "sha256": "f2869deb99e9f087392b9ec46c1fef5eecd7e33253b5e445142ccbfa53cf8697",
+      "mode": 384,
+      "original_sha256": "f2869deb99e9f087392b9ec46c1fef5eecd7e33253b5e445142ccbfa53cf8697"
+    },
+    {
+      "source": "/home/alwi/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/LICENSE",
+      "file": "terminal/wezterm/home/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/LICENSE",
+      "target": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/LICENSE",
+      "component": "wezterm",
+      "sha256": "a2ccbb8a19b4eb266b6c4c036e15c3ac34ffe3ea0475030ccae248f48f61d0ce",
+      "mode": 384,
+      "original_sha256": "a2ccbb8a19b4eb266b6c4c036e15c3ac34ffe3ea0475030ccae248f48f61d0ce"
+    },
+    {
+      "source": "/home/alwi/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/README.md",
+      "file": "terminal/wezterm/home/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/README.md",
+      "target": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/README.md",
+      "component": "wezterm",
+      "sha256": "e23bbe35997bfd0ecab5cd7f4e3ff10c5dcbeca9caed45439cab6ea00871cc79",
+      "mode": 384,
+      "original_sha256": "e23bbe35997bfd0ecab5cd7f4e3ff10c5dcbeca9caed45439cab6ea00871cc79"
+    },
+    {
+      "source": "/home/alwi/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/init.lua",
+      "file": "terminal/wezterm/home/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/init.lua",
+      "target": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/init.lua",
+      "component": "wezterm",
+      "sha256": "a1bc864601c13e1e0978be0cf2c85e83fb44b93a428d0756914032ed09226832",
+      "mode": 384,
+      "original_sha256": "a1bc864601c13e1e0978be0cf2c85e83fb44b93a428d0756914032ed09226832"
+    },
+    {
+      "source": "/home/alwi/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/encryption.lua",
+      "file": "terminal/wezterm/home/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/encryption.lua",
+      "target": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/encryption.lua",
+      "component": "wezterm",
+      "sha256": "af038a12150ca765a1b5019e0c52644d730f5971b2bfe49aaaa646010544657d",
+      "mode": 384,
+      "original_sha256": "af038a12150ca765a1b5019e0c52644d730f5971b2bfe49aaaa646010544657d"
+    },
+    {
+      "source": "/home/alwi/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/file_io.lua",
+      "file": "terminal/wezterm/home/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/file_io.lua",
+      "target": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/file_io.lua",
+      "component": "wezterm",
+      "sha256": "5b5b643fa38a2608802beabbc8527d2c511269ea1a45e95f96c5c2dcb942b139",
+      "mode": 384,
+      "original_sha256": "5b5b643fa38a2608802beabbc8527d2c511269ea1a45e95f96c5c2dcb942b139"
+    },
+    {
+      "source": "/home/alwi/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/fuzzy_loader.lua",
+      "file": "terminal/wezterm/home/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/fuzzy_loader.lua",
+      "target": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/fuzzy_loader.lua",
+      "component": "wezterm",
+      "sha256": "a2eb21ebd9f05d77eab32296edcd030a2d2c3f544d5fac1855a7dd9b7191202a",
+      "mode": 384,
+      "original_sha256": "a2eb21ebd9f05d77eab32296edcd030a2d2c3f544d5fac1855a7dd9b7191202a"
+    },
+    {
+      "source": "/home/alwi/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/pane_tree.lua",
+      "file": "terminal/wezterm/home/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/pane_tree.lua",
+      "target": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/pane_tree.lua",
+      "component": "wezterm",
+      "sha256": "9857418d6f8d0d0dc46ad29f36b395ddd5ad5533940dff54b3d4a9adafa9f449",
+      "mode": 384,
+      "original_sha256": "9857418d6f8d0d0dc46ad29f36b395ddd5ad5533940dff54b3d4a9adafa9f449"
+    },
+    {
+      "source": "/home/alwi/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/state_manager.lua",
+      "file": "terminal/wezterm/home/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/state_manager.lua",
+      "target": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/state_manager.lua",
+      "component": "wezterm",
+      "sha256": "ab69e8bce066110a0dce700d7283f7b561fcce6c02b4505d49d2da3adf3acaec",
+      "mode": 384,
+      "original_sha256": "ab69e8bce066110a0dce700d7283f7b561fcce6c02b4505d49d2da3adf3acaec"
+    },
+    {
+      "source": "/home/alwi/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/tab_state.lua",
+      "file": "terminal/wezterm/home/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/tab_state.lua",
+      "target": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/tab_state.lua",
+      "component": "wezterm",
+      "sha256": "fe6ea0e2532226252e331caa6257e8d5f78327ce5c9d0fef64543bb70f50f2cd",
+      "mode": 384,
+      "original_sha256": "fe6ea0e2532226252e331caa6257e8d5f78327ce5c9d0fef64543bb70f50f2cd"
+    },
+    {
+      "source": "/home/alwi/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/test/text.lua",
+      "file": "terminal/wezterm/home/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/test/text.lua",
+      "target": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/test/text.lua",
+      "component": "wezterm",
+      "sha256": "fd21c406a6c0c70a6d460e1c914bf0b4418028d9d73985ba9761eff1ad2b8c5f",
+      "mode": 384,
+      "original_sha256": "fd21c406a6c0c70a6d460e1c914bf0b4418028d9d73985ba9761eff1ad2b8c5f"
+    },
+    {
+      "source": "/home/alwi/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/utils.lua",
+      "file": "terminal/wezterm/home/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/utils.lua",
+      "target": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/utils.lua",
+      "component": "wezterm",
+      "sha256": "8b29068d2c71273ced94ab7e98cbd1b1a00586d0112d4e63b185d4890f09e23b",
+      "mode": 384,
+      "original_sha256": "8b29068d2c71273ced94ab7e98cbd1b1a00586d0112d4e63b185d4890f09e23b"
+    },
+    {
+      "source": "/home/alwi/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/window_state.lua",
+      "file": "terminal/wezterm/home/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/window_state.lua",
+      "target": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/window_state.lua",
+      "component": "wezterm",
+      "sha256": "df09e5c375efabbb3abb149d4c8d89aa17105c594546b86af55ff6e35e7f4aaf",
+      "mode": 384,
+      "original_sha256": "df09e5c375efabbb3abb149d4c8d89aa17105c594546b86af55ff6e35e7f4aaf"
+    },
+    {
+      "source": "/home/alwi/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/workspace_state.lua",
+      "file": "terminal/wezterm/home/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/workspace_state.lua",
+      "target": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/resurrect/workspace_state.lua",
+      "component": "wezterm",
+      "sha256": "e5a0b2c617dfc9575265e92a04c51b35faa9151e286f6fc81bc8220bd12177ce",
+      "mode": 384,
+      "original_sha256": "e5a0b2c617dfc9575265e92a04c51b35faa9151e286f6fc81bc8220bd12177ce"
+    },
+    {
+      "source": "/home/alwi/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/types.lua",
+      "file": "terminal/wezterm/home/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/types.lua",
+      "target": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm/plugin/types.lua",
+      "component": "wezterm",
+      "sha256": "db78705735c3c35f27a07f2109f541db8a2946aff3b379aefc173d311e082dfb",
+      "mode": 384,
+      "original_sha256": "db78705735c3c35f27a07f2109f541db8a2946aff3b379aefc173d311e082dfb"
+    },
+    {
+      "source": "/home/alwi/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZschrisgvesZsdevsDswezterm/.luarc.json",
+      "file": "terminal/wezterm/home/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZschrisgvesZsdevsDswezterm/.luarc.json",
+      "target": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZschrisgvesZsdevsDswezterm/.luarc.json",
+      "component": "wezterm",
+      "sha256": "f2869deb99e9f087392b9ec46c1fef5eecd7e33253b5e445142ccbfa53cf8697",
+      "mode": 384,
+      "original_sha256": "f2869deb99e9f087392b9ec46c1fef5eecd7e33253b5e445142ccbfa53cf8697"
+    },
+    {
+      "source": "/home/alwi/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZschrisgvesZsdevsDswezterm/LICENSE",
+      "file": "terminal/wezterm/home/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZschrisgvesZsdevsDswezterm/LICENSE",
+      "target": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZschrisgvesZsdevsDswezterm/LICENSE",
+      "component": "wezterm",
+      "sha256": "1bdae363ea13ee8825ae254f70e562ba0e7a52daab556ac21d9d976a48ea1ece",
+      "mode": 384,
+      "original_sha256": "1bdae363ea13ee8825ae254f70e562ba0e7a52daab556ac21d9d976a48ea1ece"
+    },
+    {
+      "source": "/home/alwi/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZschrisgvesZsdevsDswezterm/NOTICE",
+      "file": "terminal/wezterm/home/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZschrisgvesZsdevsDswezterm/NOTICE",
+      "target": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZschrisgvesZsdevsDswezterm/NOTICE",
+      "component": "wezterm",
+      "sha256": "a0de25bc7ad3b8341f1f583d432d134bfb4c3ab3f2dcfd3aa0d259b12f54bf45",
+      "mode": 384,
+      "original_sha256": "a0de25bc7ad3b8341f1f583d432d134bfb4c3ab3f2dcfd3aa0d259b12f54bf45"
+    },
+    {
+      "source": "/home/alwi/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZschrisgvesZsdevsDswezterm/README.md",
+      "file": "terminal/wezterm/home/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZschrisgvesZsdevsDswezterm/README.md",
+      "target": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZschrisgvesZsdevsDswezterm/README.md",
+      "component": "wezterm",
+      "sha256": "607e96a40dd15fa051985d6c350563f41e8800ee880d4f55bc62d8b4072e169b",
+      "mode": 384,
+      "original_sha256": "607e96a40dd15fa051985d6c350563f41e8800ee880d4f55bc62d8b4072e169b"
+    },
+    {
+      "source": "/home/alwi/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZschrisgvesZsdevsDswezterm/plugin/init.lua",
+      "file": "terminal/wezterm/home/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZschrisgvesZsdevsDswezterm/plugin/init.lua",
+      "target": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZschrisgvesZsdevsDswezterm/plugin/init.lua",
+      "component": "wezterm",
+      "sha256": "0cb311f9777fbd35581f0218ddf089056901857feb9672847dad53004c02c43c",
+      "mode": 384,
+      "original_sha256": "0cb311f9777fbd35581f0218ddf089056901857feb9672847dad53004c02c43c"
+    },
+    {
+      "source": "/home/alwi/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZschrisgvesZsdevsDswezterm/plugin/types.lua",
+      "file": "terminal/wezterm/home/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZschrisgvesZsdevsDswezterm/plugin/types.lua",
+      "target": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZschrisgvesZsdevsDswezterm/plugin/types.lua",
+      "component": "wezterm",
+      "sha256": "aeaeb9ca29ce4cf562cec1ba84a3651888b7d250c5d2cf5a1850566faf777f4f",
+      "mode": 384,
+      "original_sha256": "aeaeb9ca29ce4cf562cec1ba84a3651888b7d250c5d2cf5a1850566faf777f4f"
+    },
+    {
+      "source": "/home/alwi/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZschrisgvesZsdevsDswezterm/plugin/utils/utils.lua",
+      "file": "terminal/wezterm/home/.local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZschrisgvesZsdevsDswezterm/plugin/utils/utils.lua",
+      "target": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZschrisgvesZsdevsDswezterm/plugin/utils/utils.lua",
+      "component": "wezterm",
+      "sha256": "511f057fc1a8f575e92f8200f781599a69cd62ac81c7917249edc1c208dcf8af",
+      "mode": 384,
+      "original_sha256": "511f057fc1a8f575e92f8200f781599a69cd62ac81c7917249edc1c208dcf8af"
+    },
+    {
+      "source": "/home/alwi/.config/inshellisense-themed/autostart.zsh",
+      "file": "terminal/inshellisense/home/.config/inshellisense-themed/autostart.zsh",
+      "target": ".config/inshellisense-themed/autostart.zsh",
+      "component": "inshellisense",
+      "sha256": "632ba7a371eacd7eafc7ab3c4591f402f6b39c5a56b9e73dac28b4ab462f369a",
+      "mode": 420,
+      "original_sha256": "632ba7a371eacd7eafc7ab3c4591f402f6b39c5a56b9e73dac28b4ab462f369a"
+    },
+    {
+      "source": "/home/alwi/.local/bin/inshellisense-themed",
+      "file": "terminal/inshellisense/home/.local/bin/inshellisense-themed",
+      "target": ".local/bin/inshellisense-themed",
+      "component": "inshellisense",
+      "sha256": "b2337058b7718cc28b20f3ace04ac6668b713e450c2578b45dc29ecbae2d5bbd",
+      "mode": 493,
+      "original_sha256": "b2337058b7718cc28b20f3ace04ac6668b713e450c2578b45dc29ecbae2d5bbd"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/.eslintrc.cjs",
+      "file": "terminal/inshellisense/source/.eslintrc.cjs",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "afb4bf0aedb3fe045ef97139244a6654a71397043623f45d009839b1e79dbd50",
+      "mode": 420,
+      "original_sha256": "afb4bf0aedb3fe045ef97139244a6654a71397043623f45d009839b1e79dbd50"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/.gitattributes",
+      "file": "terminal/inshellisense/source/.gitattributes",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "f70d755466b101646b043fe3c62c4f8a39eae827c1a2a303a2d39ccd93f534f8",
+      "mode": 420,
+      "original_sha256": "f70d755466b101646b043fe3c62c4f8a39eae827c1a2a303a2d39ccd93f534f8"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/.gitignore",
+      "file": "terminal/inshellisense/source/.gitignore",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "219a16373791d53eb516e5ae3c2a876e00cc2a016ec63e4f3f696f82b05b8459",
+      "mode": 420,
+      "original_sha256": "219a16373791d53eb516e5ae3c2a876e00cc2a016ec63e4f3f696f82b05b8459"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/.husky/pre-commit",
+      "file": "terminal/inshellisense/source/.husky/pre-commit",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "0001cb1b9701c5c1b9d96387b04c8168bbc2d8196e94b0bf55fc8002753a949b",
+      "mode": 420,
+      "original_sha256": "0001cb1b9701c5c1b9d96387b04c8168bbc2d8196e94b0bf55fc8002753a949b"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/.prettierrc",
+      "file": "terminal/inshellisense/source/.prettierrc",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "5ff124b583b346bdbe04e9a853d5580b88fa0ec9a8cef1df53dd41165dc71778",
+      "mode": 420,
+      "original_sha256": "5ff124b583b346bdbe04e9a853d5580b88fa0ec9a8cef1df53dd41165dc71778"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/CODE_OF_CONDUCT.md",
+      "file": "terminal/inshellisense/source/CODE_OF_CONDUCT.md",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "9daeae709a0bd71bcfd1c96dc5822ecec5210327eff929da64b0ae7f8faf1444",
+      "mode": 420,
+      "original_sha256": "9daeae709a0bd71bcfd1c96dc5822ecec5210327eff929da64b0ae7f8faf1444"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/Formula/inshellisense.rb",
+      "file": "terminal/inshellisense/source/Formula/inshellisense.rb",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "fd438975f0291720298be1bc7d31610675efa01b72428056e99e4596e49ae761",
+      "mode": 420,
+      "original_sha256": "fd438975f0291720298be1bc7d31610675efa01b72428056e99e4596e49ae761"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/LICENSE",
+      "file": "terminal/inshellisense/source/LICENSE",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "mode": 420,
+      "original_sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/README.md",
+      "file": "terminal/inshellisense/source/README.md",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "bb5a64ef97cbd53431ac0ad25bd49932db55594bfd08901ab26785123b3a99f6",
+      "mode": 420,
+      "original_sha256": "bb5a64ef97cbd53431ac0ad25bd49932db55594bfd08901ab26785123b3a99f6"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/SECURITY.md",
+      "file": "terminal/inshellisense/source/SECURITY.md",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "7b6976eec43edfa68b79a459dd089c56b7a395916dbf1a01bd11e6d86e12128f",
+      "mode": 420,
+      "original_sha256": "7b6976eec43edfa68b79a459dd089c56b7a395916dbf1a01bd11e6d86e12128f"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/SUPPORT.md",
+      "file": "terminal/inshellisense/source/SUPPORT.md",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "18e3d59fb759188231e27284c2d2a2c1c870e14f2575e53ffc8cd14920af2305",
+      "mode": 420,
+      "original_sha256": "18e3d59fb759188231e27284c2d2a2c1c870e14f2575e53ffc8cd14920af2305"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/docs/demo.gif",
+      "file": "terminal/inshellisense/source/docs/demo.gif",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "b130639b42efc5fca4636ecb5c6425deb285803bc97dc16fe959537e86765d49",
+      "mode": 420,
+      "original_sha256": "b130639b42efc5fca4636ecb5c6425deb285803bc97dc16fe959537e86765d49"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/jest.config.cjs",
+      "file": "terminal/inshellisense/source/jest.config.cjs",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "18db41e2400b02caac2aabb889affb6c6919dad3c8d6f921d7cb2798253a016c",
+      "mode": 420,
+      "original_sha256": "18db41e2400b02caac2aabb889affb6c6919dad3c8d6f921d7cb2798253a016c"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/jest.e2e.config.cjs",
+      "file": "terminal/inshellisense/source/jest.e2e.config.cjs",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "d97f77e8cc933554eaf649509ceeece78b009767ceb245b970067b6dc3d0c4ce",
+      "mode": 420,
+      "original_sha256": "d97f77e8cc933554eaf649509ceeece78b009767ceb245b970067b6dc3d0c4ce"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/package-lock.json",
+      "file": "terminal/inshellisense/source/package-lock.json",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "8252f8ad9901786e0579c77c1b1c50d6882a6f6f271fbb08c142252e04f28945",
+      "mode": 420,
+      "original_sha256": "8252f8ad9901786e0579c77c1b1c50d6882a6f6f271fbb08c142252e04f28945"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/package.json",
+      "file": "terminal/inshellisense/source/package.json",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "a54401b3bfdede69b015faa0b942c4af91a41a46af3f76c81fd4abb607ac9572",
+      "mode": 420,
+      "original_sha256": "a54401b3bfdede69b015faa0b942c4af91a41a46af3f76c81fd4abb607ac9572"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/scripts/bin.js",
+      "file": "terminal/inshellisense/source/scripts/bin.js",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "c43e23f3f3a5e4dc295ccdd76fd63ea740157441c91dc5c376adfb4bf9bce53e",
+      "mode": 420,
+      "original_sha256": "c43e23f3f3a5e4dc295ccdd76fd63ea740157441c91dc5c376adfb4bf9bce53e"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/scripts/perf/run.ts",
+      "file": "terminal/inshellisense/source/scripts/perf/run.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "2274ab0bba1b2614e74402e128f60a5bd02c1c368c63753f72d854b26882a56e",
+      "mode": 420,
+      "original_sha256": "2274ab0bba1b2614e74402e128f60a5bd02c1c368c63753f72d854b26882a56e"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/scripts/perf/session.ts",
+      "file": "terminal/inshellisense/source/scripts/perf/session.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "cdd4f2011e653500171b416f50b3312e0737432cc6040f471586f0b659f206c4",
+      "mode": 420,
+      "original_sha256": "cdd4f2011e653500171b416f50b3312e0737432cc6040f471586f0b659f206c4"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/scripts/pkg-base.ts",
+      "file": "terminal/inshellisense/source/scripts/pkg-base.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "49cbca9cc17e24483a4baa45724b6c042fb9421cdaaf394aec660a45e4230e42",
+      "mode": 420,
+      "original_sha256": "49cbca9cc17e24483a4baa45724b6c042fb9421cdaaf394aec660a45e4230e42"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/scripts/pkg.ts",
+      "file": "terminal/inshellisense/source/scripts/pkg.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "1b9f6c3773abcfcdabcb91e1c189f46ee07c991e2589cbaf2e49f9a9c4256883",
+      "mode": 420,
+      "original_sha256": "1b9f6c3773abcfcdabcb91e1c189f46ee07c991e2589cbaf2e49f9a9c4256883"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/shell/bash-preexec.sh",
+      "file": "terminal/inshellisense/source/shell/bash-preexec.sh",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "d247d5252c414cd454df3113edbf8f89e4c57043452fab455c075ed8f537a514",
+      "mode": 420,
+      "original_sha256": "d247d5252c414cd454df3113edbf8f89e4c57043452fab455c075ed8f537a514"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/shell/shellIntegration-env.zsh",
+      "file": "terminal/inshellisense/source/shell/shellIntegration-env.zsh",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "47c9cd8e9fdfa12559e4720b0f25dc2fa7bc65b8ebe7a7ddce8c3213f504c235",
+      "mode": 420,
+      "original_sha256": "47c9cd8e9fdfa12559e4720b0f25dc2fa7bc65b8ebe7a7ddce8c3213f504c235"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/shell/shellIntegration-login.zsh",
+      "file": "terminal/inshellisense/source/shell/shellIntegration-login.zsh",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "19e7a3a6047f2ee7a5b1dc967902aa93394297308d6a990859203d45a755df6a",
+      "mode": 420,
+      "original_sha256": "19e7a3a6047f2ee7a5b1dc967902aa93394297308d6a990859203d45a755df6a"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/shell/shellIntegration-profile.zsh",
+      "file": "terminal/inshellisense/source/shell/shellIntegration-profile.zsh",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "fbcccbe8d1cd9fb6432d10bf667d1a408ec28ec67600b02839d75376be942bea",
+      "mode": 420,
+      "original_sha256": "fbcccbe8d1cd9fb6432d10bf667d1a408ec28ec67600b02839d75376be942bea"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/shell/shellIntegration-rc.zsh",
+      "file": "terminal/inshellisense/source/shell/shellIntegration-rc.zsh",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "f5914811dfac4e189aef1b39c4418991802e6244fa950a24c2a0d554d89d231d",
+      "mode": 420,
+      "original_sha256": "f5914811dfac4e189aef1b39c4418991802e6244fa950a24c2a0d554d89d231d"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/shell/shellIntegration.bash",
+      "file": "terminal/inshellisense/source/shell/shellIntegration.bash",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "4de3ac712909f3755e37e5315ca3273bbd5e1607b890bd8de6f739c663f61351",
+      "mode": 420,
+      "original_sha256": "4de3ac712909f3755e37e5315ca3273bbd5e1607b890bd8de6f739c663f61351"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/shell/shellIntegration.fish",
+      "file": "terminal/inshellisense/source/shell/shellIntegration.fish",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "002984927178ad9f24640933161430303db287d0f5d9c871d2e0ae7f1b83612b",
+      "mode": 420,
+      "original_sha256": "002984927178ad9f24640933161430303db287d0f5d9c871d2e0ae7f1b83612b"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/shell/shellIntegration.nu",
+      "file": "terminal/inshellisense/source/shell/shellIntegration.nu",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "44d87514ec3ef19cc1b519274c4f356a767ba8a89b01b16df4021196b2adcfc7",
+      "mode": 420,
+      "original_sha256": "44d87514ec3ef19cc1b519274c4f356a767ba8a89b01b16df4021196b2adcfc7"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/shell/shellIntegration.ps1",
+      "file": "terminal/inshellisense/source/shell/shellIntegration.ps1",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "9fce2ded767e7686af3168b92b21f556dbff00f6eb025bd23fb1d280a1ab3bb5",
+      "mode": 420,
+      "original_sha256": "9fce2ded767e7686af3168b92b21f556dbff00f6eb025bd23fb1d280a1ab3bb5"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/shell/shellIntegration.xsh",
+      "file": "terminal/inshellisense/source/shell/shellIntegration.xsh",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "bd27ebb96a94df21c9ed70c78c12a317fa416cb3d07f0947d783d3f508df65f7",
+      "mode": 420,
+      "original_sha256": "bd27ebb96a94df21c9ed70c78c12a317fa416cb3d07f0947d783d3f508df65f7"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/commands/complete.ts",
+      "file": "terminal/inshellisense/source/src/commands/complete.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "dae15059ae0588e14066eef57b2f084235d0668c841c6e693f64559c588c7078",
+      "mode": 420,
+      "original_sha256": "dae15059ae0588e14066eef57b2f084235d0668c841c6e693f64559c588c7078"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/commands/doctor.ts",
+      "file": "terminal/inshellisense/source/src/commands/doctor.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "a697c78e63b78b36e7acddbda40661872e3bb68404c06da3d43a1d4a0906e330",
+      "mode": 420,
+      "original_sha256": "a697c78e63b78b36e7acddbda40661872e3bb68404c06da3d43a1d4a0906e330"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/commands/init.ts",
+      "file": "terminal/inshellisense/source/src/commands/init.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "c3f68f3eb87a425b378b00f46393d180c1b9d67a913ea6a4e9468c7455e2c13e",
+      "mode": 420,
+      "original_sha256": "c3f68f3eb87a425b378b00f46393d180c1b9d67a913ea6a4e9468c7455e2c13e"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/commands/reinit.ts",
+      "file": "terminal/inshellisense/source/src/commands/reinit.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "f030c19fe11d49675acdd8ecfe821ae19eb6486ca803b0f51afa1d80d24117e5",
+      "mode": 420,
+      "original_sha256": "f030c19fe11d49675acdd8ecfe821ae19eb6486ca803b0f51afa1d80d24117e5"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/commands/root.ts",
+      "file": "terminal/inshellisense/source/src/commands/root.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "57550d60a594589fccb5b969e5463ff73104eca87b18c92403611f39741ae21b",
+      "mode": 420,
+      "original_sha256": "57550d60a594589fccb5b969e5463ff73104eca87b18c92403611f39741ae21b"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/commands/specs/list.ts",
+      "file": "terminal/inshellisense/source/src/commands/specs/list.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "1579d09c569640b179ef05f3c5b9cc8d8176b7a58deddc7cb06c5bc4f9262006",
+      "mode": 420,
+      "original_sha256": "1579d09c569640b179ef05f3c5b9cc8d8176b7a58deddc7cb06c5bc4f9262006"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/commands/specs/root.ts",
+      "file": "terminal/inshellisense/source/src/commands/specs/root.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "a984e882ba9b7a928c78eed35140c05df1c424056ac0629d208756903b2de439",
+      "mode": 420,
+      "original_sha256": "a984e882ba9b7a928c78eed35140c05df1c424056ac0629d208756903b2de439"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/commands/uninstall.ts",
+      "file": "terminal/inshellisense/source/src/commands/uninstall.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "97e14518ea583ec7bab60c0ef946da8b60bfc22a463423ac37d3a811ec74e823",
+      "mode": 420,
+      "original_sha256": "97e14518ea583ec7bab60c0ef946da8b60bfc22a463423ac37d3a811ec74e823"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/index.ts",
+      "file": "terminal/inshellisense/source/src/index.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "d5a9d49476b989669e3dedb1170a6934dff4b887aa96f9e11ad016209cadb4f8",
+      "mode": 420,
+      "original_sha256": "d5a9d49476b989669e3dedb1170a6934dff4b887aa96f9e11ad016209cadb4f8"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/isterm/commandManager.ts",
+      "file": "terminal/inshellisense/source/src/isterm/commandManager.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "97f5f0588768d2bf8fad1a99b5fce108ccf5f37aa9340a7842780fa6c0a85fdf",
+      "mode": 420,
+      "original_sha256": "97f5f0588768d2bf8fad1a99b5fce108ccf5f37aa9340a7842780fa6c0a85fdf"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/isterm/foreground.ts",
+      "file": "terminal/inshellisense/source/src/isterm/foreground.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "1271094470a7121ecce7c1952455d062a0980bd6422fd53aa2735733b8886848",
+      "mode": 420,
+      "original_sha256": "1271094470a7121ecce7c1952455d062a0980bd6422fd53aa2735733b8886848"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/isterm/index.ts",
+      "file": "terminal/inshellisense/source/src/isterm/index.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "76746210c5b24fd25a3eb9bd9c02101109256ed47fa5d64aa55d2379e325ba9b",
+      "mode": 420,
+      "original_sha256": "76746210c5b24fd25a3eb9bd9c02101109256ed47fa5d64aa55d2379e325ba9b"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/isterm/pty.ts",
+      "file": "terminal/inshellisense/source/src/isterm/pty.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "8255ab6d3b95a6b989b806b94f54ac481ee58b3f565f7c0281a7b45b2e951c9d",
+      "mode": 420,
+      "original_sha256": "8255ab6d3b95a6b989b806b94f54ac481ee58b3f565f7c0281a7b45b2e951c9d"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/runtime/alias.ts",
+      "file": "terminal/inshellisense/source/src/runtime/alias.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "71de4a8e0d9313df6fde7ff9517a3535ee503cc27eccd7ebfedd77cd46b25865",
+      "mode": 420,
+      "original_sha256": "71de4a8e0d9313df6fde7ff9517a3535ee503cc27eccd7ebfedd77cd46b25865"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/runtime/generator.ts",
+      "file": "terminal/inshellisense/source/src/runtime/generator.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "81a4d0f1856d972fc6a2b355b96b61e095869fd8af06362a2f616f5a3136eb40",
+      "mode": 420,
+      "original_sha256": "81a4d0f1856d972fc6a2b355b96b61e095869fd8af06362a2f616f5a3136eb40"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/runtime/generatorCache.ts",
+      "file": "terminal/inshellisense/source/src/runtime/generatorCache.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "3ea0636cbc241fe08345f0656e6040b778cf0c0cc3e7ab002d0083c3fda34793",
+      "mode": 420,
+      "original_sha256": "3ea0636cbc241fe08345f0656e6040b778cf0c0cc3e7ab002d0083c3fda34793"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/runtime/initialize.ts",
+      "file": "terminal/inshellisense/source/src/runtime/initialize.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "d56657d95db3e1ea1a0c86c1fadc3edbf1473788a0e700012fb5812d87773d1c",
+      "mode": 420,
+      "original_sha256": "d56657d95db3e1ea1a0c86c1fadc3edbf1473788a0e700012fb5812d87773d1c"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/runtime/model.ts",
+      "file": "terminal/inshellisense/source/src/runtime/model.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "33f6999d0284a43657ce14adc0f0d5a9e14a817e4c33a97756600d214e252483",
+      "mode": 420,
+      "original_sha256": "33f6999d0284a43657ce14adc0f0d5a9e14a817e4c33a97756600d214e252483"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/runtime/parser.ts",
+      "file": "terminal/inshellisense/source/src/runtime/parser.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "712ef3c8d49086c88cfb1ec723b58f58a9c698008feb9bc5cd14b77190a6510a",
+      "mode": 420,
+      "original_sha256": "712ef3c8d49086c88cfb1ec723b58f58a9c698008feb9bc5cd14b77190a6510a"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/runtime/pathCommands.ts",
+      "file": "terminal/inshellisense/source/src/runtime/pathCommands.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "9a832c55f4ca5e4197c1613cb3c6b72834dba9a9fc5ac5fa43fb48af39d14651",
+      "mode": 420,
+      "original_sha256": "9a832c55f4ca5e4197c1613cb3c6b72834dba9a9fc5ac5fa43fb48af39d14651"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/runtime/replacement.ts",
+      "file": "terminal/inshellisense/source/src/runtime/replacement.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "aca584ee7b6f5bd0acbbe4b7fb26c065a8d88f4e232877bb820e311abcbef572",
+      "mode": 420,
+      "original_sha256": "aca584ee7b6f5bd0acbbe4b7fb26c065a8d88f4e232877bb820e311abcbef572"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/runtime/runtime.ts",
+      "file": "terminal/inshellisense/source/src/runtime/runtime.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "d45c5c9a086e48c919ea506895aefae902b0247cb5f408849d1b2329ca226ad7",
+      "mode": 420,
+      "original_sha256": "d45c5c9a086e48c919ea506895aefae902b0247cb5f408849d1b2329ca226ad7"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/runtime/specs.ts",
+      "file": "terminal/inshellisense/source/src/runtime/specs.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "5a9941c035d972d144da9993406d27f0745e0624c16c2ebeb0e4e13ebeac95f1",
+      "mode": 420,
+      "original_sha256": "5a9941c035d972d144da9993406d27f0745e0624c16c2ebeb0e4e13ebeac95f1"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/runtime/suggestion.ts",
+      "file": "terminal/inshellisense/source/src/runtime/suggestion.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "59f6b783a3fa5055b10e2ed70f8978bdbc11da9bb3b4401b9b999eaf8cab77b9",
+      "mode": 420,
+      "original_sha256": "59f6b783a3fa5055b10e2ed70f8978bdbc11da9bb3b4401b9b999eaf8cab77b9"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/runtime/template.ts",
+      "file": "terminal/inshellisense/source/src/runtime/template.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "eb3b7552262c294332e298190ca5f2280a4e43c0a54187fd0eb8291036b21689",
+      "mode": 420,
+      "original_sha256": "eb3b7552262c294332e298190ca5f2280a4e43c0a54187fd0eb8291036b21689"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/runtime/templateCache.ts",
+      "file": "terminal/inshellisense/source/src/runtime/templateCache.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "9104e5ad87ece5a861f88308faec82473d386da5da76463afc13883375386390",
+      "mode": 420,
+      "original_sha256": "9104e5ad87ece5a861f88308faec82473d386da5da76463afc13883375386390"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/runtime/utils.ts",
+      "file": "terminal/inshellisense/source/src/runtime/utils.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "0890210442c45774678c16f926bc31ce4e83823a36b8d33cecc691a41da28681",
+      "mode": 420,
+      "original_sha256": "0890210442c45774678c16f926bc31ce4e83823a36b8d33cecc691a41da28681"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/fixtures/ohmyzsh/.p10k.zsh",
+      "file": "terminal/inshellisense/source/src/tests/fixtures/ohmyzsh/.p10k.zsh",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "ca35c012a22c26c9c1b4598f8d5871681faf9613e600d8ff09c6b5beb8a24ef0",
+      "mode": 420,
+      "original_sha256": "ca35c012a22c26c9c1b4598f8d5871681faf9613e600d8ff09c6b5beb8a24ef0"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/fixtures/ohmyzsh/.zshrc",
+      "file": "terminal/inshellisense/source/src/tests/fixtures/ohmyzsh/.zshrc",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "d4ae1a5fc0b0bcd62ee2f9eb65a682caa484fd96fd64569f24e66d24226668b9",
+      "mode": 420,
+      "original_sha256": "d4ae1a5fc0b0bcd62ee2f9eb65a682caa484fd96fd64569f24e66d24226668b9"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/isterm/__snapshots__/pty.test.ts.snap",
+      "file": "terminal/inshellisense/source/src/tests/isterm/__snapshots__/pty.test.ts.snap",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "7b1dc563ca06782c5fe2e12cd7653d4c909ab4a7fc2185845e888c12efbf95cb",
+      "mode": 420,
+      "original_sha256": "7b1dc563ca06782c5fe2e12cd7653d4c909ab4a7fc2185845e888c12efbf95cb"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/isterm/commandManager.test.ts",
+      "file": "terminal/inshellisense/source/src/tests/isterm/commandManager.test.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "4e458804c74308e8e1e22784508a6e3d4f52371417cbc37388b88a0dd822671b",
+      "mode": 420,
+      "original_sha256": "4e458804c74308e8e1e22784508a6e3d4f52371417cbc37388b88a0dd822671b"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/isterm/pty.test.ts",
+      "file": "terminal/inshellisense/source/src/tests/isterm/pty.test.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "2fc1857e3f3d6d7950846cb724df7f73ee62ed859a4ab21000c884c2c49c68c3",
+      "mode": 420,
+      "original_sha256": "2fc1857e3f3d6d7950846cb724df7f73ee62ed859a4ab21000c884c2c49c68c3"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/runtime/__snapshots__/alias.test.ts.snap",
+      "file": "terminal/inshellisense/source/src/tests/runtime/__snapshots__/alias.test.ts.snap",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "d6660a11c7ea365cbc1221f65ff630af285782561c6e6a149bc6200f2ea6abf3",
+      "mode": 420,
+      "original_sha256": "d6660a11c7ea365cbc1221f65ff630af285782561c6e6a149bc6200f2ea6abf3"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/runtime/__snapshots__/parser.test.ts.snap",
+      "file": "terminal/inshellisense/source/src/tests/runtime/__snapshots__/parser.test.ts.snap",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "924bad88a9521e12e8331c31ceaf8543961e54747c85f15cd4a7cd23b2ceb55f",
+      "mode": 420,
+      "original_sha256": "924bad88a9521e12e8331c31ceaf8543961e54747c85f15cd4a7cd23b2ceb55f"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/runtime/__snapshots__/runtime.test.ts.snap",
+      "file": "terminal/inshellisense/source/src/tests/runtime/__snapshots__/runtime.test.ts.snap",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "ec2fb74d80b7b68907f56180cdf9b7b333415678fe4479c7dbb34abf9feceb24",
+      "mode": 420,
+      "original_sha256": "ec2fb74d80b7b68907f56180cdf9b7b333415678fe4479c7dbb34abf9feceb24"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/runtime/alias.test.ts",
+      "file": "terminal/inshellisense/source/src/tests/runtime/alias.test.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "0d2442c40324ef3a3c29c2a95e4ad7377c3b5f637603aef2c9ee5bc3b36d59d7",
+      "mode": 420,
+      "original_sha256": "0d2442c40324ef3a3c29c2a95e4ad7377c3b5f637603aef2c9ee5bc3b36d59d7"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/runtime/generateSpec.test.ts",
+      "file": "terminal/inshellisense/source/src/tests/runtime/generateSpec.test.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "8a9f4c1d91e392868a325c0869e7ff8714e3fcf00cd4662e71fd8a15bd7f1e8f",
+      "mode": 420,
+      "original_sha256": "8a9f4c1d91e392868a325c0869e7ff8714e3fcf00cd4662e71fd8a15bd7f1e8f"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/runtime/generator.test.ts",
+      "file": "terminal/inshellisense/source/src/tests/runtime/generator.test.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "9b6ce1f56d50cce0904c2dd7c897efadf10a28621283a4b743d892207596ceed",
+      "mode": 420,
+      "original_sha256": "9b6ce1f56d50cce0904c2dd7c897efadf10a28621283a4b743d892207596ceed"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/runtime/parser.test.ts",
+      "file": "terminal/inshellisense/source/src/tests/runtime/parser.test.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "d01f3eed94d56e0808981fd7a80989e25e145d08f5e54ad7365115ab49c6d23f",
+      "mode": 420,
+      "original_sha256": "d01f3eed94d56e0808981fd7a80989e25e145d08f5e54ad7365115ab49c6d23f"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/runtime/replacement.test.ts",
+      "file": "terminal/inshellisense/source/src/tests/runtime/replacement.test.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "78344b89137d43cade7b9c6e62557b0f1b571eda6d17dbbb4363b76120d60c66",
+      "mode": 420,
+      "original_sha256": "78344b89137d43cade7b9c6e62557b0f1b571eda6d17dbbb4363b76120d60c66"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/runtime/runtime.test.ts",
+      "file": "terminal/inshellisense/source/src/tests/runtime/runtime.test.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "7d5a92e963aff4aa46ef068532740daeac15188c7ebff69671cf36b6a8d16c17",
+      "mode": 420,
+      "original_sha256": "7d5a92e963aff4aa46ef068532740daeac15188c7ebff69671cf36b6a8d16c17"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/runtime/utils.test.ts",
+      "file": "terminal/inshellisense/source/src/tests/runtime/utils.test.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "5bdd868833c4fd137afd086cb52b4c9d20a6350f57242f21a820a4096cbc20d5",
+      "mode": 420,
+      "original_sha256": "5bdd868833c4fd137afd086cb52b4c9d20a6350f57242f21a820a4096cbc20d5"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/ui/__snapshots__/autocomplete.test.ts.snap",
+      "file": "terminal/inshellisense/source/src/tests/ui/__snapshots__/autocomplete.test.ts.snap",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "f02055ce815a334c7aa4d32f873f7540d4cf6435966beb8d45fd55280c2152e5",
+      "mode": 420,
+      "original_sha256": "f02055ce815a334c7aa4d32f873f7540d4cf6435966beb8d45fd55280c2152e5"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/ui/autocomplete.test.ts",
+      "file": "terminal/inshellisense/source/src/tests/ui/autocomplete.test.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "42ad7bf3b5d0b1d6573917884cb248dfddec63409e419750eb2ebbe704f83a2c",
+      "mode": 420,
+      "original_sha256": "42ad7bf3b5d0b1d6573917884cb248dfddec63409e419750eb2ebbe704f83a2c"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/ui/helpers.ts",
+      "file": "terminal/inshellisense/source/src/tests/ui/helpers.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "6d420eaedf3b4dac2f582e620d4f9fd0bbf3b4dc1606d1a7f22530835c5046eb",
+      "mode": 420,
+      "original_sha256": "6d420eaedf3b4dac2f582e620d4f9fd0bbf3b4dc1606d1a7f22530835c5046eb"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/ui/status.test.ts",
+      "file": "terminal/inshellisense/source/src/tests/ui/status.test.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "2df4022c2d40198e0cb2baeb809826e905c79a7d1d68095d6bd10cfb136acd74",
+      "mode": 420,
+      "original_sha256": "2df4022c2d40198e0cb2baeb809826e905c79a7d1d68095d6bd10cfb136acd74"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/utils/batchScheduler.test.ts",
+      "file": "terminal/inshellisense/source/src/tests/utils/batchScheduler.test.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "eea5b5c830cfa615ec8093ae648eaeb0c0973ecbbe3be2d83716e919adcfa2f3",
+      "mode": 420,
+      "original_sha256": "eea5b5c830cfa615ec8093ae648eaeb0c0973ecbbe3be2d83716e919adcfa2f3"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/utils/config.test.ts",
+      "file": "terminal/inshellisense/source/src/tests/utils/config.test.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "16df91809e83d9d7ae7f0dffb61ad046a506ccd1529baf453a6c37320a6e1237",
+      "mode": 420,
+      "original_sha256": "16df91809e83d9d7ae7f0dffb61ad046a506ccd1529baf453a6c37320a6e1237"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/utils/constants.test.ts",
+      "file": "terminal/inshellisense/source/src/tests/utils/constants.test.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "a17f8d6e54223a363eeeeeec451125a9f7694879d7f45507a83b88cb3276e68b",
+      "mode": 420,
+      "original_sha256": "a17f8d6e54223a363eeeeeec451125a9f7694879d7f45507a83b88cb3276e68b"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/utils/shell.test.ts",
+      "file": "terminal/inshellisense/source/src/tests/utils/shell.test.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "fe4c1341dbf2b38926d686692561208a382f84826d75f9e729aa1c1855b02238",
+      "mode": 420,
+      "original_sha256": "fe4c1341dbf2b38926d686692561208a382f84826d75f9e729aa1c1855b02238"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/utils/stdioProxy.test.ts",
+      "file": "terminal/inshellisense/source/src/tests/utils/stdioProxy.test.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "6a6c08d57a3a9d4ed012bd836738958af2ec392d4f3722772c92ca3cc87059eb",
+      "mode": 420,
+      "original_sha256": "6a6c08d57a3a9d4ed012bd836738958af2ec392d4f3722772c92ca3cc87059eb"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/utils/suggestionManager.test.ts",
+      "file": "terminal/inshellisense/source/src/tests/utils/suggestionManager.test.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "917e0ca5d945c8509932a7c054019a6639f95a8443b5ffdc5f339f3db8866730",
+      "mode": 420,
+      "original_sha256": "917e0ca5d945c8509932a7c054019a6639f95a8443b5ffdc5f339f3db8866730"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/utils/suggestionManagerAlternateBuffer.test.ts",
+      "file": "terminal/inshellisense/source/src/tests/utils/suggestionManagerAlternateBuffer.test.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "30ddfbaf0db952c155dd1cafa7d875f31e2360c95a1b42a89f25315a00bd913a",
+      "mode": 420,
+      "original_sha256": "30ddfbaf0db952c155dd1cafa7d875f31e2360c95a1b42a89f25315a00bd913a"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/utils/suggestionRenderer.test.ts",
+      "file": "terminal/inshellisense/source/src/tests/utils/suggestionRenderer.test.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "a3d163cdd63b2ef485e1700baa588d84b6c7dfcabc23b48dc85f582ebd27e3d5",
+      "mode": 420,
+      "original_sha256": "a3d163cdd63b2ef485e1700baa588d84b6c7dfcabc23b48dc85f582ebd27e3d5"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/tests/utils/ui.test.ts",
+      "file": "terminal/inshellisense/source/src/tests/utils/ui.test.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "9417e7a754d763ba97cbaaf5506511466bda36d1cf5ba88a8729ce89cf149163",
+      "mode": 420,
+      "original_sha256": "9417e7a754d763ba97cbaaf5506511466bda36d1cf5ba88a8729ce89cf149163"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/ui/batchScheduler.ts",
+      "file": "terminal/inshellisense/source/src/ui/batchScheduler.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "dc3d9e88013481a422fb7687e0ef4e26d54ad0ebe454ad35d1210af4d16b6a66",
+      "mode": 420,
+      "original_sha256": "dc3d9e88013481a422fb7687e0ef4e26d54ad0ebe454ad35d1210af4d16b6a66"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/ui/modernIcons.ts",
+      "file": "terminal/inshellisense/source/src/ui/modernIcons.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "dfc2714466a83010236edc985d01c7e425e60cf80d0e2e68ebb372aad1cfeeb1",
+      "mode": 420,
+      "original_sha256": "dfc2714466a83010236edc985d01c7e425e60cf80d0e2e68ebb372aad1cfeeb1"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/ui/popupNeon.ts",
+      "file": "terminal/inshellisense/source/src/ui/popupNeon.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "a677367323b2813c0251cfe2c06e3b9cd870615a98ca49d0374a927d5b153a37",
+      "mode": 420,
+      "original_sha256": "a677367323b2813c0251cfe2c06e3b9cd870615a98ca49d0374a927d5b153a37"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/ui/stdioProxy.ts",
+      "file": "terminal/inshellisense/source/src/ui/stdioProxy.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "2277710874d0faaca31adc85d54aa3bd071a624919a6d89ab6d4a3600043fe3a",
+      "mode": 420,
+      "original_sha256": "2277710874d0faaca31adc85d54aa3bd071a624919a6d89ab6d4a3600043fe3a"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/ui/suggestionManager.ts",
+      "file": "terminal/inshellisense/source/src/ui/suggestionManager.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "066643aaedba9cb94203a4649597172150a0242b22f4cb3e5d91f6a9849a3b6f",
+      "mode": 420,
+      "original_sha256": "066643aaedba9cb94203a4649597172150a0242b22f4cb3e5d91f6a9849a3b6f"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/ui/suggestionRenderer.ts",
+      "file": "terminal/inshellisense/source/src/ui/suggestionRenderer.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "8b2136d90b3297d000a223ee81ee0c205e84510723bd4c87d5715d9841101d62",
+      "mode": 420,
+      "original_sha256": "8b2136d90b3297d000a223ee81ee0c205e84510723bd4c87d5715d9841101d62"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/ui/ui-doctor.ts",
+      "file": "terminal/inshellisense/source/src/ui/ui-doctor.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "de8c1d304e813b645358ae6ee3e93d5e50fc7f793da757673de2e7fe4177e493",
+      "mode": 420,
+      "original_sha256": "de8c1d304e813b645358ae6ee3e93d5e50fc7f793da757673de2e7fe4177e493"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/ui/ui-init.ts",
+      "file": "terminal/inshellisense/source/src/ui/ui-init.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "784eb206b19930f82d0c3f15c032e123bc807b6a8a3209434c6afe3f07298d52",
+      "mode": 420,
+      "original_sha256": "784eb206b19930f82d0c3f15c032e123bc807b6a8a3209434c6afe3f07298d52"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/ui/ui-reinit.ts",
+      "file": "terminal/inshellisense/source/src/ui/ui-reinit.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "9eb752d6a26d5b6f16602a32e1d227a2a9758de708bedbb1f88c79d790246ef7",
+      "mode": 420,
+      "original_sha256": "9eb752d6a26d5b6f16602a32e1d227a2a9758de708bedbb1f88c79d790246ef7"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/ui/ui-root.ts",
+      "file": "terminal/inshellisense/source/src/ui/ui-root.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "81a2b8c89729a559403583897f94974dfdcd67fbaabb6dbb3726232a1ea62a63",
+      "mode": 420,
+      "original_sha256": "81a2b8c89729a559403583897f94974dfdcd67fbaabb6dbb3726232a1ea62a63"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/ui/ui-status.ts",
+      "file": "terminal/inshellisense/source/src/ui/ui-status.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "4dd9022efb4e54ff0c75dbf6fbaee5298f48f19af7bca19062621f9611a6c237",
+      "mode": 420,
+      "original_sha256": "4dd9022efb4e54ff0c75dbf6fbaee5298f48f19af7bca19062621f9611a6c237"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/ui/ui-uninstall.ts",
+      "file": "terminal/inshellisense/source/src/ui/ui-uninstall.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "2d7e312a3b77825c040f077fe6ba0eb9ce63b8bfe0cf7a15e16ae32182928322",
+      "mode": 420,
+      "original_sha256": "2d7e312a3b77825c040f077fe6ba0eb9ce63b8bfe0cf7a15e16ae32182928322"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/ui/utils.ts",
+      "file": "terminal/inshellisense/source/src/ui/utils.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "54afda3e587598605533e5ab8d6395eb2313dae69a9875eaee86d223af3bdf02",
+      "mode": 420,
+      "original_sha256": "54afda3e587598605533e5ab8d6395eb2313dae69a9875eaee86d223af3bdf02"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/utils/ansi.ts",
+      "file": "terminal/inshellisense/source/src/utils/ansi.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "733ed3eae4239481afe48b2b23e94ce81b94a0f6168b5be7e409abd0cedbfa11",
+      "mode": 420,
+      "original_sha256": "733ed3eae4239481afe48b2b23e94ce81b94a0f6168b5be7e409abd0cedbfa11"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/utils/config.ts",
+      "file": "terminal/inshellisense/source/src/utils/config.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "546eef1e839cf04b0a418a36a9a1edb44a12d20e373b470e0a105926ea74398a",
+      "mode": 420,
+      "original_sha256": "546eef1e839cf04b0a418a36a9a1edb44a12d20e373b470e0a105926ea74398a"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/utils/constants.ts",
+      "file": "terminal/inshellisense/source/src/utils/constants.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "094ae8f2c5b9c18d1580825a5fea38544c36c9f831d98113796e6942c1a5bb61",
+      "mode": 420,
+      "original_sha256": "094ae8f2c5b9c18d1580825a5fea38544c36c9f831d98113796e6942c1a5bb61"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/utils/dec.ts",
+      "file": "terminal/inshellisense/source/src/utils/dec.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "2339899118f71e0128c33ab5dc1cb239d0c93431e284d2f2de458b83bb95b0e7",
+      "mode": 420,
+      "original_sha256": "2339899118f71e0128c33ab5dc1cb239d0c93431e284d2f2de458b83bb95b0e7"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/utils/log.ts",
+      "file": "terminal/inshellisense/source/src/utils/log.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "13ea4645e7dd2474974f4847d839269c2e2b89abcebcb1be0335a60cbc65e32d",
+      "mode": 420,
+      "original_sha256": "13ea4645e7dd2474974f4847d839269c2e2b89abcebcb1be0335a60cbc65e32d"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/utils/node.ts",
+      "file": "terminal/inshellisense/source/src/utils/node.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "e62a558237cda8b9b682100ed80c39a7d7dbbfc0d629d65efef4440ec20c5c56",
+      "mode": 420,
+      "original_sha256": "e62a558237cda8b9b682100ed80c39a7d7dbbfc0d629d65efef4440ec20c5c56"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/utils/performance.ts",
+      "file": "terminal/inshellisense/source/src/utils/performance.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "ac970e7ff784031571dc9e5fdf923780c41eac8aeb6ed823601e7b198d2c75c9",
+      "mode": 420,
+      "original_sha256": "ac970e7ff784031571dc9e5fdf923780c41eac8aeb6ed823601e7b198d2c75c9"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/utils/shell.ts",
+      "file": "terminal/inshellisense/source/src/utils/shell.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "efdbd55130e52f180ccca75d5c5fe5939dfab339ad761274e189268a95be56b7",
+      "mode": 420,
+      "original_sha256": "efdbd55130e52f180ccca75d5c5fe5939dfab339ad761274e189268a95be56b7"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/utils/time.ts",
+      "file": "terminal/inshellisense/source/src/utils/time.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "6de5a1e8f0d6d50936fcb280313773bd508b3220d35b3d767b70d8f4b54b84b7",
+      "mode": 420,
+      "original_sha256": "6de5a1e8f0d6d50936fcb280313773bd508b3220d35b3d767b70d8f4b54b84b7"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/utils/unicode.ts",
+      "file": "terminal/inshellisense/source/src/utils/unicode.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "ed1cf2d35bff5edd36ff8076381b5347e2599a578b393be1f70042f455d3ed8c",
+      "mode": 420,
+      "original_sha256": "ed1cf2d35bff5edd36ff8076381b5347e2599a578b393be1f70042f455d3ed8c"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/src/utils/version.ts",
+      "file": "terminal/inshellisense/source/src/utils/version.ts",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "586047be2a1c51e3d4595b387d39fe80c662ed8031e61ebd48c00d175f54937c",
+      "mode": 420,
+      "original_sha256": "586047be2a1c51e3d4595b387d39fe80c662ed8031e61ebd48c00d175f54937c"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/current/tsconfig.json",
+      "file": "terminal/inshellisense/source/tsconfig.json",
+      "target": null,
+      "component": "inshellisense-source",
+      "sha256": "9d828d558000326d8ff5adb77d1f6e99c88ed3124256b28f4959ca6ce3433888",
+      "mode": 420,
+      "original_sha256": "9d828d558000326d8ff5adb77d1f6e99c88ed3124256b28f4959ca6ce3433888"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/theme.toml",
+      "file": "terminal/inshellisense/control/theme.toml",
+      "target": null,
+      "component": "inshellisense-control",
+      "sha256": "ec8fdc69f7a15a745fa7de0107613f2f015b73759f6159807c4cd80ffa8260ed",
+      "mode": 420,
+      "original_sha256": "ec8fdc69f7a15a745fa7de0107613f2f015b73759f6159807c4cd80ffa8260ed"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/verify-theme.mjs",
+      "file": "terminal/inshellisense/control/verify-theme.mjs",
+      "target": null,
+      "component": "inshellisense-control",
+      "sha256": "24a64df07769934bb4b8a302bd9ae4c2e8040b42413fa7bdb937386cebe9a9e8",
+      "mode": 420,
+      "original_sha256": "24a64df07769934bb4b8a302bd9ae4c2e8040b42413fa7bdb937386cebe9a9e8"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/update.py",
+      "file": "terminal/inshellisense/control/update.py",
+      "target": null,
+      "component": "inshellisense-control",
+      "sha256": "436e513c9b352318621e1b710df0308c735447a40ebb1273203b1fd3e80caa2e",
+      "mode": 493,
+      "original_sha256": "436e513c9b352318621e1b710df0308c735447a40ebb1273203b1fd3e80caa2e"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/verify-modern-icons.mjs",
+      "file": "terminal/inshellisense/control/verify-modern-icons.mjs",
+      "target": null,
+      "component": "inshellisense-control",
+      "sha256": "46b40b9c7b2e0d3e18c373aae677a256dfd3a0d8ca5c8fa71d88e2effd2a28d7",
+      "mode": 420,
+      "original_sha256": "46b40b9c7b2e0d3e18c373aae677a256dfd3a0d8ca5c8fa71d88e2effd2a28d7"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/ICON-CATALOG.json",
+      "file": "terminal/inshellisense/control/ICON-CATALOG.json",
+      "target": null,
+      "component": "inshellisense-control",
+      "sha256": "7af57f8763b9fd220b098086a7c1c1b3974951b78662241f37a52d3573216cd6",
+      "mode": 420,
+      "original_sha256": "7af57f8763b9fd220b098086a7c1c1b3974951b78662241f37a52d3573216cd6"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/verify-neon.mjs",
+      "file": "terminal/inshellisense/control/verify-neon.mjs",
+      "target": null,
+      "component": "inshellisense-control",
+      "sha256": "cb90e86e1928811f33e39d4ed53f435fd91c1ce14dec5765062c7a2436b4a6ac",
+      "mode": 420,
+      "original_sha256": "cb90e86e1928811f33e39d4ed53f435fd91c1ce14dec5765062c7a2436b4a6ac"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/verify-redraw-colors.mjs",
+      "file": "terminal/inshellisense/control/verify-redraw-colors.mjs",
+      "target": null,
+      "component": "inshellisense-control",
+      "sha256": "6a7457e74d38df0ca356add461c57000e4d74d1d189573f56cf115bac1e456d2",
+      "mode": 420,
+      "original_sha256": "6a7457e74d38df0ca356add461c57000e4d74d1d189573f56cf115bac1e456d2"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/verify-foreground.mjs",
+      "file": "terminal/inshellisense/control/verify-foreground.mjs",
+      "target": null,
+      "component": "inshellisense-control",
+      "sha256": "1052dbf5611b286a0d6d3fdc06b2ad9d13585e922739e809b29590b47c57240f",
+      "mode": 420,
+      "original_sha256": "1052dbf5611b286a0d6d3fdc06b2ad9d13585e922739e809b29590b47c57240f"
+    },
+    {
+      "source": "/home/alwi/.local/share/inshellisense-themed/verify-path-commands.mjs",
+      "file": "terminal/inshellisense/control/verify-path-commands.mjs",
+      "target": null,
+      "component": "inshellisense-control",
+      "sha256": "49914e7abd7a9fc5cad2a51a150951565606aa18e9d5b1dabc93321fa6178f59",
+      "mode": 420,
+      "original_sha256": "49914e7abd7a9fc5cad2a51a150951565606aa18e9d5b1dabc93321fa6178f59"
+    },
+    {
+      "source": "/home/alwi/.backup/fedora/portable-setup/terminal-current-20261202-125240/theme.patch.complete",
+      "file": "terminal/inshellisense/control/theme.patch",
+      "target": null,
+      "component": "inshellisense-control",
+      "sha256": "7db79c373f858afb10e5e8b49557c2d53a9b9f9c31d7785f3eafa15f234add0d",
+      "mode": 420,
+      "original_sha256": "7db79c373f858afb10e5e8b49557c2d53a9b9f9c31d7785f3eafa15f234add0d"
+    },
+    {
+      "source": "/home/alwi/.config/micro/settings.json",
+      "file": "apps/micro/home/.config/micro/settings.json",
+      "target": ".config/micro/settings.json",
+      "component": "micro",
+      "sha256": "aae46fdd3ac0dedc6a4dacb626dcb3a725921f773c25de0802662d999646b0b3",
+      "mode": 420,
+      "original_sha256": "aae46fdd3ac0dedc6a4dacb626dcb3a725921f773c25de0802662d999646b0b3"
+    },
+    {
+      "source": "/home/alwi/.config/micro/bindings.json",
+      "file": "apps/micro/home/.config/micro/bindings.json",
+      "target": ".config/micro/bindings.json",
+      "component": "micro",
+      "sha256": "f023c8450f5a292bc146c62bb69041b10a062dd39cc6528c34a4ea4d4341c2cb",
+      "mode": 420,
+      "original_sha256": "f023c8450f5a292bc146c62bb69041b10a062dd39cc6528c34a4ea4d4341c2cb"
+    },
+    {
+      "source": "/home/alwi/.config/micro/plug/runit/.gitignore",
+      "file": "apps/micro/home/.config/micro/plug/runit/.gitignore",
+      "target": ".config/micro/plug/runit/.gitignore",
+      "component": "micro",
+      "sha256": "8fdf21d2124e9e1497c332631b1cdae3b9431bb111c7ba87c922af455a5c3a79",
+      "mode": 420,
+      "original_sha256": "8fdf21d2124e9e1497c332631b1cdae3b9431bb111c7ba87c922af455a5c3a79"
+    },
+    {
+      "source": "/home/alwi/.config/micro/plug/runit/LICENSE",
+      "file": "apps/micro/home/.config/micro/plug/runit/LICENSE",
+      "target": ".config/micro/plug/runit/LICENSE",
+      "component": "micro",
+      "sha256": "ca11b516c36ea6d38c17b2c03b4b211cfcde3203d1cb447538d396653f8c5423",
+      "mode": 420,
+      "original_sha256": "ca11b516c36ea6d38c17b2c03b4b211cfcde3203d1cb447538d396653f8c5423"
+    },
+    {
+      "source": "/home/alwi/.config/micro/plug/runit/README.md",
+      "file": "apps/micro/home/.config/micro/plug/runit/README.md",
+      "target": ".config/micro/plug/runit/README.md",
+      "component": "micro",
+      "sha256": "83ffe43508633a78d9359bddd9d59bc22bae6fbbf1cbe47685ac920213ae9199",
+      "mode": 420,
+      "original_sha256": "83ffe43508633a78d9359bddd9d59bc22bae6fbbf1cbe47685ac920213ae9199"
+    },
+    {
+      "source": "/home/alwi/.config/micro/plug/runit/main.lua",
+      "file": "apps/micro/home/.config/micro/plug/runit/main.lua",
+      "target": ".config/micro/plug/runit/main.lua",
+      "component": "micro",
+      "sha256": "d835e096485c034bda1b999ab62644536a3d36c7a2334922a292230e95a2b5e1",
+      "mode": 420,
+      "original_sha256": "d835e096485c034bda1b999ab62644536a3d36c7a2334922a292230e95a2b5e1"
+    },
+    {
+      "source": "/home/alwi/.config/micro/plug/runit/repo.json",
+      "file": "apps/micro/home/.config/micro/plug/runit/repo.json",
+      "target": ".config/micro/plug/runit/repo.json",
+      "component": "micro",
+      "sha256": "5b59fb70a703c2fd8bb3ae8ac5c78b6ad4c79c3d293276097f35c88ef7e67432",
+      "mode": 420,
+      "original_sha256": "5b59fb70a703c2fd8bb3ae8ac5c78b6ad4c79c3d293276097f35c88ef7e67432"
+    },
+    {
+      "source": "/home/alwi/.config/micro/plug/wc/CHANGELOG.md",
+      "file": "apps/micro/home/.config/micro/plug/wc/CHANGELOG.md",
+      "target": ".config/micro/plug/wc/CHANGELOG.md",
+      "component": "micro",
+      "sha256": "5ab049cd9198345f93d76ed85bc4d97df4c5191bba8e5ca196cec7e828289cec",
+      "mode": 420,
+      "original_sha256": "5ab049cd9198345f93d76ed85bc4d97df4c5191bba8e5ca196cec7e828289cec"
+    },
+    {
+      "source": "/home/alwi/.config/micro/plug/wc/LICENSE",
+      "file": "apps/micro/home/.config/micro/plug/wc/LICENSE",
+      "target": ".config/micro/plug/wc/LICENSE",
+      "component": "micro",
+      "sha256": "aa14890556f51063b88d97f383718e3d1593750d744a2911feb3e583bbcc1e07",
+      "mode": 420,
+      "original_sha256": "aa14890556f51063b88d97f383718e3d1593750d744a2911feb3e583bbcc1e07"
+    },
+    {
+      "source": "/home/alwi/.config/micro/plug/wc/README.md",
+      "file": "apps/micro/home/.config/micro/plug/wc/README.md",
+      "target": ".config/micro/plug/wc/README.md",
+      "component": "micro",
+      "sha256": "f323e7594fbe9fde1b9c3b42b0179a114818bfebd578b7156826d24570dca392",
+      "mode": 420,
+      "original_sha256": "f323e7594fbe9fde1b9c3b42b0179a114818bfebd578b7156826d24570dca392"
+    },
+    {
+      "source": "/home/alwi/.config/micro/plug/wc/help/wc.md",
+      "file": "apps/micro/home/.config/micro/plug/wc/help/wc.md",
+      "target": ".config/micro/plug/wc/help/wc.md",
+      "component": "micro",
+      "sha256": "b597e81a512fdbbd2621801f3c88d3c315cbce2178021fdd460106de0af19828",
+      "mode": 420,
+      "original_sha256": "b597e81a512fdbbd2621801f3c88d3c315cbce2178021fdd460106de0af19828"
+    },
+    {
+      "source": "/home/alwi/.config/micro/plug/wc/info.json",
+      "file": "apps/micro/home/.config/micro/plug/wc/info.json",
+      "target": ".config/micro/plug/wc/info.json",
+      "component": "micro",
+      "sha256": "cab1b81271db1ae946a1795e0840a1756b97af2e02b8536ff7ba76a48b45c1bf",
+      "mode": 420,
+      "original_sha256": "cab1b81271db1ae946a1795e0840a1756b97af2e02b8536ff7ba76a48b45c1bf"
+    },
+    {
+      "source": "/home/alwi/.config/micro/plug/wc/repo.json",
+      "file": "apps/micro/home/.config/micro/plug/wc/repo.json",
+      "target": ".config/micro/plug/wc/repo.json",
+      "component": "micro",
+      "sha256": "ba2c512a67d07f98d11a2458c4ca65763e546fe849e6393245d6212adfb2a169",
+      "mode": 420,
+      "original_sha256": "ba2c512a67d07f98d11a2458c4ca65763e546fe849e6393245d6212adfb2a169"
+    },
+    {
+      "source": "/home/alwi/.config/micro/plug/wc/wc.lua",
+      "file": "apps/micro/home/.config/micro/plug/wc/wc.lua",
+      "target": ".config/micro/plug/wc/wc.lua",
+      "component": "micro",
+      "sha256": "befb1d17a11716ffc23a358c0487c7e492f551df5d2cb530bfe7644d26dff2c4",
+      "mode": 420,
+      "original_sha256": "befb1d17a11716ffc23a358c0487c7e492f551df5d2cb530bfe7644d26dff2c4"
+    },
+    {
+      "source": "/home/alwi/.config/pgcli/config",
+      "file": "apps/pgcli/home/.config/pgcli/config",
+      "target": ".config/pgcli/config",
+      "component": "pgcli",
+      "sha256": "0bfc6912ed5ccb3cbeb33e1715c4eb24256c3aeeee73fa9f662667120743a551",
+      "mode": 384,
+      "original_sha256": "0bfc6912ed5ccb3cbeb33e1715c4eb24256c3aeeee73fa9f662667120743a551"
+    },
+    {
+      "source": "/home/alwi/.local/share/nemo/actions/PeaZip, add to archive.nemo_action",
+      "file": "apps/nemo/home/.local/share/nemo/actions/PeaZip, add to archive.nemo_action",
+      "target": ".local/share/nemo/actions/PeaZip, add to archive.nemo_action",
+      "component": "nemo",
+      "sha256": "be9fdc0a37b9663ee61aa0b7946f141b0f91824d195438c6e9aa296528aaf963",
+      "mode": 420,
+      "original_sha256": "be9fdc0a37b9663ee61aa0b7946f141b0f91824d195438c6e9aa296528aaf963"
+    },
+    {
+      "source": "/home/alwi/.local/share/nemo/actions/PeaZip, extract archive .nemo_action",
+      "file": "apps/nemo/home/.local/share/nemo/actions/PeaZip, extract archive .nemo_action",
+      "target": ".local/share/nemo/actions/PeaZip, extract archive .nemo_action",
+      "component": "nemo",
+      "sha256": "4f0745636df1df9277da441fffb1af0d9fb4816a5c1012a63caf58b327509006",
+      "mode": 420,
+      "original_sha256": "4f0745636df1df9277da441fffb1af0d9fb4816a5c1012a63caf58b327509006"
+    },
+    {
+      "source": "/home/alwi/.local/share/nemo/actions/PeaZip, extract here.nemo_action",
+      "file": "apps/nemo/home/.local/share/nemo/actions/PeaZip, extract here.nemo_action",
+      "target": ".local/share/nemo/actions/PeaZip, extract here.nemo_action",
+      "component": "nemo",
+      "sha256": "0ef9df8315fcfd6450104edbb17008f6acb980a8c082f7ca800db6f0e3ae3e54",
+      "mode": 420,
+      "original_sha256": "0ef9df8315fcfd6450104edbb17008f6acb980a8c082f7ca800db6f0e3ae3e54"
+    },
+    {
+      "source": "/home/alwi/.local/share/nemo/actions/PeaZip, open as archive.nemo_action",
+      "file": "apps/nemo/home/.local/share/nemo/actions/PeaZip, open as archive.nemo_action",
+      "target": ".local/share/nemo/actions/PeaZip, open as archive.nemo_action",
+      "component": "nemo",
+      "sha256": "ffb979f41e2715c2cae4490a075197b1b6a8d08a30d77fdb32b30171440cb8ca",
+      "mode": 420,
+      "original_sha256": "ffb979f41e2715c2cae4490a075197b1b6a8d08a30d77fdb32b30171440cb8ca"
+    },
+    {
+      "source": "/home/alwi/.local/share/nemo/actions/PeaZip, test.nemo_action",
+      "file": "apps/nemo/home/.local/share/nemo/actions/PeaZip, test.nemo_action",
+      "target": ".local/share/nemo/actions/PeaZip, test.nemo_action",
+      "component": "nemo",
+      "sha256": "f420b0dbe6a0cfaa2a96c17b0d21059ee03feb55b1959cc8b1fa58b800850032",
+      "mode": 420,
+      "original_sha256": "f420b0dbe6a0cfaa2a96c17b0d21059ee03feb55b1959cc8b1fa58b800850032"
+    },
+    {
+      "source": "/home/alwi/.local/share/nemo/actions/open-vscode.nemo_action",
+      "file": "apps/nemo/home/.local/share/nemo/actions/open-vscode.nemo_action",
+      "target": ".local/share/nemo/actions/open-vscode.nemo_action",
+      "component": "nemo",
+      "sha256": "6658431f7a27612e1d0f1d75dd7408d92038c60474ee28142a0b66fd16967aca",
+      "mode": 420,
+      "original_sha256": "6658431f7a27612e1d0f1d75dd7408d92038c60474ee28142a0b66fd16967aca"
+    },
+    {
+      "source": "/home/alwi/.local/share/nemo/actions/open-with-vscode.nemo_action",
+      "file": "apps/nemo/home/.local/share/nemo/actions/open-with-vscode.nemo_action",
+      "target": ".local/share/nemo/actions/open-with-vscode.nemo_action",
+      "component": "nemo",
+      "sha256": "0e90407c6a8e8f6d01b247feddbc39bfd8ce0f945bd07fd83446e1a06ef3f0b8",
+      "mode": 420,
+      "original_sha256": "0e90407c6a8e8f6d01b247feddbc39bfd8ce0f945bd07fd83446e1a06ef3f0b8"
+    },
+    {
+      "source": "/home/alwi/.local/share/nemo/scripts/edit-link",
+      "file": "apps/nemo/home/.local/share/nemo/scripts/edit-link",
+      "target": ".local/share/nemo/scripts/edit-link",
+      "component": "nemo",
+      "sha256": "bb752328ce5587b5de14e5711b5df3f798c8dcfc87a90601fc6cf50a58c0fbf7",
+      "mode": 493,
+      "original_sha256": "bb752328ce5587b5de14e5711b5df3f798c8dcfc87a90601fc6cf50a58c0fbf7"
+    },
+    {
+      "source": "/home/alwi/.local/share/nemo/scripts/remove-symlink",
+      "file": "apps/nemo/home/.local/share/nemo/scripts/remove-symlink",
+      "target": ".local/share/nemo/scripts/remove-symlink",
+      "component": "nemo",
+      "sha256": "35ddfed202422a261c1635981d0e9acd32000147ce658a0f26074b2136e58aba",
+      "mode": 493,
+      "original_sha256": "35ddfed202422a261c1635981d0e9acd32000147ce658a0f26074b2136e58aba"
+    },
+    {
+      "source": "/home/alwi/.local/share/nemo-python/extensions/nemo-follow-system-theme.py",
+      "file": "apps/nemo/home/.local/share/nemo-python/extensions/nemo-follow-system-theme.py",
+      "target": ".local/share/nemo-python/extensions/nemo-follow-system-theme.py",
+      "component": "nemo",
+      "sha256": "0b1b60d5806624a6f89676bb3e0526a44c37a4ad7a5bfc0b199e91ad65964208",
+      "mode": 420,
+      "original_sha256": "0b1b60d5806624a6f89676bb3e0526a44c37a4ad7a5bfc0b199e91ad65964208"
+    },
+    {
+      "source": "/home/alwi/.local/bin/nemo-wezterm",
+      "file": "apps/nemo/home/.local/bin/nemo-wezterm",
+      "target": ".local/bin/nemo-wezterm",
+      "component": "nemo",
+      "sha256": "0ac3cb1a00ab2ac3f217c719b52d03413327cc78d5672cdc7d8e7aba1e17b7f6",
+      "mode": 493,
+      "original_sha256": "0ac3cb1a00ab2ac3f217c719b52d03413327cc78d5672cdc7d8e7aba1e17b7f6"
+    },
+    {
+      "source": "/home/alwi/.var/app/com.github.FeatherPad/config/featherpad/fp.conf",
+      "file": "apps/featherpad/home/.var/app/com.github.FeatherPad/config/featherpad/fp.conf",
+      "target": ".var/app/com.github.FeatherPad/config/featherpad/fp.conf",
+      "component": "featherpad",
+      "sha256": "4b4454cf4a6af7812be00819198db0855f16dd22343b62b101b372385b9d7a66",
+      "mode": 384,
+      "original_sha256": "4b4454cf4a6af7812be00819198db0855f16dd22343b62b101b372385b9d7a66"
+    },
+    {
+      "source": "/home/alwi/.var/app/com.github.FeatherPad/config/featherpad/fp_dark_syntax_colors.conf",
+      "file": "apps/featherpad/home/.var/app/com.github.FeatherPad/config/featherpad/fp_dark_syntax_colors.conf",
+      "target": ".var/app/com.github.FeatherPad/config/featherpad/fp_dark_syntax_colors.conf",
+      "component": "featherpad",
+      "sha256": "1b54c94682303d537943db28253c2c40d66221d6b2175d0e09caa58b36709389",
+      "mode": 384,
+      "original_sha256": "1b54c94682303d537943db28253c2c40d66221d6b2175d0e09caa58b36709389"
+    },
+    {
+      "source": "/home/alwi/.var/app/com.github.FeatherPad/config/featherpad/fp_light_syntax_colors.conf",
+      "file": "apps/featherpad/home/.var/app/com.github.FeatherPad/config/featherpad/fp_light_syntax_colors.conf",
+      "target": ".var/app/com.github.FeatherPad/config/featherpad/fp_light_syntax_colors.conf",
+      "component": "featherpad",
+      "sha256": "a50180d23f808a2b1614e65a57892a263c0436f1f9d9da8ebbd46eb19cc1dc55",
+      "mode": 384,
+      "original_sha256": "a50180d23f808a2b1614e65a57892a263c0436f1f9d9da8ebbd46eb19cc1dc55"
+    },
+    {
+      "source": "/home/alwi/.var/app/com.github.FeatherPad/config/kdeglobals",
+      "file": "apps/featherpad/home/.var/app/com.github.FeatherPad/config/kdeglobals",
+      "target": ".var/app/com.github.FeatherPad/config/kdeglobals",
+      "component": "featherpad",
+      "sha256": "ee035815d09e0526ac22acacab5c84530abed86d8a4e35ecbbc43f417499b12f",
+      "mode": 384,
+      "original_sha256": "ee035815d09e0526ac22acacab5c84530abed86d8a4e35ecbbc43f417499b12f"
+    },
+    {
+      "source": "/home/alwi/.local/share/featherpad-theme-sync/README.txt",
+      "file": "apps/featherpad/home/.local/share/featherpad-theme-sync/README.txt",
+      "target": ".local/share/featherpad-theme-sync/README.txt",
+      "component": "featherpad",
+      "sha256": "d3c719d8f0a299e69addcf91444b9c4077fe4cece76eacc7fc9723b0949a1a08",
+      "mode": 420,
+      "original_sha256": "d3c719d8f0a299e69addcf91444b9c4077fe4cece76eacc7fc9723b0949a1a08"
+    },
+    {
+      "source": "/home/alwi/.local/share/featherpad-theme-sync/palette-map.json",
+      "file": "apps/featherpad/home/.local/share/featherpad-theme-sync/palette-map.json",
+      "target": ".local/share/featherpad-theme-sync/palette-map.json",
+      "component": "featherpad",
+      "sha256": "e62a0cc3f73f8738fcb9efef98d15247292997a791b8dd557236e22393e8a011",
+      "mode": 420,
+      "original_sha256": "e62a0cc3f73f8738fcb9efef98d15247292997a791b8dd557236e22393e8a011"
+    },
+    {
+      "source": "/home/alwi/.local/share/featherpad-theme-sync/palettes/BreezeDark.colors",
+      "file": "apps/featherpad/home/.local/share/featherpad-theme-sync/palettes/BreezeDark.colors",
+      "target": ".local/share/featherpad-theme-sync/palettes/BreezeDark.colors",
+      "component": "featherpad",
+      "sha256": "11fce1d8ab97b529162e50eb200d1a93fab65c7612f9bebd0230a6a348d0cc21",
+      "mode": 420,
+      "original_sha256": "11fce1d8ab97b529162e50eb200d1a93fab65c7612f9bebd0230a6a348d0cc21"
+    },
+    {
+      "source": "/home/alwi/.local/share/featherpad-theme-sync/palettes/BreezeLight.colors",
+      "file": "apps/featherpad/home/.local/share/featherpad-theme-sync/palettes/BreezeLight.colors",
+      "target": ".local/share/featherpad-theme-sync/palettes/BreezeLight.colors",
+      "component": "featherpad",
+      "sha256": "c46470b75e7df3e1ebff344748b92347f8d5adfa306aef9c91c4d2edae2cd6df",
+      "mode": 420,
+      "original_sha256": "c46470b75e7df3e1ebff344748b92347f8d5adfa306aef9c91c4d2edae2cd6df"
+    },
+    {
+      "source": "/home/alwi/.local/share/featherpad-theme-sync/palettes/W3CDesignDark.colors",
+      "file": "apps/featherpad/home/.local/share/featherpad-theme-sync/palettes/W3CDesignDark.colors",
+      "target": ".local/share/featherpad-theme-sync/palettes/W3CDesignDark.colors",
+      "component": "featherpad",
+      "sha256": "2c4cb3f7b84a7831946048f0351cbe0164fedc2275ede98c4ee84eef48752a46",
+      "mode": 420,
+      "original_sha256": "2c4cb3f7b84a7831946048f0351cbe0164fedc2275ede98c4ee84eef48752a46"
+    },
+    {
+      "source": "/home/alwi/.local/share/featherpad-theme-sync/palettes/W3CDesignLight.colors",
+      "file": "apps/featherpad/home/.local/share/featherpad-theme-sync/palettes/W3CDesignLight.colors",
+      "target": ".local/share/featherpad-theme-sync/palettes/W3CDesignLight.colors",
+      "component": "featherpad",
+      "sha256": "99876dde9074ddead84fbb91e3805a2dc27ac5878fb68e9130551406ede6130b",
+      "mode": 420,
+      "original_sha256": "99876dde9074ddead84fbb91e3805a2dc27ac5878fb68e9130551406ede6130b"
+    },
+    {
+      "source": "/home/alwi/.local/share/featherpad-theme-sync/sync.py",
+      "file": "apps/featherpad/home/.local/share/featherpad-theme-sync/sync.py",
+      "target": ".local/share/featherpad-theme-sync/sync.py",
+      "component": "featherpad",
+      "sha256": "cbd4e8733b930962af0ed9ac9544b3dfe4557093659b9f23798949a886f0ad6b",
+      "mode": 420,
+      "original_sha256": "cbd4e8733b930962af0ed9ac9544b3dfe4557093659b9f23798949a886f0ad6b"
+    },
+    {
+      "source": "/home/alwi/.local/share/featherpad-theme-sync/syntax/fp_dark_syntax_colors.conf",
+      "file": "apps/featherpad/home/.local/share/featherpad-theme-sync/syntax/fp_dark_syntax_colors.conf",
+      "target": ".local/share/featherpad-theme-sync/syntax/fp_dark_syntax_colors.conf",
+      "component": "featherpad",
+      "sha256": "1b54c94682303d537943db28253c2c40d66221d6b2175d0e09caa58b36709389",
+      "mode": 420,
+      "original_sha256": "1b54c94682303d537943db28253c2c40d66221d6b2175d0e09caa58b36709389"
+    },
+    {
+      "source": "/home/alwi/.local/share/featherpad-theme-sync/syntax/fp_light_syntax_colors.conf",
+      "file": "apps/featherpad/home/.local/share/featherpad-theme-sync/syntax/fp_light_syntax_colors.conf",
+      "target": ".local/share/featherpad-theme-sync/syntax/fp_light_syntax_colors.conf",
+      "component": "featherpad",
+      "sha256": "a50180d23f808a2b1614e65a57892a263c0436f1f9d9da8ebbd46eb19cc1dc55",
+      "mode": 420,
+      "original_sha256": "a50180d23f808a2b1614e65a57892a263c0436f1f9d9da8ebbd46eb19cc1dc55"
+    },
+    {
+      "source": "/home/alwi/.local/share/featherpad-theme-sync/wezterm-syntax-map.json",
+      "file": "apps/featherpad/home/.local/share/featherpad-theme-sync/wezterm-syntax-map.json",
+      "target": ".local/share/featherpad-theme-sync/wezterm-syntax-map.json",
+      "component": "featherpad",
+      "sha256": "ed5c0ecd60b2088a46d4f91bdaaa3ad7d1becd8cb3d08f31decfa5ea588235ae",
+      "mode": 420,
+      "original_sha256": "ed5c0ecd60b2088a46d4f91bdaaa3ad7d1becd8cb3d08f31decfa5ea588235ae"
+    },
+    {
+      "source": "/home/alwi/.config/systemd/user/featherpad-theme-sync.service",
+      "file": "apps/featherpad/home/.config/systemd/user/featherpad-theme-sync.service",
+      "target": ".config/systemd/user/featherpad-theme-sync.service",
+      "component": "featherpad",
+      "sha256": "50f4830271014e953678434792f2a241ae939ecea7660537533cab48ca76b356",
+      "mode": 420,
+      "original_sha256": "50f4830271014e953678434792f2a241ae939ecea7660537533cab48ca76b356"
+    },
+    {
+      "source": "/home/alwi/.backup/fedora/portable-setup/terminal-current-20261202-125240/plugin-provenance.json",
+      "file": "docs/terminal-plugin-provenance.json",
+      "target": null,
+      "component": "documentation",
+      "sha256": "061b626b2197d00e09c9a787a3d4b07f44da85ef196d04353364d32a5a77c69e",
+      "mode": 420,
+      "original_sha256": "061b626b2197d00e09c9a787a3d4b07f44da85ef196d04353364d32a5a77c69e"
+    },
+    {
+      "source": "/home/alwi/.backup/fedora/terminal-stability/shortcut-audit-20261128-212754/report-template.html",
+      "file": "docs/shortcuts/report-template.html",
+      "target": null,
+      "component": "documentation",
+      "sha256": "da8bf45807c030c1b8ec0d175b1eacb1a15c71234cd61205d1ea32b274228f37",
+      "mode": 420,
+      "original_sha256": "71eb3285a8fec268f6fb81f8ea9822f28824f51f87802eb3bda3581e5a239ffb"
+    },
+    {
+      "source": "/home/alwi/.backup/fedora/terminal-stability/shortcut-audit-20261128-212754/report.json",
+      "file": "docs/shortcuts/report.json",
+      "target": null,
+      "component": "documentation",
+      "sha256": "5311c572cf0b20758ed43fda0593b598d3628911f3076b6e78234faa6d96d7ab",
+      "mode": 420,
+      "original_sha256": "5311c572cf0b20758ed43fda0593b598d3628911f3076b6e78234faa6d96d7ab"
+    },
+    {
+      "source": "/home/alwi/.backup/fedora/terminal-stability/shortcut-audit-20261128-212754/render-report.py",
+      "file": "docs/shortcuts/render-report.py",
+      "target": null,
+      "component": "documentation",
+      "sha256": "66f7cfdff82ab93276e8ead65dae54b4bc27de460f31d36c17fc7115f1009096",
+      "mode": 420,
+      "original_sha256": "66f7cfdff82ab93276e8ead65dae54b4bc27de460f31d36c17fc7115f1009096"
+    }
+  ],
+  "external_artifact": "/home/alwi/.backup/fedora/portable-setup/terminal-current-20261202-125240",
+  "active_extension_count": 29,
+  "excluded_extensions": [
+    "always-indicator@martin.zurowietz.de",
+    "notification-icons@muhammad_ans.github",
+    "notification-icons@jiggak.io",
+    "Vitals@CoreCoding.com"
+  ]
+}

@@ -1,0 +1,26 @@
+#!/bin/bash
+set -euo pipefail
+command -v zenity >/dev/null || { printf 'zenity is required\n' >&2; exit 1; }
+selection=${NEMO_SCRIPT_SELECTED_FILE_PATHS-}
+selection=${selection%$'\n'}
+if [[ -z "$selection" || "$selection" == *$'\n'* ]]; then
+    zenity --error --no-markup --text="Please select exactly one symbolic link. Names containing newlines are not supported."
+    exit 1
+fi
+FILENAME=$selection
+if [[ ! -L "$FILENAME" ]]; then
+    zenity --error --no-markup --text="The selected item is not a symbolic link."
+    exit 1
+fi
+CURRENT_TARGET=$(readlink -- "$FILENAME")
+
+zenity --question --no-markup --title="Confirm Remove Symlink" --text="Link: $FILENAME
+Target: $CURRENT_TARGET
+
+Remove only this link? The target will be kept." || exit 0
+if rm -- "$FILENAME"; then
+    zenity --info --no-markup --text="Symbolic link removed successfully."
+else
+    zenity --error --no-markup --text="Could not remove the symbolic link."
+    exit 1
+fi

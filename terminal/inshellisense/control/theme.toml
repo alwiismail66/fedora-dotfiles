@@ -1,0 +1,11 @@
+# Used only by inshellisense-themed, not the official trial.
+useNerdFont = true
+boxBorderStyle = "rounded"
+activeSuggestionBackgroundColor = "#1c31b1"
+popupBorderColor = "#303a9b"
+popupBackgroundColor = "#0b1033"
+popupForegroundColor = "#eff5ff"
+maxSuggestions = 6
+descriptionWidth = 42
+descriptionHeight = 5
+truncateDescriptions = true

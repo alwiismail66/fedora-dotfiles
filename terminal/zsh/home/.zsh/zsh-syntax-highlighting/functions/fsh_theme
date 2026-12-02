@@ -1,0 +1,540 @@
+#----------------------------------------------------------------------------------------------------------------------
+# -*- mode: zsh; sh-indentation: 2; indent-tabs-mode: nil; sh-basic-offset: 2; -*-
+# vim: ft=zsh sw=2 ts=2 et
+#----------------------------------------------------------------------------------------------------------------------
+#
+# Copyright (c) 2018, 2019 Philippe Troin (F-i-f on GitHub)
+#
+# Theme support using INI files.
+#
+
+# Standard Recommended Options
+# https://wiki.zshell.dev/community/zsh_plugin_standard/#standard-recommended-options
+
+builtin emulate -L zsh ${=${options[xtrace]:#off}:+-o xtrace}
+builtin setopt extended_glob warn_create_global typeset_silent no_short_loops rc_quotes no_auto_pushd localtraps
+
+local color_name color_declaration
+local -A _fsh_theme_color_declarations=()
+integer colors_function_was_set=${+functions[colors]}
+local colors_function_definition=${functions[colors]-}
+for color_name in color colour fg fg_bold fg_no_bold bg bg_bold bg_no_bold reset_color bold_color; do
+  color_declaration=$(builtin typeset -p "$color_name" 2>/dev/null) || continue
+  _fsh_theme_color_declarations[$color_name]=$color_declaration
+done
+
+zmodload zsh/zutil 2>/dev/null || {
+  builtin print -u2 -r -- 'f-sy-h: zsh/zutil is required by fsh_theme'
+  return 1
+}
+builtin autoload -Uz colors || return 1
+colors || return 1
+
+# The distributed `colors` helper creates generic global parameters. They are
+# transient implementation detail here, so the `always` block restores their
+# exact prior declarations for every return path.
+{
+
+local temp_output_path=
+typeset -g _fsh_work_dir
+: ${_fsh_work_dir:=$_fsh_base_dir}
+_fsh_work_dir=${~_fsh_work_dir}
+
+local -A map
+map=( "CONFIG:" "${XDG_CONFIG_HOME:-$HOME/.config}/f-sy-h/"
+      "CACHE:"  "${XDG_CACHE_HOME:-$HOME/.cache}/f-sy-h/"
+      "LOCAL:"  "/usr/local/share/f-sy-h/"
+      "HOME:" "$HOME/.f-sy-h/"
+      "OPT:"  "/opt/local/share/f-sy-h/"
+)
+
+_fsh_work_dir=${${_fsh_work_dir/(#m)(#s)(CONFIG|CACHE|LOCAL|HOME|OPT):(#c0,1)/${map[${MATCH%:}:]}}%/}
+
+local OPT_HELP OPT_INFO OPT_VERBOSE OPT_QUIET OPT_RESET OPT_LIST OPT_GALLERY OPT_TEST OPT_SECONDARY OPT_SHOW OPT_COPY OPT_OV_RESET
+local OPT_PALETTE OPT_CDWD OPT_XCHG OPT_OV_XCHG
+local -A opthash
+zparseopts -E -D -A opthash h -help v -verbose q -quiet i -info r -reset l -list g -gallery t -test -secondary s -show \
+-copy-shipped-theme: R -ov-reset p -palette w -workdir x -xchg y -ov-xchg || return 1
+
+(( ${+opthash[-h]} + ${+opthash[--help]} ))    && OPT_HELP="-h"
+(( ${+opthash[-i]} + ${+opthash[--info]} ))    && OPT_INFO="-i"
+(( ${+opthash[-v]} + ${+opthash[--verbose]} )) && OPT_VERBOSE="-v"
+(( ${+opthash[-q]} + ${+opthash[--quiet]} ))   && OPT_QUIET="-q"
+(( ${+opthash[-r]} + ${+opthash[--reset]} ))   && OPT_RESET="-r"
+(( ${+opthash[-l]} + ${+opthash[--list]} ))    && OPT_LIST="-l"
+(( ${+opthash[-g]} + ${+opthash[--gallery]} )) && OPT_GALLERY="-g"
+(( ${+opthash[-t]} + ${+opthash[--test]} ))    && OPT_TEST="-t"
+(( ${+opthash[--secondary]} ))                 && OPT_SECONDARY="--secondary"
+(( ${+opthash[-s]} + ${+opthash[--show]} ))    && OPT_SHOW="-s"
+(( ${+opthash[--copy-shipped-theme]} ))        && OPT_COPY="${opthash[--copy-shipped-theme]}"
+(( ${+opthash[-R]} + ${+opthash[--ov-reset]} )) && OPT_OV_RESET="-R"
+(( ${+opthash[-p]} + ${+opthash[--palette]} )) && OPT_PALETTE="-p"
+(( ${+opthash[-w]} + ${+opthash[--workdir]} )) && OPT_CDWD="-w"
+(( ${+opthash[-x]} + ${+opthash[--xchg]} ))    && OPT_XCHG="-x"
+(( ${+opthash[-y]} + ${+opthash[--ov-xchg]} )) && OPT_OV_XCHG="-y"
+
+local preview_root=
+if [[ -n $OPT_TEST && -z ${_fsh_theme_preview_active-} ]]; then
+  local preview_theme_name=${_fsh_theme_name-}
+  local -A preview_styles=( "${(@kv)_fsh_styles}" )
+  local _fsh_theme_preview_active=1
+  local _fsh_theme_name=$preview_theme_name
+  local -A _fsh_styles=( "${(@kv)preview_styles}" )
+  preview_root=1
+fi
+
+local -a match mbegin mend
+local MATCH; integer MBEGIN MEND
+
+if [[ -n "$OPT_CDWD" ]]; then
+  [[ -d $_fsh_work_dir ]] || command mkdir -p -- "$_fsh_work_dir" || {
+    print -u2 "f-sy-h: cannot create working directory $_fsh_work_dir"
+    return 1
+  }
+  builtin cd -- "$_fsh_work_dir"
+  return 0
+fi
+
+if [[ -n "$OPT_INFO" ]]; then
+  print -r -- "The default ${fg[green]}fsh_theme$reset_color command can be used to switch current and future sessions to a new different theme."
+  print -r -- ""
+  print -r -- "The theme path can use one of the shorthands below to point ~/.config/f-sy-h/<theme>.ini."
+  print -r -- "If the INI file pointed in the path is \"*overlay*\", then it is not a full theme,"
+  print -r -- "but an additional theme-snippet that overwrites only selected styles of the main theme."
+  print -r -- ""
+  print -r -- "${fg[yellow]}Shorthands$reset_color:"
+  print -r -- ""
+  print -r -- "CONFIG: = ${XDG_CONFIG_HOME:-$HOME/.config}/f-sy-h/"
+  print -r -- "CACHE: = ${XDG_CACHE_HOME:-$HOME/.cache}/f-sy-h/"
+  print -r -- "LOCAL: = /usr/local/share/f-sy-h/"
+  print -r -- "HOME: = $HOME/.f-sy-h/"
+  print -r -- "OPT: = /opt/local/share/f-sy-h/"
+  print -r -- ""
+  print -r -- "${fg[yellow]}Example$reset_color:"
+  print -r -- ""
+  print -r -- "${fg[green]}fsh_theme ${fg[cyan]}-w$reset_color"
+  print -r -- "${fg[green]}fsh_theme ${fg[cyan]}--copy-shipped-theme$reset_color clean z-shell"
+  print -r -- ""
+  print -r -- "This allows easy copying of one of the shipped themes into set directory."
+  print -r -- "The shipped themes are located in ${fg_bold[green]}$_fsh_base_dir/themes$reset_color."
+  return 0
+fi
+
+if [[ -n "$OPT_PALETTE" ]]; then
+  local n
+  local -a __colors
+  for n in {000..255}
+  do
+    __colors+=("%F{$n}$n%f")
+  done
+  print -cP $__colors
+  return
+fi
+
+if [[ -n "$OPT_SHOW" ]]; then
+  local -A saved_theme
+  local active_source=${_fsh_styles[${_fsh_theme_name}-path]-}
+  if [[ -r "$_fsh_work_dir/current_theme.ini" ]] &&
+    _fsh_read_ini "$_fsh_work_dir/current_theme.ini" saved_theme ''; then
+    [[ -z $active_source && $_fsh_theme_name == ${saved_theme[<theme>_name]-} ]] &&
+      active_source=${saved_theme[<theme>_path]-}
+  fi
+  print -r -- "Currently active theme: ${fg_bold[green]}${_fsh_theme_name:-default}$reset_color"
+  print -r -- "Active theme source: ${active_source:-built-in defaults}"
+  if (( $#saved_theme )); then
+    print -r -- "Main theme (session startup): ${fg_bold[green]}${saved_theme[<theme>_name]}$reset_color"
+    print -r -- "Startup theme source: ${saved_theme[<theme>_path]:-unknown}"
+  else
+    print -r -- 'No main theme is set'
+  fi
+  return 0
+fi
+
+if [[ -n "$OPT_COPY" ]]; then
+  [[ ! -f "$_fsh_base_dir"/themes/"${OPT_COPY%.ini}.ini" ]] && { print -r -- "Theme ${fg_bold[green]}\`$OPT_COPY'$reset_color doesn't exist in F-Sy-H plugin dir ($_fsh_base_dir/themes)"; return 1; }
+  [[ ! -r "$_fsh_base_dir"/themes/"${OPT_COPY%.ini}.ini" ]] && { print -r -- "Theme ${fg_bold[green]}\`$OPT_COPY'$reset_color isn't readable in F-Sy-H plugin dir ($_fsh_base_dir/themes)"; return 1; }
+  [[ -n "$1" ]] && {
+    [[ ! -e "$1" && ! -e ${1:h} ]] && { print "Destination path doesn't exist, aborting"; return 1; }
+  }
+  command cp -vf "$_fsh_base_dir"/themes/"${OPT_COPY%.ini}.ini" "${${1:-.}%.ini}.ini" || return 1
+  return 0
+fi
+
+[[ -n "$OPT_RESET" ]] && { command rm -f "$_fsh_work_dir"/{current_theme.ini,secondary_theme.local.ini,current_theme.zsh,secondary_theme.zsh,secondary_theme.local.zsh}{,.zwc}; [[ -z "$OPT_QUIET" ]] && print -r -- "${fg[yellow]}Reset done$reset_color (${fg[red]}restart is required$reset_color)"; return 0; }
+[[ -n "$OPT_OV_RESET" ]] && { command rm -f "$_fsh_work_dir"/{theme_overlay.ini,theme_overlay.zsh}; [[ -z "$OPT_QUIET" ]] && print -r -- "${fg[yellow]}Overlay-reset done$reset_color (${fg[red]}restart is required$reset_color)"; return 0; }
+
+if [[ -n "$OPT_LIST" ]]; then
+  if [[ -z "$OPT_QUIET" ]]; then
+    local theme_path palette_owner
+    local -A theme_metadata
+    print -r -- "${fg_bold[yellow]}Available themes$reset_color:"
+    print -r -- ""
+    builtin printf '%-20s %-16s %-14s %s\n' 'Theme' 'Background' 'Palette' 'Description'
+    for theme_path in "$_fsh_base_dir"/themes/*.ini(N); do
+      theme_metadata=()
+      _fsh_read_ini "$theme_path" theme_metadata '' || return 1
+      case ${theme_metadata[<theme>_palette]-} in
+        xterm-256) palette_owner=fixed ;;
+        terminal-ansi16) palette_owner=terminal-owned ;;
+        *) palette_owner=unknown ;;
+      esac
+      builtin printf '%-20s %-16s %-14s %s\n' \
+        "${theme_path:t:r}" "${theme_metadata[<theme>_background]:-unknown}" \
+        "$palette_owner" "${theme_metadata[<theme>_description]:-No description}"
+    done
+    print -r -- ""
+  fi
+  return 0
+fi
+
+if [[ -n "$OPT_GALLERY" ]]; then
+  local theme_path gallery_theme gallery_style gallery_token gallery_prompt
+  local -a gallery_style_keys=( command subcommand double-hyphen-option single-quoted-argument comment )
+  local -a gallery_sample_parts=( 'git ' 'commit ' '--amend ' "'message' " '# comment' )
+  local saved_preview_theme_name=${_fsh_preview_theme_name-}
+  local -A saved_preview_styles
+  integer saved_preview_name_set=${+_fsh_preview_theme_name}
+  integer saved_preview_styles_set=${+_fsh_preview_styles}
+  (( saved_preview_styles_set && $#_fsh_preview_styles )) &&
+    saved_preview_styles=( "${(@kv)_fsh_preview_styles}" )
+
+  print -r -- "${fg_bold[yellow]}Theme gallery$reset_color:"
+  print -r -- ''
+  {
+    for theme_path in "$_fsh_base_dir"/themes/*.ini(N); do
+      gallery_theme=${theme_path:t:r}
+      local _fsh_theme_gallery_mode=1
+      fsh_theme --test --quiet "$gallery_theme" || return 1
+
+      gallery_prompt=
+      integer gallery_index
+      for gallery_index in {1..$#gallery_style_keys}; do
+        gallery_prompt+=$'\e[0m'
+        gallery_style=${_fsh_preview_styles[${_fsh_preview_theme_name}${gallery_style_keys[$gallery_index]}]-}
+        for gallery_token in ${(s:,:)gallery_style}; do
+          case $gallery_token in
+            fg=*) gallery_prompt+="%F{${gallery_token#fg=}}" ;;
+            bg=*) gallery_prompt+="%K{${gallery_token#bg=}}" ;;
+            bold) gallery_prompt+=$'\e[1m' ;;
+            no-bold) gallery_prompt+=$'\e[22m' ;;
+            underline) gallery_prompt+=$'\e[4m' ;;
+            no-underline) gallery_prompt+=$'\e[24m' ;;
+            (reverse|standout)) gallery_prompt+=$'\e[7m' ;;
+            (no-reverse|no-standout)) gallery_prompt+=$'\e[27m' ;;
+            blink) gallery_prompt+=$'\e[5m' ;;
+            no-blink) gallery_prompt+=$'\e[25m' ;;
+            conceal) gallery_prompt+=$'\e[8m' ;;
+            no-conceal) gallery_prompt+=$'\e[28m' ;;
+          esac
+        done
+        gallery_prompt+=$gallery_sample_parts[$gallery_index]
+      done
+      builtin printf '%-20s ' "$gallery_theme"
+      builtin print -Pr -- "$gallery_prompt"$'\e[0m'
+    done
+  } always {
+    if (( saved_preview_name_set )); then
+      typeset -g _fsh_preview_theme_name=$saved_preview_theme_name
+    else
+      builtin unset _fsh_preview_theme_name 2>/dev/null || true
+    fi
+    if (( saved_preview_styles_set )); then
+      if (( $#saved_preview_styles )); then
+        typeset -gA _fsh_preview_styles=( "${(@kv)saved_preview_styles}" )
+      else
+        typeset -gA _fsh_preview_styles=()
+      fi
+    else
+      builtin unset _fsh_preview_styles 2>/dev/null || true
+    fi
+  }
+  return 0
+fi
+
+if [[ -n "$OPT_HELP" ]]; then
+  print -r -- "${fg_bold[yellow]}Usage$reset_color:"
+  print -r -- "   ${fg[green]}fsh_theme$reset_color [-h/--help] [-v/--verbose] [-q/--quiet] [-t/--test] <theme-name|theme-path>"
+  print -r -- "   ${fg[green]}fsh_theme$reset_color [-r/--reset] [-l/--list] [-g/--gallery] [-s/--show] [-p/--palette] [-w/--workdir]"
+  print -r -- "   ${fg[green]}fsh_theme$reset_color --copy-shipped-theme {theme-name} [destination-path]"
+  print -r -- ""
+  print -r -- "${fg_bold[yellow]}Flags$reset_color:"
+  print -r -- "   ${fg[cyan]}-R, --ov-reset$reset_color  - unset overlay, use styles only from main-theme (requires restart)"
+  print -r -- "   ${fg[cyan]}-p, --palette$reset_color   - just print all 256 colors and exit (useful when creating a theme)"
+  print -r -- "   ${fg[cyan]}-r, --reset$reset_color     - unset any theme, use default highlighting (requires restart)"
+  print -r -- "   ${fg[cyan]}-t, --test$reset_color      - preview a theme without changing saved or active state"
+  print -r -- "   ${fg[cyan]}-s, --show$reset_color      - display active and startup theme names and sources"
+  print -r -- "   ${fg[cyan]}-w, --workdir$reset_color   - cd into the configured theme work directory"
+  print -r -- "   ${fg[cyan]}-l, --list$reset_color      - list names of available themes"
+  print -r -- "   ${fg[cyan]}-g, --gallery$reset_color   - compare all shipped themes using a common sample"
+  print -r -- "   ${fg[cyan]}-v, --verbose$reset_color   - more messages during operation"
+  print -r -- "   ${fg[cyan]}-i, --info$reset_color      - additional usage information"
+  print -r -- "   ${fg[cyan]}-q, --quiet$reset_color     - no default messages"
+  print -r -- "   ${fg[cyan]}-h, --help$reset_color      - this help message"
+  print -r -- ""
+  return 0
+fi
+
+[[ -z "$1" ]] && { print -u2 "${fg[yellow]}Show help$reset_color: ${fg[cyan]}-h, --help$reset_color"; return 1; }
+
+local -a order=( "${_fsh_theme_style_order[@]}" )
+
+[[ -n "$OPT_VERBOSE" ]] && print "Number of styles available for customization: ${#order}"
+
+# Named colors
+local -a style_colors
+style_colors=( red green blue yellow cyan magenta black white default )
+
+#
+# Execution starts here
+#
+
+local -A out
+local THEME_NAME THEME_PATH="$1" theme_source
+if [[ "$1" = */* || "$1" = (CONFIG|CACHE|LOCAL|HOME|OPT):* ]]; then
+  1="${${1/(#s)CONFIG:/${${XDG_CONFIG_HOME:-$HOME/.config}%/}/f-sy-h/}%.ini}.ini"
+  1="${${1/(#s)CACHE:/${${XDG_CACHE_HOME:-$HOME/.cache}%/}/f-sy-h/}%.ini}.ini"
+  1="${${1/(#s)LOCAL://usr/local/share/f-sy-h/}%.ini}.ini"
+  1="${${1/(#s)HOME:/$HOME/.f-sy-h/}%.ini}.ini"
+  1="${${1/(#s)OPT://opt/local/share/f-sy-h/}%.ini}.ini"
+  1=${~1} # allow user to quote ~
+
+  [[ ! -f "$1" ]] && { print -u2 "${fg[yellow]}No such theme$reset_color \`$1'${fg[yellow]}, aborting$reset_color"; return 1; }
+  [[ ! -r "$1" ]] && { print -u2 "${fg[yellow]}Theme$reset_color \`$1' ${fg[yellow]}unreadable, aborting$reset_color"; return 1; }
+
+  THEME_NAME="${1:t:r}"
+  theme_source=$1
+else
+  [[ ! -f "$_fsh_base_dir/themes/$1.ini" ]] && { print -u2 "${fg[yellow]}No such theme$reset_color \`$1'${fg[yellow]}, aborting$reset_color"; return 1; }
+  [[ ! -r "$_fsh_base_dir/themes/$1.ini" ]] && { print -u2 "${fg[yellow]}Theme$reset_color \`$1' ${fg[yellow]}unreadable, aborting$reset_color"; return 1; }
+
+  THEME_NAME="$1"
+  theme_source="$_fsh_base_dir/themes/$1.ini"
+fi
+
+_fsh_validate_theme "$theme_source" "$_fsh_base_dir/themes" || {
+  local validation_error
+  for validation_error in "${_fsh_theme_validation_errors[@]}"; do
+    builtin print -u2 -r -- \
+      "f-sy-h: ${validation_error%%|*}: ${validation_error#*|}"
+  done
+  return 1
+}
+out=( "${(@kv)_fsh_validated_theme_data}" )
+
+local secondary_key secondary_name
+if [[ -z "$OPT_SECONDARY" ]]; then
+  secondary_key=${out[(i)<*>_secondary]}
+  if [[ -n $secondary_key ]]; then
+    secondary_name=${out[$secondary_key]}
+  fi
+fi
+
+local outfile output_path
+[[ -z "$OPT_SECONDARY" ]] && { [[ "$THEME_NAME" = *"overlay"* ]] && outfile="theme_overlay.ini" || outfile="current_theme.ini"; } || outfile="secondary_theme.local.ini"
+
+# Set the runtime theme name. Preview state is dynamically scoped so recursive
+# secondary-theme loading cannot change the active theme.
+if [[ -n ${_fsh_theme_preview_active-} ]]; then
+  if [[ -n $OPT_SECONDARY ]]; then
+    local _fsh_theme_name="$THEME_NAME"
+  elif [[ "$THEME_NAME" != *"overlay"* ]]; then
+    _fsh_theme_name="$THEME_NAME"
+  fi
+elif [[ -z "$OPT_SECONDARY" && -z "$OPT_XCHG" && -z "$OPT_OV_XCHG" ]]; then
+  [[ "$THEME_NAME" != *"overlay"* ]] && {
+    typeset -g _fsh_theme_name="$THEME_NAME"
+  }
+elif [[ -z "$OPT_XCHG" && -z "$OPT_OV_XCHG" ]]; then
+  local _fsh_theme_name="$THEME_NAME"
+fi
+
+if [[ -n $secondary_name ]]; then
+  fsh_theme -q --secondary "$secondary_name" || return 1
+fi
+
+# Store from which file the theme or overlay is being loaded
+[[ "$THEME_NAME" != *"overlay" && -z "$OPT_OV_XCHG" ]] && _fsh_styles[${_fsh_theme_name}-path]="$theme_source" || _fsh_styles[${_fsh_theme_name}-ov-path]="$theme_source"
+
+if [[ -z "$OPT_XCHG$OPT_OV_XCHG" && -z ${_fsh_theme_preview_active-} ]]; then
+  [[ -d $_fsh_work_dir ]] || command mkdir -p -- "$_fsh_work_dir" || {
+    print -u2 "f-sy-h: cannot create working directory $_fsh_work_dir"
+    return 1
+  }
+  output_path="$_fsh_work_dir/$outfile"
+  temp_output_path=$(command mktemp "$_fsh_work_dir/.${outfile}.XXXXXXXX") || return 1
+  {
+    print -r -- '[theme]'
+    print -r -- "name=$THEME_NAME"
+    print -r -- "path=$theme_source"
+    print -r -- '[styles]'
+  } >| "$temp_output_path" || return 1
+fi
+
+# Generate the selected main, overlay, or local secondary theme.
+local k kk
+local inikey inival result result2 first_val isbg
+integer ov_counter=0 first
+
+for k in "${order[@]}"; do
+  if [[ $k == secondary ]]; then
+    first_val=$k
+    inikey=${out[(i)<*>_secondary]}
+  else
+    first=1
+    for kk in ${(s. .)_fsh_theme_style_fallbacks[$k]} default; do
+      [[ "$kk" = "-" ]] && kk="$k"
+      (( first )) && first_val="$kk"
+      inikey="${out[(i)<*>_${kk}]}"
+      [[ -n "$inikey" ]] && {
+        (( !first )) && [[ -z "$OPT_QUIET" ]] && {
+          [[ $kk = default ]] && {
+            [[ "$THEME_NAME" != *"overlay"* ]] && print "Missing style: $first_val"
+          } || print "For style $first_val, went for fallback style $kk"
+        }
+        break
+      }
+      first=0
+      [[ "$THEME_NAME" = *"overlay"* ]] && break
+    done
+  fi
+
+  # ORIG: Clear orig-style when loading a new theme, not overlay
+  [[ -z "$OPT_OV_XCHG" ]] && unset "_fsh_styles[orig-style-$k]"
+  # ORIG: Restore orig-style when loading a new overlay
+  [[ -n "$OPT_OV_XCHG" && -n "${_fsh_styles[orig-style-$k]}" ]] && { _fsh_styles[${_fsh_theme_name}$k]="${_fsh_styles[orig-style-$k]}"; unset "_fsh_styles[orig-style-$k]"; }
+  # Set only the keys provided in theme
+  if [[ -z $inikey ]]; then
+    if [[ $k == secondary ]]; then
+      [[ "$THEME_NAME" != *"overlay"* && -z "$OPT_OV_XCHG" ]] &&
+        unset "_fsh_styles[${_fsh_theme_name}secondary]"
+      continue
+    fi
+    [[ -z "$OPT_QUIET" && "$THEME_NAME" != *"overlay"* ]] && print "Missing style $first_val"
+    continue
+  fi
+
+  inival="${out[$inikey]}"
+  result=""
+  if [[ $k = secondary ]]; then
+    result="$inival"
+  else
+    for kk in ${(s:,:)inival}
+    do
+      if [[ $kk = (none|(no-|)(bold|blink|conceal|reverse|standout|underline)) ]]; then
+        result+="${result:+,}$kk"
+      else
+        isbg=0
+        if [[ $kk = bg:* ]]; then
+          isbg=1
+          kk=${kk#bg:}
+        fi
+        if [[ $kk = (${(~j:|:)style_colors}) ||
+          ( $kk = (0|[1-9][0-9]#) && $kk -le 255 ) ||
+          $kk = \#[0-9a-fA-F](#c6,6) ]]; then
+          result+="${result:+,}"
+          (( isbg )) && result+="bg=" || result+="fg="
+          result+="$kk"
+        else
+          builtin print -u2 -r -- \
+            "f-sy-h: cannot parse style $k: unknown color or style element $kk"
+          return 1
+        fi
+    fi
+    done
+  fi
+
+  if [[ "$THEME_NAME" = *"overlay"* || -n "$OPT_OV_XCHG" ]]; then
+    (( ++ ov_counter ))
+    if [[ -z "$OPT_XCHG$OPT_OV_XCHG" && -z ${_fsh_theme_preview_active-} ]]; then
+      print -r -- "${_fsh_theme_name}${k}=$result" >>! "$temp_output_path" || return 1
+    fi
+    # ORIG: Save original value of the overwritten style
+    _fsh_styles[orig-style-$k]=${_fsh_styles[${_fsh_theme_name}$k]}
+    # Overwrite theme's style
+    _fsh_styles[${_fsh_theme_name}$k]="$result"
+  else
+    if [[ -z "$OPT_XCHG$OPT_OV_XCHG" && -z ${_fsh_theme_preview_active-} ]]; then
+      print -r -- "${_fsh_theme_name}${k}=$result" >>! "$temp_output_path" || return 1
+    fi
+    _fsh_styles[${_fsh_theme_name}$k]="$result"
+  fi
+done
+
+if [[ -n $temp_output_path ]]; then
+  command mv -f -- "$temp_output_path" "$output_path" || return 1
+  temp_output_path=
+fi
+
+# This can overwrite some of *_STYLES fields
+# Re-apply overlay on top of the theme we switched to
+[[ "$THEME_NAME" != *"overlay"* ]] && [[ -r "$_fsh_work_dir/theme_overlay.ini" ]] &&
+  _fsh_theme_load_data "$_fsh_work_dir/theme_overlay.ini" 0
+
+if [[ -n $preview_root ]]; then
+  typeset -g _fsh_preview_theme_name=$_fsh_theme_name
+  typeset -gA _fsh_preview_styles=( "${(@kv)_fsh_styles}" )
+fi
+
+if [[ -z "$OPT_QUIET" ]]; then
+  if [[ -n $preview_root ]]; then
+    print "Previewing theme \`$THEME_NAME' for the next command line"
+  elif [[ "$THEME_NAME" != *"overlay"* ]]; then
+    print "Switched to theme \`$THEME_NAME' (current session, and future sessions)" || \
+  else
+    print "Processed the overlay ($ov_counter keys found), it is now active (for current session, and future sessions)"
+  fi
+fi
+
+if [[ -n "$OPT_TEST" && -z ${_fsh_theme_gallery_mode-} ]]; then
+  print -zr '
+    # Sub-shell, assignments, math-mode
+    echo $(cat /etc/hosts |& grep -i "hello337")
+    local param1="text ${+variable[test]} text ${var} text"; typeset param2='"'"'other $variable'"'"'
+    math=$(( 10 + HISTSIZ + HISTSIZE + $SAVEHIST )) size=$(( 0 ))
+
+    # Programming-like usage, bracket matching - through distinct colors; note the backslash quoting
+    for (( ii = 1; ii <= size; ++ ii )); do
+      if [[ "${cmds[ii]} string" = "| string" ]]
+      then
+        sidx=${buffer[(in:ii:)\$\(?#[^\\\\]\)]} # find opening cmd-subst
+        (( sidx <= len + 100 )) && {
+          eidx=${buffer[(b:sidx:ii)[^\\\\]\)]} # find closing cmd-subst
+        }
+      fi
+    done
+
+    # Regular command-line usage
+    repeat 0 {
+      zsh -i -c "cat /etc/shells* | grep -x --line-buffered -i '"'/bin/zsh'"'"
+      builtin exit $return_value
+      fsh_theme -tq default
+      fsh_theme -tq default-X
+      command -v git | grep ".+git" && echo $'"'"'Git is installed'"'"'
+      git checkout -m --ours /etc/shells && git status-X
+      gem install asciidoctor
+      cat <<<$PATH | tr : \\n > /dev/null 2>/usr/local
+      man -a fopen fopen-X
+      CFLAGS="-g -Wall -O0" ./configure
+    }
+  '
+fi
+
+return 0
+} always {
+  if [[ -n ${temp_output_path-} && -e $temp_output_path ]]; then
+    command rm -f -- "$temp_output_path"
+  fi
+  local cleanup_color_name
+  for cleanup_color_name in color colour fg fg_bold fg_no_bold bg bg_bold bg_no_bold reset_color bold_color; do
+    builtin unset "$cleanup_color_name" 2>/dev/null || true
+    if (( ${+_fsh_theme_color_declarations[$cleanup_color_name]} )); then
+      builtin eval "${_fsh_theme_color_declarations[$cleanup_color_name]}"
+    fi
+  done
+  if (( colors_function_was_set )); then
+    functions[colors]=$colors_function_definition
+  else
+    builtin unfunction colors 2>/dev/null || true
+  fi
+  _fsh_lifecycle_refresh
+}

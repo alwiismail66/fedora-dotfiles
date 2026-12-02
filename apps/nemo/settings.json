@@ -1,0 +1,82 @@
+{
+  "schemas": [
+    {
+      "id": "org.nemo.compact-view",
+      "path": "/org/nemo/compact-view/",
+      "user_values": {
+        "all-columns-have-same-width": "false"
+      }
+    },
+    {
+      "id": "org.nemo.icon-view",
+      "path": "/org/nemo/icon-view/",
+      "user_values": {
+        "captions": "['none', 'size', 'date_modified']",
+        "labels-beside-icons": "false"
+      }
+    },
+    {
+      "id": "org.nemo.list-view",
+      "path": "/org/nemo/list-view/",
+      "user_values": {
+        "default-column-order": "['name', 'size', 'type', 'date_modified', 'date_created_with_time', 'date_accessed', 'date_created', 'detailed_type', 'group', 'where', 'mime_type', 'date_modified_with_time', 'octal_permissions', 'owner', 'permissions', 'selinux_context']",
+        "default-visible-columns": "['name', 'size', 'type', 'date_modified', 'date_created_with_time', 'date_accessed', 'date_created']"
+      }
+    },
+    {
+      "id": "org.nemo.plugins",
+      "path": "/org/nemo/plugins/",
+      "user_values": {
+        "disabled-actions": "@as []",
+        "disabled-extensions": "@as []"
+      }
+    },
+    {
+      "id": "org.nemo.preferences",
+      "path": "/org/nemo/preferences/",
+      "user_values": {
+        "date-font-choice": "'system-mono'",
+        "default-sort-order": "'type'",
+        "show-advanced-permissions": "true",
+        "show-full-path-titles": "true",
+        "show-hidden-files": "true",
+        "show-home-icon-toolbar": "false",
+        "show-location-entry": "false",
+        "show-new-folder-icon-toolbar": "true",
+        "show-open-in-terminal-toolbar": "true",
+        "show-show-thumbnails-toolbar": "false"
+      }
+    },
+    {
+      "id": "org.nemo.preferences.menu-config",
+      "path": "/org/nemo/preferences/menu-config/",
+      "user_values": {
+        "background-menu-open-in-terminal": "true"
+      }
+    },
+    {
+      "id": "org.nemo.search",
+      "path": "/org/nemo/search/",
+      "user_values": {
+        "search-reverse-sort": "false",
+        "search-sort-column": "'name'"
+      }
+    },
+    {
+      "id": "org.nemo.window-state",
+      "path": "/org/nemo/window-state/",
+      "user_values": {
+        "bookmarks-expanded": "true",
+        "geometry": "'720x451+30+26'",
+        "maximized": "true",
+        "my-computer-expanded": "true",
+        "side-pane-view": "'places'",
+        "sidebar-bookmark-breakpoint": "8",
+        "sidebar-width": "150",
+        "start-with-sidebar": "true",
+        "start-with-status-bar": "true",
+        "start-with-toolbar": "true"
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "source": "/home/alwi/alwi/W3C Design Tokens.txt",
+  "variants": {
+    "Dark": {
+      "roles": {
+        "window": "#121427",
+        "button": "#222537",
+        "base": "#050514",
+        "alternate": "#121427",
+        "text": "#f2f4f8",
+        "muted": "#999eb3",
+        "accent": "#5e96fc",
+        "selection": "#1a3bdb",
+        "selection_text": "#f9fafb",
+        "link": "#91bbff",
+        "positive": "#7bfac0",
+        "negative": "#f9a8ab",
+        "neutral": "#fece73",
+        "visited": "#f7b5c8"
+      },
+      "syntax": {
+        "function": "#7394ff",
+        "BuiltinFunction": "#b280ff",
+        "comment": "#6bb48d",
+        "quote": "#0bb973",
+        "type": "#fc6686",
+        "keyWord": "#ffd54f",
+        "number": "#f0c674",
+        "regex": "#f16e9e",
+        "xmlElement": "#8f97cb",
+        "cssValue": "#53a3d2",
+        "other": "#ffe0a5"
+      },
+      "editor_background": "#181818",
+      "minimum_syntax_contrast": 4.51,
+      "selection_contrast": 7.46
+    },
+    "Light": {
+      "roles": {
+        "window": "#f9fafb",
+        "button": "#f2f4f8",
+        "base": "#f9fafb",
+        "alternate": "#f2f4f8",
+        "text": "#121427",
+        "muted": "#4b5065",
+        "accent": "#224fee",
+        "selection": "#1a3bdb",
+        "selection_text": "#f9fafb",
+        "link": "#1a3bdb",
+        "positive": "#0e6d44",
+        "negative": "#991830",
+        "neutral": "#9b4711",
+        "visited": "#941d51"
+      },
+      "syntax": {
+        "function": "#303f9f",
+        "BuiltinFunction": "#6a0bff",
+        "comment": "#31658c",
+        "quote": "#077e4e",
+        "type": "#7b1fa2",
+        "keyWord": "#4b26bc",
+        "number": "#886900",
+        "regex": "#da0050",
+        "xmlElement": "#3a63eb",
+        "cssValue": "#0273b7",
+        "other": "#cb3153"
+      },
+      "editor_background": "#f2f2f2",
+      "minimum_syntax_contrast": 4.5,
+      "selection_contrast": 7.46
+    }
+  },
+  "syntax_source": "WezTerm custom1, contrast adapted"
+}

@@ -1,0 +1,13 @@
+[Unit]
+Description=Follow GNOME light/dark mode for FeatherPad Flatpak
+PartOf=graphical-session.target
+After=graphical-session-pre.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /home/alwi/.local/share/featherpad-theme-sync/sync.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=graphical-session.target

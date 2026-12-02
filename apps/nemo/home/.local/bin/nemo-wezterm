@@ -1,0 +1,3 @@
+#!/bin/sh
+# Nemo sets the process working directory to the displayed folder.
+exec wezterm start --cwd "$PWD" "$@"

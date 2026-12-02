@@ -1,0 +1,18 @@
+{
+  "review": "self-review",
+  "files_scanned": 436,
+  "checks": [
+    "credential/private-key patterns",
+    "no ELF or large binary artifacts",
+    "JSON/Python syntax",
+    "restore payload hashes and unchanged live source",
+    "Nemo settings apply with memory backend/temporary HOME",
+    "build helper no-network preview",
+    "Zsh and shell script syntax",
+    "own Markdown links"
+  ],
+  "limits": [
+    "Pattern scan is not proof of absence of every possible secret. Private local repo; review again before remote publication.",
+    "No fresh dependency download, clean-PC restore, actual SSH or full GUI workflow tests."
+  ]
+}

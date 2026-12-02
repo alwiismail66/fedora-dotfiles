@@ -1,0 +1,32 @@
+[
+  {
+    "path": ".zsh/zsh-autosuggestions",
+    "revision": "85919cd1ffa7d2d5412f6d3fe437ebdbeeec4fc5",
+    "origin": "https://github.com/zsh-users/zsh-autosuggestions",
+    "dirty": ""
+  },
+  {
+    "path": ".zsh/zsh-syntax-highlighting",
+    "revision": "6a022ef5f490234c27ddbd396a2557825241ab05",
+    "origin": "https://github.com/z-shell/F-Sy-H.git",
+    "dirty": ""
+  },
+  {
+    "path": ".zsh/fzf-tab",
+    "revision": "24105b15714bfec37989ed5c5b6e60f572253019",
+    "origin": "https://github.com/Aloxaf/fzf-tab",
+    "dirty": ""
+  },
+  {
+    "path": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZsMLFlexersZsresurrectsDswezterm",
+    "revision": "65cbbbf6d2c76f3e36af7610a356fc190fcb6147",
+    "origin": "https://github.com/MLFlexer/resurrect.wezterm",
+    "dirty": ""
+  },
+  {
+    "path": ".local/share/wezterm/plugins/httpssCssZssZsgithubsDscomsZschrisgvesZsdevsDswezterm",
+    "revision": "40dea555a1112e1d353a61646647c739a3ce112f",
+    "origin": "https://github.com/chrisgve/dev.wezterm",
+    "dirty": ""
+  }
+]
