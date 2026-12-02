@@ -9,10 +9,12 @@
     "Nemo settings apply with memory backend/temporary HOME",
     "build helper no-network preview",
     "Zsh and shell script syntax",
-    "own Markdown links"
+    "own Markdown links",
+    "Independent local git clone: complete manifest and Micro restore verified"
   ],
   "limits": [
     "Pattern scan is not proof of absence of every possible secret. Private local repo; review again before remote publication.",
-    "No fresh dependency download, clean-PC restore, actual SSH or full GUI workflow tests."
+    "No fresh dependency download, clean-PC restore, actual SSH or full GUI workflow tests.",
+    "git archive inherits vendor export-ignore; use clone/full repo or dedicated backup packages."
   ]
 }

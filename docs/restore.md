@@ -23,3 +23,7 @@ autostart, bukan runtime/app; ikuti README komponen sebelum menjalankannya.
 FeatherPad: setelah menyalin file, periksa ExecStart HOME dan Flatpak override; baru
 pertimbangkan daemon-reload serta aktivasi service secara manual. Skrip tidak
 mengaktifkan service atau mengubah default file manager/tema desktop.
+
+Pindahkan repository lengkap beserta .git atau gunakan git clone. Jangan mengandalkan
+git archive untuk seluruh payload: beberapa plugin vendor mempunyai export-ignore.
+Gunakan paket backup khusus untuk pemulihan berbasis arsip.
