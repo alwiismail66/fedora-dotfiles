@@ -26,3 +26,7 @@ restored-home/
 .gnupg/
 *.sqlite
 *.sqlite3
+
+# Local capture coordination and atomic-write staging
+.capture.lock
+.capture-tmp-*

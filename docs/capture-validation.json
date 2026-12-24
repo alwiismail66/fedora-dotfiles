@@ -1,0 +1,56 @@
+{
+  "unit_tests": 11,
+  "unit_test_status": "PASS",
+  "live_read_only_previews": [
+    {
+      "component": "oh-my-posh",
+      "exit": 0,
+      "output": "No changes: oh-my-posh\n"
+    },
+    {
+      "component": "wezterm",
+      "exit": 0,
+      "output": "PREVIEW terminal/wezterm/home/.config/wezterm/wezterm.lua\nPreview only. Add --apply to update the repository. Original configuration stays unchanged.\n"
+    },
+    {
+      "component": "zsh",
+      "exit": 0,
+      "output": "No changes: zsh\n"
+    },
+    {
+      "component": "tmux",
+      "exit": 0,
+      "output": "No changes: tmux\n"
+    },
+    {
+      "component": "micro",
+      "exit": 0,
+      "output": "No changes: micro\n"
+    },
+    {
+      "component": "pgcli",
+      "exit": 0,
+      "output": "No changes: pgcli\n"
+    },
+    {
+      "component": "nemo",
+      "exit": 0,
+      "output": "No changes: nemo\n"
+    },
+    {
+      "component": "featherpad",
+      "exit": 0,
+      "output": "No changes: featherpad\n"
+    },
+    {
+      "component": "inshellisense-theme",
+      "exit": 0,
+      "output": "No changes: inshellisense-theme\n"
+    }
+  ],
+  "limits": [
+    "No live edits or Git commits/uploads performed by capture.",
+    "Capture is a file snapshot; functional behavior must be tested separately."
+  ],
+  "cli_capture_then_restore": "PASS: --source-home fixture, capture --apply, manifest compatibility, restore-files exact bytes, live fixture unchanged"
+}
