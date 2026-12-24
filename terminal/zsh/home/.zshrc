@@ -287,11 +287,11 @@ alias dnf="_run_prog dnf"
 alias sudo="_run_prog sudo"
 
 
-export PATH="/home/alwi/.config/herd-lite/bin:$PATH"
-export PHP_INI_SCAN_DIR="/home/alwi/.config/herd-lite/bin:$PHP_INI_SCAN_DIR"
+export PATH="$HOME/.config/herd-lite/bin:$PATH"
+export PHP_INI_SCAN_DIR="$HOME/.config/herd-lite/bin:$PHP_INI_SCAN_DIR"
 
 # bun completions
-[ -s "/home/alwi/.bun/_bun" ] && source "/home/alwi/.bun/_bun"
+[ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"
 
 # bun
 export BUN_INSTALL="$HOME/.bun"

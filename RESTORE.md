@@ -1,7 +1,9 @@
 # Panduan pemulihan
 
-Mulai dengan preview dan pulihkan satu komponen pada satu waktu. Detail rollback,
-settings Nemo/GNOME, dan batasan lintas PC ada di [panduan lengkap](docs/restore.md).
+Mulai dengan preview dan pulihkan satu komponen pada satu waktu. Daftar aplikasi,
+font, dan ekstensi GNOME yang dibutuhkan ada di [PACKAGES.md](PACKAGES.md). Detail
+rollback, settings Nemo/GNOME, dan batasan lintas PC ada di
+[panduan lengkap](docs/restore.md).
 
 ```sh
 # Contoh preview

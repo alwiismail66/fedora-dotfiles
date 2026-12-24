@@ -67,5 +67,42 @@ class CaptureTests(unittest.TestCase):
         self.record.update(component='inshellisense-control',target=None,file='terminal/inshellisense/control/theme.toml');d=self.repo/self.record['file'];d.parent.mkdir(parents=True);d.write_text('useNerdFont=true\n');self.record['sha256']=capture.digest(d.read_bytes())
         s=self.home/'.local/share/inshellisense-themed/theme.toml';s.parent.mkdir(parents=True);s.write_text('useNerdFont=false\n');(self.repo/'manifest.json').write_text(json.dumps({'files':[self.record]}))
         capture.capture(self.repo,self.home,'inshellisense-theme',True);self.assertEqual(d.read_bytes(),s.read_bytes())
+    def _setup_featherpad_fixture(self, filename, content):
+        rel=f'.var/app/com.github.FeatherPad/config/{filename}'
+        dest='apps/featherpad/home/'+rel
+        live=self.home/rel;live.parent.mkdir(parents=True,exist_ok=True);live.write_text(content)
+        saved=self.repo/dest;saved.parent.mkdir(parents=True,exist_ok=True);saved.write_text(content)
+        data=content.encode('utf-8')
+        rec={'component':'featherpad','target':rel,'file':dest,'source':str(live),'sha256':capture.digest(data),'original_sha256':capture.digest(data),'mode':0o644}
+        manifest_bytes=json.dumps({'files':[rec]}).encode('utf-8')
+        (self.repo/'manifest.json').write_bytes(manifest_bytes)
+        return live,saved,manifest_bytes
+    def test_fp_conf_runtime_only_drift_reports_no_changes(self):
+        base='[text]\nrecentFiles=\ntextTabSize=4\n\n[window]\nmax=true\nsize=@Size(1536 893)\n'
+        live,saved,initial=self._setup_featherpad_fixture('featherpad/fp.conf',base)
+        live.write_text('[text]\nrecentFiles=/tmp/secret.txt, /tmp/other.txt\ntextTabSize=4\n\n[window]\nmax=false\nsize=@Size(767 888)\n')
+        self.assertEqual(capture.capture(self.repo,self.home,'featherpad',True),0)
+        self.assertEqual(saved.read_text(),base)
+        self.assertEqual((self.repo/'manifest.json').read_bytes(),initial)
+    def test_fp_conf_real_change_captured_sanitized(self):
+        base='[text]\nrecentFiles=\ntextTabSize=4\n\n[window]\nmax=true\nsize=@Size(1536 893)\n'
+        live,saved,_=self._setup_featherpad_fixture('featherpad/fp.conf',base)
+        live.write_text('[text]\nrecentFiles=/tmp/private.txt\ntextTabSize=2\n\n[window]\nmax=false\nsize=@Size(767 888)\n')
+        self.assertEqual(capture.capture(self.repo,self.home,'featherpad',True),0)
+        expected='[text]\nrecentFiles=\ntextTabSize=2\n\n[window]\nmax=true\nsize=@Size(1536 893)\n'
+        self.assertEqual(saved.read_text(),expected)
+        self.assertIn('/tmp/private.txt',live.read_text())
+    def test_kdeglobals_strips_kfiledialog_section(self):
+        base='[General]\nColorScheme=W3CDesignDark\n\n[Colors:Window]\nBackgroundNormal=18,20,39\n'
+        live,saved,initial=self._setup_featherpad_fixture('kdeglobals',base)
+        dialog='[KFileDialog Settings]\nShow hidden files=false\nView Style=DetailTree\n\n'
+        live.write_text('[General]\nColorScheme=W3CDesignDark\n\n'+dialog+'[Colors:Window]\nBackgroundNormal=18,20,39\n')
+        self.assertEqual(capture.capture(self.repo,self.home,'featherpad',True),0)
+        self.assertEqual(saved.read_text(),base)
+        self.assertEqual((self.repo/'manifest.json').read_bytes(),initial)
+        live.write_text('[General]\nColorScheme=W3CDesignLight\n\n'+dialog+'[Colors:Window]\nBackgroundNormal=242,244,248\n')
+        self.assertEqual(capture.capture(self.repo,self.home,'featherpad',True),0)
+        self.assertEqual(saved.read_text(),'[General]\nColorScheme=W3CDesignLight\n\n[Colors:Window]\nBackgroundNormal=242,244,248\n')
+        self.assertNotIn('KFileDialog Settings',saved.read_text())
 
 if __name__=='__main__':unittest.main()

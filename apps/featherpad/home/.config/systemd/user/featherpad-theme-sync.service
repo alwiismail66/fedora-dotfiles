@@ -5,7 +5,7 @@ After=graphical-session-pre.target
 
 [Service]
 Type=simple
-ExecStart=/usr/bin/python3 /home/alwi/.local/share/featherpad-theme-sync/sync.py
+ExecStart=/usr/bin/python3 %h/.local/share/featherpad-theme-sync/sync.py
 Restart=on-failure
 RestartSec=3
 

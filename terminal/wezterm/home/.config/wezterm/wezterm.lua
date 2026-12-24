@@ -50,7 +50,6 @@ local function resize_window(operation)
       height = height - 20
     end
     window:set_inner_size(width, height)
-    window:set_inner_size(width, height)
   end
 end
 local function adjust_window_size(key)
@@ -68,7 +67,6 @@ local function adjust_window_size(key)
     if key == "left" then
       width = width - 20
     end
-    window:set_inner_size(width, height)
     window:set_inner_size(width, height)
   end
 end
@@ -183,54 +181,97 @@ config.mouse_bindings = {
 }
 -- -- config.leader = { key = 'A', mods = 'CTRL', timeout_milliseconds = 5000 }
 config.keys = {
+  -- Clipboard & SIGINT
+  { key = 'c', mods = 'CTRL', action = act.CopyTo 'ClipboardAndPrimarySelection' },
+  { key = 'C', mods = 'CTRL|SHIFT', action = act.SendString '\x03' },
+  { key = 'v', mods = 'CTRL', action = act.PasteFrom 'Clipboard' },
+
+  -- Search, Copy Mode & Palette
+  { key = 'F', mods = 'CTRL|SHIFT', action = act.Search { CaseInSensitiveString = '' } },
+  { key = 'X', mods = 'CTRL|SHIFT', action = act.ActivateCopyMode },
+  { key = 'p', mods = 'CTRL|SHIFT', action = act.ActivateCommandPalette },
+
+  -- Tab & Pane
+  { key = 't', mods = 'CTRL', action = act.SpawnTab 'CurrentPaneDomain' },
+  { key = 'Tab', mods = 'CTRL', action = act.ActivateLastTab },
+  { key = 'W', mods = 'CTRL|SHIFT', action = act.CloseCurrentTab { confirm = true } },
+  { key = 'w', mods = 'CTRL', action = act.CloseCurrentPane { confirm = false } },
   {
-    key = "UpArrow",
-    mods = 'ALT|SHIFT',
-    action = wezterm.action_callback(adjust_window_size("up"))
+    key = '\\',
+    mods = 'CTRL',
+    action = act.SplitPane { direction = 'Right', size = { Percent = 50 } },
   },
   {
-    key = "DownArrow",
-    mods = 'ALT|SHIFT',
-    action = wezterm.action_callback(adjust_window_size("down"))
+    key = '|',
+    mods = 'CTRL|SHIFT',
+    action = act.SplitPane { direction = 'Down', size = { Percent = 50 } },
+  },
+  { key = 'LeftArrow', mods = 'ALT', action = act.ActivatePaneDirection 'Left' },
+  { key = 'RightArrow', mods = 'ALT', action = act.ActivatePaneDirection 'Right' },
+  { key = 'UpArrow', mods = 'ALT', action = act.ActivatePaneDirection 'Up' },
+  { key = 'DownArrow', mods = 'ALT', action = act.ActivatePaneDirection 'Down' },
+  { key = 'Z', mods = 'CTRL|SHIFT', action = act.TogglePaneZoomState },
+
+  -- Scroll & Clear
+  { key = 'PageUp', mods = 'CTRL|SHIFT', action = act.ScrollToTop },
+  { key = 'PageDown', mods = 'CTRL|SHIFT', action = act.ScrollToBottom },
+  { key = 'UpArrow', mods = 'CTRL', action = act.ScrollByLine(-1) },
+  { key = 'DownArrow', mods = 'CTRL', action = act.ScrollByLine(1) },
+  { key = 'UpArrow', mods = 'CTRL|SHIFT', action = act.ScrollByLine(-5) },
+  { key = 'DownArrow', mods = 'CTRL|SHIFT', action = act.ScrollByLine(5) },
+  { key = 'PageUp', mods = 'SHIFT', action = act.ScrollByPage(-1) },
+  { key = 'PageDown', mods = 'SHIFT', action = act.ScrollByPage(1) },
+  {
+    key = 'l',
+    mods = 'CTRL',
+    action = act.Multiple {
+      wezterm.action_callback(clear_screen),
+    },
   },
   {
-    key = "RightArrow",
-    mods = 'ALT|SHIFT',
-    action = wezterm.action_callback(adjust_window_size("right"))
+    key = 'K',
+    mods = 'CTRL|SHIFT',
+    action = act.Multiple {
+      act.ClearScrollback 'ScrollbackAndViewport',
+      act.SendKey { key = 'l', mods = 'CTRL' },
+    },
   },
+
+  -- Window & Font
+  { key = 'n', mods = 'CTRL', action = act.SpawnWindow },
+  { key = 'q', mods = 'ALT', action = act.QuitApplication },
+  { key = 'Enter', mods = 'ALT', action = wezterm.action_callback(toggle_full_screen) },
+  { key = 'r', mods = 'ALT', action = wezterm.action_callback(restore_screen) },
+  { key = 'R', mods = 'CTRL|SHIFT', action = act.ReloadConfiguration },
+  { key = 'l', mods = 'CTRL|ALT', action = act.ShowDebugOverlay },
+  { key = '=', mods = 'CTRL', action = act.IncreaseFontSize },
+  { key = '-', mods = 'CTRL', action = act.DecreaseFontSize },
+  { key = 'UpArrow', mods = 'ALT|SHIFT', action = wezterm.action_callback(adjust_window_size("up")) },
+  { key = 'DownArrow', mods = 'ALT|SHIFT', action = wezterm.action_callback(adjust_window_size("down")) },
+  { key = 'RightArrow', mods = 'ALT|SHIFT', action = wezterm.action_callback(adjust_window_size("right")) },
+  { key = 'LeftArrow', mods = 'ALT|SHIFT', action = wezterm.action_callback(adjust_window_size("left")) },
+
+  -- Session Resurrect
   {
-    key = "LeftArrow",
-    mods = 'ALT|SHIFT',
-    action = wezterm.action_callback(adjust_window_size("left"))
-  },
-  {
-    key = "w",
-    mods = "ALT",
+    key = 'w',
+    mods = 'ALT',
     action = wezterm.action_callback(function(win, pane)
-        resurrect.state_manager.save_state(resurrect.workspace_state.get_workspace_state())
-      end),
+      resurrect.state_manager.save_state(resurrect.workspace_state.get_workspace_state())
+    end),
   },
+  { key = 'W', mods = 'ALT|SHIFT', action = save_window_action },
+  { key = 'T', mods = 'ALT|SHIFT', action = save_tab_action },
   {
-    key = "W",
-    mods = "ALT|SHIFT",
-    action = save_window_action,
-  },
-  {
-    key = "T",
-    mods = "ALT",
-    action = save_tab_action,
-  },
-  {
-    key = "s",
-    mods = "ALT",
+    key = 's',
+    mods = 'ALT',
     action = wezterm.action_callback(function(win, pane)
-        resurrect.state_manager.save_state(resurrect.workspace_state.get_workspace_state())
-        win:perform_action(save_window_action, pane)
-      end),
+      resurrect.state_manager.save_state(resurrect.workspace_state.get_workspace_state())
+      win:perform_action(save_window_action, pane)
+    end),
   },
-   {
-    key = "R",
-    mods = "ALT|SHIFT",
+  {
+    key = 'R',
+    mods = 'ALT|SHIFT',
     action = wezterm.action_callback(function(win, pane)
       resurrect.fuzzy_loader.fuzzy_load(win, pane, function(id, label)
         local type = string.match(id, "^([^/]+)") -- match before '/'
@@ -254,76 +295,6 @@ config.keys = {
       end)
     end),
   },
-
-  {key = 'R', mods = 'CTRL|SHIFT', action = wezterm.action.ReloadConfiguration,},
-  { key = 'l', mods = 'CTRL|ALT', action = wezterm.action.ShowDebugOverlay },
-  { key = 'p', mods = 'CTRL|SHIFT', action = wezterm.action.ActivateCommandPalette,},
-  { key = 'X', mods = 'CTRL', action = wezterm.action.ActivateCopyMode },
-  { key = 'Enter', mods = 'ALT' ,action = wezterm.action_callback(toggle_full_screen),},
-  { key = 'f',mods = 'CTRL', action =  act.Search { CaseInSensitiveString = '' }},
-  { key = 'c', mods = 'CTRL', action = wezterm.action.CopyTo 'ClipboardAndPrimarySelection',},
-  { key = 'v', mods = 'CTRL', action = act.PasteFrom 'Clipboard' },
-  { key = 'W', mods = 'CTRL|SHIFT', action = wezterm.action.CloseCurrentTab { confirm = true },},
-  { key = 'w',mods = 'CTRL' , action = wezterm.action.CloseCurrentPane { confirm = false },},
-  { key = 'PageUp', mods = '', action = act.ScrollToTop },
-  { key = 'PageDown', mods = '', action = act.ScrollToBottom },
-  { key = 'UpArrow', mods = 'SHIFT', action = act.ScrollByLine(-1) },
-  { key = 'DownArrow', mods = 'SHIFT', action = act.ScrollByLine(1) },
-  { key = 'UpArrow', mods = 'CTRL|SHIFT', action = act.ScrollByLine(-5) },
-  { key = 'DownArrow', mods = 'CTRL|SHIFT', action = act.ScrollByLine(5) },
-  { key = 'PageUp', mods = 'SHIFT', action = act.ScrollByPage(-1) },
-  { key = 'PageDown', mods = 'SHIFT', action = act.ScrollByPage(1) },
-  { key = 'l', mods = 'CTRL', action =  act.Multiple {
-    wezterm.action_callback(clear_screen)
-  }, },
-  { key = 'K',mods = 'CTRL', action =  act.Multiple {
-      act.ClearScrollback 'ScrollbackAndViewport',
-      act.SendKey { key = 'l', mods = 'CTRL' }
-    },
-  },
-  { key = '=', mods = 'CTRL', action = wezterm.action.IncreaseFontSize },
-  { key = '-', mods = 'CTRL', action = wezterm.action.DecreaseFontSize },
-  { key = 'r', mods = 'ALT', action = wezterm.action_callback(restore_screen),},
-  { key = 'n', mods = 'CTRL', action = wezterm.action.SpawnWindow },
-  { key = 'q', mods = 'ALT', action = wezterm.action.QuitApplication },
-  { key = 'g', mods = 'CMD', action = wezterm.action.Show },
-  { key = 't', mods = 'CTRL', action = act.SpawnTab 'CurrentPaneDomain',},
-  {key = 'Tab',mods = 'CTRL', action = wezterm.action.ActivateLastTab,},
-  {
-    key = '\\',
-    mods = 'CTRL',
-    action = wezterm.action.SplitPane {direction = 'Right',size = { Percent = 50 },},
-  },
-  {
-    key = '|',
-    mods = 'CTRL|SHIFT',
-    action = wezterm.action.SplitPane {direction = 'Down',size = { Percent = 50 },},
-  },
-  {
-    key = 'LeftArrow',
-    mods = 'ALT',
-    action = act.ActivatePaneDirection 'Left',
-  },
-  {
-    key = 'RightArrow',
-    mods = 'ALT',
-    action = act.ActivatePaneDirection 'Right',
-  },
-  {
-    key = 'UpArrow',
-    mods = 'ALT',
-    action = act.ActivatePaneDirection 'Up',
-  },
-  {
-    key = 'DownArrow',
-    mods = 'ALT',
-    action = act.ActivatePaneDirection 'Down',
-  },
-  {
-    key = 'Z',
-    mods = 'CTRL',
-    action = wezterm.action.TogglePaneZoomState,
-  }
 }
 
 config.color_schemes = {
@@ -339,10 +310,10 @@ config.color_schemes = {
     split = '#e64d80',
 
     ansi = {
-      "#5059db", "#664fd8", "#3bed9d", "#f57c0a","#e95a44", "#e75485", "#0d6d91", "#a876bc",
+      "#18143b", "#d6432c", "#0fb89b", "#f57c0a", "#6374ee", "#e75485", "#199dc9", "#d8c6e8",
     },
     brights = {
-      "#796ee6", "#667aee", "#04a79f", "#fdae3a","#ffaea1", "#fc819c", "#11c4ee", "#dfc8ea",
+      "#796ee6", "#ff9b8c", "#3bed9d", "#ffce66", "#8598ff", "#fc819c", "#3fd2f5", "#f2ebfa",
     },
     
     -- ansi = {
@@ -358,15 +329,15 @@ config.color_schemes = {
     indexed = { [136] = '#af8700' },
     compose_cursor = 'orange',
 
-    copy_mode_active_highlight_bg = { Color = '#000000' },
-    copy_mode_active_highlight_fg = { AnsiColor = 'Black' },
+    copy_mode_active_highlight_bg = { Color = '#3bed9d' },
+    copy_mode_active_highlight_fg = { Color = '#050514' },
     copy_mode_inactive_highlight_bg = { Color = '#ffce66' },
     copy_mode_inactive_highlight_fg = { Color = '#000000' },
 
     quick_select_label_bg = { Color = '#ffce66' },
     quick_select_label_fg = { Color = '#000000' },
-    quick_select_match_bg = { AnsiColor = 'Navy' },
-    quick_select_match_fg = { Color = '#000000' },
+    quick_select_match_bg = { Color = '#1c31b1' },
+    quick_select_match_fg = { Color = '#eff5ff' },
   }
 }
 config.inactive_pane_hsb = {

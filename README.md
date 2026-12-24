@@ -4,6 +4,7 @@
 
 - **Mengambil perubahan konfigurasi ke Git:** [CAPTURE.md](CAPTURE.md)
 - **Memulihkan konfigurasi:** [RESTORE.md](RESTORE.md)
+- **Daftar paket, font & ekstensi GNOME:** [PACKAGES.md](PACKAGES.md)
 - **Ringkasan dan isi repository:** README ini
 - Audit, dependensi, portability, dan bukti tes: [docs/](docs/)
 

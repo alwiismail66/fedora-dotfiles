@@ -48,6 +48,12 @@ bersama. Capture tema tidak menyentuh patch lengkap yang sudah diperbaiki.
   berbeda dari sumber aktif, capture berhenti; selesaikan edit tersebut dahulu.
 - Semua perubahan diperiksa sebelum menulis, termasuk JSON/Python/TOML yang berubah,
   pola kredensial umum, DSN pgcli dan daftar recentFiles FeatherPad.
+- Khusus FeatherPad, runtime state dibersihkan otomatis saat capture (file asli
+  tetap utuh): `fp.conf` mengosongkan `recentFiles`/`lastFiles`/`searchHistory`/
+  `replaceHistory` dan mempertahankan nilai `[window]` `max`/`size` yang sudah
+  tersimpan di repository; `kdeglobals` membuang section `[KFileDialog Settings]`.
+  Pemanggilan langsung `validate()` tetap menolak history pribadi yang belum
+  disanitasi.
 - Biner/aset yang sudah identik dibiarkan. Perubahan binary/aset memerlukan review manual.
 - Pola deteksi bukan jaminan semua bentuk rahasia terdeteksi; `git diff` tetap diperlukan.
 - Checksum, mode dan sumber file yang berubah diperbarui. Field `captures` mencatat

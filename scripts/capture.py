@@ -29,6 +29,78 @@ def regular(path):
         raise CaptureError('Oversized/binary file: ' + str(path))
     return data, stat.S_IMODE(path.stat().st_mode)
 
+def _split_eol(line):
+    if line.endswith('\r\n'):
+        return line[:-2], '\r\n'
+    if line.endswith('\n') or line.endswith('\r'):
+        return line[:-1], line[-1]
+    return line, ''
+
+def sanitize(data, path, saved=None):
+    """Strip FeatherPad runtime state while preserving key casing, order, and EOL."""
+    if path.name not in ('fp.conf', 'kdeglobals'):
+        return data
+    try:
+        text = data.decode('utf-8')
+    except UnicodeDecodeError:
+        return data
+    lines = text.splitlines(keepends=True)
+    if path.name == 'fp.conf':
+        saved_window = {}
+        if saved is not None:
+            try:
+                saved_section = ''
+                for raw in saved.decode('utf-8').splitlines(keepends=True):
+                    content, _ = _split_eol(raw)
+                    stripped = content.strip()
+                    if stripped.startswith('[') and stripped.endswith(']'):
+                        saved_section = stripped[1:-1].strip().lower()
+                    elif saved_section == 'window' and '=' in content and not stripped.startswith(('#', ';')):
+                        key = content.split('=', 1)[0].strip().lower()
+                        if key in ('max', 'size'):
+                            saved_window[key] = content
+            except UnicodeDecodeError:
+                pass
+        history_keys = ('recentfiles', 'lastfiles', 'searchhistory', 'replacehistory')
+        section = ''
+        out = []
+        for raw in lines:
+            content, eol = _split_eol(raw)
+            stripped = content.strip()
+            if stripped.startswith('[') and stripped.endswith(']'):
+                section = stripped[1:-1].strip().lower()
+                out.append(raw)
+            elif '=' in content and not stripped.startswith(('#', ';')):
+                lhs, _ = content.split('=', 1)
+                key = lhs.strip().lower()
+                if key in history_keys:
+                    out.append(lhs + '=' + eol)
+                elif section == 'window' and key in ('max', 'size') and key in saved_window:
+                    out.append(saved_window[key] + eol)
+                else:
+                    out.append(raw)
+            else:
+                out.append(raw)
+        return ''.join(out).encode('utf-8')
+    # kdeglobals: strip [KFileDialog Settings] section up to next header or EOF.
+    out = []
+    skipping = False
+    for raw in lines:
+        content, _ = _split_eol(raw)
+        stripped = content.strip()
+        if stripped.startswith('[') and stripped.endswith(']'):
+            if stripped == '[KFileDialog Settings]':
+                skipping = True
+                continue
+            skipping = False
+        if skipping:
+            continue
+        out.append(raw)
+    if skipping:
+        while out and _split_eol(out[-1])[0].strip() == '':
+            out.pop()
+    return ''.join(out).encode('utf-8')
+
 def validate(data, path):
     if b'\0' in data:
         raise CaptureError('Binary file requires manual review: ' + str(path))
@@ -104,19 +176,20 @@ def capture(root, home, component, apply):
         if dest in destinations:
             raise CaptureError('Duplicate manifest destination')
         destinations.add(dest)
-        live, mode = regular(source)
+        raw_live, mode = regular(source)
         if mode & 0o7000:
             raise CaptureError('Special permission bits require manual review: ' + str(source))
         saved, saved_mode = regular(dest)
+        live = sanitize(raw_live, source, saved)
         if live == saved and mode == saved_mode and entry['sha256'] == digest(saved):
             continue
         validate(live, source)
         if digest(saved) != entry['sha256'] and (saved != live or saved_mode != mode):
             raise CaptureError('Repository file has unsynced edits; resolve before capture: ' + entry['file'])
         # Guard against a changed source during preflight; no source file is written.
-        changes.append((dest, saved, saved_mode, live, mode, source, entry))
+        changes.append((dest, saved, saved_mode, raw_live, live, mode, source, entry))
         entry.update(sha256=digest(live), original_sha256=digest(live), mode=mode, source=str(source))
-    for dest, saved, saved_mode, live, mode, source, entry in changes:
+    for dest, saved, saved_mode, raw_live, live, mode, source, entry in changes:
         print(('CAPTURE ' if apply else 'PREVIEW ') + entry['file'])
     if not changes:
         print('No changes: ' + component)
@@ -124,8 +197,8 @@ def capture(root, home, component, apply):
     if not apply:
         print('Preview only. Add --apply to update the repository. Original configuration stays unchanged.')
         return 0
-    for dest, saved, saved_mode, live, mode, source, entry in changes:
-        if regular(source) != (live, mode) or regular(dest) != (saved, saved_mode):
+    for dest, saved, saved_mode, raw_live, live, mode, source, entry in changes:
+        if regular(source) != (raw_live, mode) or regular(dest) != (saved, saved_mode):
             raise CaptureError('A source/repository file changed during capture; retry after editing finishes.')
     if manifest_path.read_bytes() != original_manifest:
         raise CaptureError('Manifest changed during capture; retry.')
@@ -133,7 +206,7 @@ def capture(root, home, component, apply):
     new_manifest = (json.dumps(manifest, indent=2) + '\n').encode()
     applied = []
     try:
-        for dest, saved, saved_mode, live, mode, source, entry in changes:
+        for dest, saved, saved_mode, raw_live, live, mode, source, entry in changes:
             atomic_write(dest, live, mode)
             applied.append((dest, saved, saved_mode))
         atomic_write(manifest_path, new_manifest, stat.S_IMODE(manifest_path.stat().st_mode))

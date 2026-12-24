@@ -26,9 +26,9 @@
       "file": "terminal/wezterm/home/.config/wezterm/wezterm.lua",
       "target": ".config/wezterm/wezterm.lua",
       "component": "wezterm",
-      "sha256": "0614a69550d6e2e0ca104d2e4eab1215dfed03ceb07377129b669696a6c5300d",
+      "sha256": "a2eb496b4c3ea63135b000085eb6bff9ad13449096b1524426cffb3f20f39059",
       "mode": 420,
-      "original_sha256": "0614a69550d6e2e0ca104d2e4eab1215dfed03ceb07377129b669696a6c5300d"
+      "original_sha256": "a2eb496b4c3ea63135b000085eb6bff9ad13449096b1524426cffb3f20f39059"
     },
     {
       "source": "/home/alwi/.config/ohmyposh/.mytheme.omp.json",
@@ -1943,9 +1943,9 @@
       "file": "terminal/zsh/home/.zshrc",
       "target": ".zshrc",
       "component": "zsh",
-      "sha256": "dd2cca516d42b17c269717cb9ed148cd814026e16f62c64dfd2024f17c85038c",
+      "sha256": "cd1fd971fbabb0746472a392a732548519d72a16af134f49f070090070f2b37b",
       "mode": 420,
-      "original_sha256": "dd2cca516d42b17c269717cb9ed148cd814026e16f62c64dfd2024f17c85038c"
+      "original_sha256": "cd1fd971fbabb0746472a392a732548519d72a16af134f49f070090070f2b37b"
     },
     {
       "source": "/home/alwi/.zshenv",
@@ -3653,9 +3653,9 @@
       "file": "apps/featherpad/home/.config/systemd/user/featherpad-theme-sync.service",
       "target": ".config/systemd/user/featherpad-theme-sync.service",
       "component": "featherpad",
-      "sha256": "50f4830271014e953678434792f2a241ae939ecea7660537533cab48ca76b356",
+      "sha256": "d52c9afdf6b5c893e256ca1d1109a05f52dd00be0d891f89d1de0ef4acfb1ee6",
       "mode": 420,
-      "original_sha256": "50f4830271014e953678434792f2a241ae939ecea7660537533cab48ca76b356"
+      "original_sha256": "d52c9afdf6b5c893e256ca1d1109a05f52dd00be0d891f89d1de0ef4acfb1ee6"
     },
     {
       "source": "/home/alwi/.backup/fedora/portable-setup/terminal-current-20261202-125240/plugin-provenance.json",
