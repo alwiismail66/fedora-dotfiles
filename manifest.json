@@ -26,9 +26,9 @@
       "file": "terminal/wezterm/home/.config/wezterm/wezterm.lua",
       "target": ".config/wezterm/wezterm.lua",
       "component": "wezterm",
-      "sha256": "a2eb496b4c3ea63135b000085eb6bff9ad13449096b1524426cffb3f20f39059",
+      "sha256": "9ff93e2ffeef4473e042a8f547ecd3df59e1b99665121a33cd89e585846cdabf",
       "mode": 420,
-      "original_sha256": "a2eb496b4c3ea63135b000085eb6bff9ad13449096b1524426cffb3f20f39059"
+      "original_sha256": "9ff93e2ffeef4473e042a8f547ecd3df59e1b99665121a33cd89e585846cdabf"
     },
     {
       "source": "/home/alwi/.config/ohmyposh/.mytheme.omp.json",
@@ -3701,5 +3701,13 @@
     "notification-icons@muhammad_ans.github",
     "notification-icons@jiggak.io",
     "Vitals@CoreCoding.com"
-  ]
+  ],
+  "captures": {
+    "wezterm": {
+      "at": "2026-12-24T21:21:27.322839+07:00",
+      "source_home": "/home/alwi",
+      "files_changed": 1,
+      "behavior_retested": false
+    }
+  }
 }

@@ -39,6 +39,22 @@ end)
 local config = wezterm.config_builder()
 local act = wezterm.action
 local ratio = 0.7
+local function get_gui_window(window)
+  if window.set_inner_size == nil and window.gui_window then
+    return window:gui_window()
+  end
+  return window
+end
+local function center_window(window, target_width, target_height)
+  local window = get_gui_window(window)
+  local screen = wezterm.gui.screens().main
+  if not screen then return end
+  local dims = window:get_dimensions()
+  local width = target_width or dims.pixel_width
+  local height = target_height or dims.pixel_height
+  if width < 100 or height < 100 then return end
+  window:set_position((screen.x or 0) + (screen.width - width) / 2, (screen.y or 0) + (screen.height - height) / 2 - 25)
+end
 local function resize_window(operation)
   return function(window, pane)
     local width, height = window:get_dimensions().pixel_width, window:get_dimensions().pixel_height
@@ -46,10 +62,11 @@ local function resize_window(operation)
       width = width + 20
       height = height + 20
     elseif operation == "decrease" then
-      width = width - 20
-      height = height - 20
+      width = math.max(200, width - 20)
+      height = math.max(200, height - 20)
     end
     window:set_inner_size(width, height)
+    center_window(window, width, height)
   end
 end
 local function adjust_window_size(key)
@@ -59,15 +76,16 @@ local function adjust_window_size(key)
       height = height + 20
     end
     if key == "down" then
-      height = height - 20
+      height = math.max(200, height - 20)
     end
     if key == "right" then
       width = width + 20
     end
     if key == "left" then
-      width = width - 20
+      width = math.max(200, width - 20)
     end
     window:set_inner_size(width, height)
+    center_window(window, width, height)
   end
 end
 local function copy_or_paste(window, pane)
@@ -80,32 +98,28 @@ local function copy_or_paste(window, pane)
     window:perform_action(act.PasteFrom 'Clipboard', pane)
   end
 end
-local function get_gui_window(window)
-  if window.set_inner_size == nil and window.gui_window then
-    return window:gui_window()
-  end
-  return window
-end
 local function initial_position(window, pane)
-  local window = get_gui_window(window)
-  local screen = wezterm.gui.screens().main
-  local width = window:get_dimensions().pixel_width
-  local height = window:get_dimensions().pixel_height
-  window:set_position((screen.x or 0) + (screen.width - width) / 2, (screen.y or 0) + (screen.height - height) / 2 - 25)
+  center_window(window)
 end
 local function initial_size(window)
   local window = get_gui_window(window)
   local screen = wezterm.gui.screens().main
+  if not screen then return nil, nil end
   local w = math.floor(screen.width * ratio)
   local h = math.floor(screen.height * ratio)
   window:set_inner_size(w, h)
+  return w, h
 end
 local function restore_screen(window, pane)
   window:restore()
   wezterm.sleep_ms(50)
-  initial_size(window)
+  local w, h = initial_size(window)
   window:perform_action(wezterm.action.ResetFontSize, pane)
-  initial_position(window, pane)
+  center_window(window, w, h)
+  -- Mutter/XWayland settles restore() + set_inner_size() asynchronously.
+  wezterm.time.call_after(0.12, function()
+    pcall(center_window, window, w, h)
+  end)
 end
 local function clear_screen(window, pane)
   -- scroll to bottom in case you aren't already
@@ -516,10 +530,10 @@ wezterm.on('window-config-reloaded', function(window, pane)
   initialize_window_once(window)
 end)
 
--- Preserve the original preference: resizing keeps the window centered.
-wezterm.on('window-resized', function(window, pane)
-  initial_position(window, pane)
-end)
+-- Auto-centering on window-resized was removed because calling set_position
+-- during resize conflicts with GNOME tiling/snap and XWayland minimize
+-- transitions. Startup (initialize_window_once) and Alt+R (restore_screen)
+-- still center the window.
 
 -- Read the desktop indicator independently of IME key events, which can
 -- carry empty LED flags on X11. Cache one read per 250 ms across windows.
