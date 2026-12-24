@@ -35,9 +35,9 @@
       "file": "terminal/oh-my-posh/home/.config/ohmyposh/.mytheme.omp.json",
       "target": ".config/ohmyposh/.mytheme.omp.json",
       "component": "oh-my-posh",
-      "sha256": "4967c7b469ce704dae1c60c60cc1f5d299192dec6a2a70b8cfbc76609b53076e",
+      "sha256": "65bfe8aca6e340e99f8a2574705e7578aff4d797e1d00500cf427e0a4705bfb5",
       "mode": 420,
-      "original_sha256": "4967c7b469ce704dae1c60c60cc1f5d299192dec6a2a70b8cfbc76609b53076e"
+      "original_sha256": "65bfe8aca6e340e99f8a2574705e7578aff4d797e1d00500cf427e0a4705bfb5"
     },
     {
       "source": "/home/alwi/.zsh/fzf-tab/.github/ISSUE_TEMPLATE/bug_report.md",

@@ -18,13 +18,13 @@
           "foreground": "#050514",
           "leading_diamond": "\ue0b6",
           "style": "diamond",
-          "template": "\uf120 ",
+          "template": "\ue795 ",
           "trailing_diamond": "\ue0b0",
           "type": "text"
         },
         {
           "trailing_diamond": "\ue0b0",
-          "template": " {{ if .SSHSession }}\ueba9 {{ .UserName }}@{{ .HostName }}{{ else }}\uf007 {{ .UserName }}{{ end }} ",
+          "template": " {{ if .SSHSession }}\ueba9 {{ .UserName }}@{{ .HostName }}{{ else }}workstation@{{ .UserName }}{{ end }} ",
           "foreground": "#ffffff",
           "background": "#1a3bdb",
           "type": "session",
