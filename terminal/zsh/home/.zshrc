@@ -95,16 +95,35 @@ for seq in "${terminfo[kcud1]}" $'\e[B' $'\eOB'; do
   [[ -n "$seq" ]] && bindkey "$seq" down-line-or-beginning-search
 done
 
-# Enable History
-HISTFILE=~/.zsh_history
-HISTSIZE=10000
-SAVEHIST=10000
-setopt APPEND_HISTORY
-setopt SHARE_HISTORY
-setopt EXTENDED_HISTORY
-setopt HIST_IGNORE_ALL_DUPS
-setopt HIST_IGNORE_SPACE
-setopt HIST_REDUCE_BLANKS
+# Enable History (isolate AI/agent shells from personal history)
+if [[ -n ${ANTIGRAVITY_AGENT:-}${ANTIGRAVITY_CONVERSATION_ID:-}${CLAUDECODE:-}${CODEX_CI:-}${CODEX_SANDBOX:-}${CURSOR_AGENT:-}${AIDER:-}${WINDSURF_AGENT:-}${VSCODE_RESOLVING_ENVIRONMENT:-} ]]; then
+  HISTFILE=~/.zsh_history_agent
+  HISTSIZE=1000
+  SAVEHIST=1000
+  unsetopt SHARE_HISTORY
+else
+  HISTFILE=~/.zsh_history
+  HISTSIZE=10000
+  SAVEHIST=10000
+  setopt APPEND_HISTORY
+  setopt SHARE_HISTORY
+  setopt EXTENDED_HISTORY
+  setopt HIST_IGNORE_ALL_DUPS
+  setopt HIST_IGNORE_SPACE
+  setopt HIST_REDUCE_BLANKS
+fi
+
+zshaddhistory() {
+  emulate -L zsh
+  setopt extendedglob
+  local cmd=${1%%$'\n'}
+  # Skip empty, multiline, heredoc, oversized pasted/agent scripts, and trivial noise
+  [[ -z "${cmd// }" ]] && return 1
+  [[ "$cmd" == *$'\n'* || "$cmd" == *'<<'* ]] && return 1
+  (( ${#cmd} > 250 )) && return 1
+  [[ "$cmd" == (ls|ll|la|clear|cls|exit|quit|fzf|pwd|history) ]] && return 1
+  return 0
+}
 ####################################
 # 5. Enable Custom Rrompt
 ####################################
@@ -254,6 +273,7 @@ source ~/.zsh/zsh-syntax-highlighting/F-Sy-H.plugin.zsh
 
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 # Set up fzf key bindings and fuzzy completion
+export FZF_CTRL_R_OPTS="--height=45% --layout=reverse --border=rounded --preview 'echo {}' --preview-window=down:3:wrap:hidden --bind '?:toggle-preview'"
 source <(fzf --zsh)
 source ~/.zsh/fzf-tab/fzf-tab.plugin.zsh
 # [[ -f ~/.inshellisense/zsh/init.zsh ]] && source ~/.inshellisense/zsh/init.zsh

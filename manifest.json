@@ -1943,9 +1943,9 @@
       "file": "terminal/zsh/home/.zshrc",
       "target": ".zshrc",
       "component": "zsh",
-      "sha256": "3ae46fed47c00cb1924c62244b5ec1f418c0f8f525e869b44ee3791abb26ba37",
+      "sha256": "ad046a4cda468eac57cf410ee3c13655c2eb4c1ed0674c1a7f1a411d075473a5",
       "mode": 420,
-      "original_sha256": "3ae46fed47c00cb1924c62244b5ec1f418c0f8f525e869b44ee3791abb26ba37"
+      "original_sha256": "ad046a4cda468eac57cf410ee3c13655c2eb4c1ed0674c1a7f1a411d075473a5"
     },
     {
       "source": "/home/alwi/.zshenv",
