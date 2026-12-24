@@ -24,7 +24,7 @@
         },
         {
           "trailing_diamond": "\ue0b0",
-          "template": " {{ if .SSHSession }}\ueba9 {{ .UserName }}@{{ .HostName }}{{ else }}dev{{ end }} ",
+          "template": " {{ if .SSHSession }}\ueba9 {{ .UserName }}@{{ .HostName }}{{ else }}\uf007 {{ .UserName }}{{ end }} ",
           "foreground": "#ffffff",
           "background": "#1a3bdb",
           "type": "session",
