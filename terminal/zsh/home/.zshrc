@@ -84,11 +84,27 @@ autoload -U edit-command-line
 zle -N edit-command-line
 bindkey '^x^e' edit-command-line
 
+# Prefix-filtered history navigation with Up/Down
+autoload -Uz up-line-or-beginning-search down-line-or-beginning-search
+zle -N up-line-or-beginning-search
+zle -N down-line-or-beginning-search
+for seq in "${terminfo[kcuu1]}" $'\e[A' $'\eOA'; do
+  [[ -n "$seq" ]] && bindkey "$seq" up-line-or-beginning-search
+done
+for seq in "${terminfo[kcud1]}" $'\e[B' $'\eOB'; do
+  [[ -n "$seq" ]] && bindkey "$seq" down-line-or-beginning-search
+done
+
 # Enable History
 HISTFILE=~/.zsh_history
 HISTSIZE=10000
 SAVEHIST=10000
-setopt appendhistory
+setopt APPEND_HISTORY
+setopt SHARE_HISTORY
+setopt EXTENDED_HISTORY
+setopt HIST_IGNORE_ALL_DUPS
+setopt HIST_IGNORE_SPACE
+setopt HIST_REDUCE_BLANKS
 ####################################
 # 5. Enable Custom Rrompt
 ####################################

@@ -35,9 +35,9 @@
       "file": "terminal/oh-my-posh/home/.config/ohmyposh/.mytheme.omp.json",
       "target": ".config/ohmyposh/.mytheme.omp.json",
       "component": "oh-my-posh",
-      "sha256": "5706075db457fd937a920283c570cdc493df87d11d02b3a985c15e5fb4afb35d",
+      "sha256": "856a338be27781674b43c300d6b78ae4124c04921a7868e9fcb5250db3d74746",
       "mode": 420,
-      "original_sha256": "5706075db457fd937a920283c570cdc493df87d11d02b3a985c15e5fb4afb35d"
+      "original_sha256": "856a338be27781674b43c300d6b78ae4124c04921a7868e9fcb5250db3d74746"
     },
     {
       "source": "/home/alwi/.zsh/fzf-tab/.github/ISSUE_TEMPLATE/bug_report.md",
@@ -1943,9 +1943,9 @@
       "file": "terminal/zsh/home/.zshrc",
       "target": ".zshrc",
       "component": "zsh",
-      "sha256": "cd1fd971fbabb0746472a392a732548519d72a16af134f49f070090070f2b37b",
+      "sha256": "3ae46fed47c00cb1924c62244b5ec1f418c0f8f525e869b44ee3791abb26ba37",
       "mode": 420,
-      "original_sha256": "cd1fd971fbabb0746472a392a732548519d72a16af134f49f070090070f2b37b"
+      "original_sha256": "3ae46fed47c00cb1924c62244b5ec1f418c0f8f525e869b44ee3791abb26ba37"
     },
     {
       "source": "/home/alwi/.zshenv",
@@ -3203,9 +3203,9 @@
       "file": "terminal/inshellisense/control/theme.toml",
       "target": null,
       "component": "inshellisense-control",
-      "sha256": "ec8fdc69f7a15a745fa7de0107613f2f015b73759f6159807c4cd80ffa8260ed",
+      "sha256": "6b63d86432e434ac89cbe0014c90069bd360c192386b913d4715ee433dc2557e",
       "mode": 420,
-      "original_sha256": "ec8fdc69f7a15a745fa7de0107613f2f015b73759f6159807c4cd80ffa8260ed"
+      "original_sha256": "6b63d86432e434ac89cbe0014c90069bd360c192386b913d4715ee433dc2557e"
     },
     {
       "source": "/home/alwi/.local/share/inshellisense-themed/verify-theme.mjs",

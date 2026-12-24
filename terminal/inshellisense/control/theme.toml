@@ -9,3 +9,11 @@ maxSuggestions = 6
 descriptionWidth = 42
 descriptionHeight = 5
 truncateDescriptions = true
+
+[bindings.nextSuggestion]
+key = "down"
+shift = true
+
+[bindings.previousSuggestion]
+key = "up"
+shift = true
